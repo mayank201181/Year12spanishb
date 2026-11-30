@@ -28,6 +28,29 @@ const TRAVEL_PLACES = [
   "la Patagonia",
 ] as const;
 
+// Some sentence frames only make sense for certain destinations (a port, a rail
+// route, an old town, a nature reserve). fitPlace swaps the destination when the
+// randomly chosen one does not fit the frame.
+const PLACE_RULES: readonly { cue: RegExp; ok: readonly string[] }[] = [
+  { cue: /\btren\b|ferrocarril/, ok: ["Barcelona", "Sevilla", "Machu Picchu", "la Patagonia"] },
+  { cue: /puerto|crucer|desembarc|\bcosta\b|costera|barcos/, ok: ["Barcelona", "Palma de Mallorca", "las Islas Galápagos", "Costa Rica", "la Patagonia"] },
+  { cue: /centro histórico|casco antiguo|barrio antiguo|calles estrechas|la plaza de|mercado de/, ok: ["Barcelona", "Palma de Mallorca", "Oaxaca", "Sevilla"] },
+  { cue: /parque natural|reserva natural|senderos|fauna|aves endémicas|senderismo/, ok: ["las Islas Galápagos", "Machu Picchu", "Costa Rica", "la Patagonia"] },
+];
+
+function fitPlace(rng: Rng, sentence: string, place: string): string {
+  const frame = sentence.split(place).join("§");
+  let pool: string[] = [...TRAVEL_PLACES];
+  for (const rule of PLACE_RULES) {
+    if (rule.cue.test(frame)) {
+      const narrowed = pool.filter((p) => rule.ok.includes(p));
+      if (narrowed.length) pool = narrowed;
+    }
+  }
+  if (pool.includes(place)) return sentence;
+  return frame.split("§").join(rng.pick(pool));
+}
+
 const TRAVEL_SUBJECTS_SG = [
   { subj: "mi hermana", label: "ella" },
   { subj: "el guía local", label: "él" },
@@ -355,7 +378,7 @@ const preteritoVsImperfecto: Drill = {
           `Al final del debate, los estudiantes _____ (decidir) investigar el ecoturismo en ${place}.`,
         ],
       };
-      const sentence = rng.pick(frames[e.infinitive]);
+      const sentence = fitPlace(rng, rng.pick(frames[e.infinitive]), place);
       traps.push({
         spec: { type: "text", accept: [e.wrongAspect] },
         feedback: `Check the aspect cue! ${e.reason}`,
@@ -380,7 +403,7 @@ const preteritoVsImperfecto: Drill = {
           : e.subjType === "pl"
             ? rng.pick(TRAVEL_SUBJECTS_PL).subj
             : e.subjType;
-      const sentence = e.template(subj, place);
+      const sentence = fitPlace(rng, e.template(subj, place), place);
       traps.push({
         spec: { type: "text", accept: [e.wrongAspect] },
         feedback: `Wrong past aspect! ${e.reason}`,
@@ -404,7 +427,7 @@ const preteritoVsImperfecto: Drill = {
         : e.subjType === "pl"
           ? rng.pick(TRAVEL_SUBJECTS_PL).subj
           : e.subjType;
-    const sentence = e.template(subj, place);
+    const sentence = fitPlace(rng, e.template(subj, place), place);
     traps.push({
       spec: { type: "text", accept: [e.wrongAspect] },
       feedback: `Watch the meaning shift on **${e.infinitive}**! ${e.reason}`,
@@ -448,21 +471,21 @@ const PLUPERFECT_SUBJECTS = [
 
 const REG_PARTICIPLES = [
   { inf: "ahorrar", part: "ahorrado", obj: "durante tres años para el billete" },
-  { inf: "estudiar", part: "estudiado", obj: "arquitectura en su país natal" },
+  { inf: "estudiar", part: "estudiado", obj: "arquitectura en la capital" },
   { inf: "trabajar", part: "trabajado", obj: "en un hospital público" },
   { inf: "vivir", part: "vivido", obj: "siempre cerca del mar" },
   { inf: "aprender", part: "aprendido", obj: "a cocinar las recetas familiares" },
   { inf: "solicitar", part: "solicitado", obj: "el visado de residencia" },
-  { inf: "enviar", part: "enviado", obj: "remesas a sus abuelos" },
+  { inf: "enviar", part: "enviado", obj: "remesas a los abuelos" },
 ] as const;
 
 const IRREG_PARTICIPLES = [
-  { inf: "escribir", part: "escrito", bad: "escribido", obj: "varias cartas a sus primos" },
+  { inf: "escribir", part: "escrito", bad: "escribido", obj: "varias cartas a los primos" },
   { inf: "hacer", part: "hecho", bad: "hacido", obj: "todos los trámites consulares" },
   { inf: "ver", part: "visto", bad: "vido", obj: "nevar en pleno invierno" },
-  { inf: "volver", part: "vuelto", bad: "volvido", obj: "dos veces a su pueblo natal" },
+  { inf: "volver", part: "vuelto", bad: "volvido", obj: "dos veces al pueblo natal" },
   { inf: "abrir", part: "abierto", bad: "abrido", obj: "una pequeña librería en el barrio" },
-  { inf: "decir", part: "dicho", bad: "decido", obj: "adiós a sus vecinos con emoción" },
+  { inf: "decir", part: "dicho", bad: "decido", obj: "adiós a los vecinos con emoción" },
   { inf: "poner", part: "puesto", bad: "ponido", obj: "las fotos familiares en la maleta" },
   { inf: "descubrir", part: "descubierto", bad: "descubrido", obj: "el significado del desarraigo" },
   { inf: "resolver", part: "resuelto", bad: "resolvido", obj: "la homologación del título universitario" },

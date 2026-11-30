@@ -1664,13 +1664,13 @@ const CITIES_LISTEN = ["Valencia", "Bogotá", "Guadalajara", "Bilbao", "Lima", "
 const PIVOTS = ["sin embargo", "no obstante", "en realidad", "al final", "a decir verdad"] as const;
 const DAYS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado"] as const;
 
-const REGIONAL_PAIRS: Array<{ latam: string; latamArt: string; spain: string; spainArt: string; meaning: string; sentence: string }> = [
-  { latam: "computadora", latamArt: "la", spain: "ordenador", spainArt: "el", meaning: "computer", sentence: "Se averió mi **computadora** justo antes de enviar el proyecto." },
+const REGIONAL_PAIRS: Array<{ latam: string; latamArt: string; latamAlt?: string[]; spain: string; spainArt: string; meaning: string; sentence: string }> = [
+  { latam: "computadora", latamArt: "la", latamAlt: ["computador", "el computador"], spain: "ordenador", spainArt: "el", meaning: "computer", sentence: "Se averió mi **computadora** justo antes de enviar el proyecto." },
   { latam: "celular", latamArt: "el", spain: "móvil", spainArt: "el", meaning: "mobile phone", sentence: "En el instituto prohíben usar el **celular** durante las clases." },
   { latam: "jugo", latamArt: "el", spain: "zumo", spainArt: "el", meaning: "juice", sentence: "Desayuné un **jugo** de naranja natural antes del examen." },
-  { latam: "carro", latamArt: "el", spain: "coche", spainArt: "el", meaning: "car", sentence: "Muchos vecinos dejaron el **carro** en casa para ir en metro." },
-  { latam: "departamento", latamArt: "el", spain: "piso", spainArt: "el", meaning: "apartment/flat", sentence: "Los estudiantes comparten un **departamento** cerca de la facultad." },
-  { latam: "boleto", latamArt: "el", spain: "billete", spainArt: "el", meaning: "ticket", sentence: "Compramos el **boleto** de tren con dos semanas de antelación." },
+  { latam: "carro", latamArt: "el", latamAlt: ["auto", "el auto", "automóvil", "el automóvil"], spain: "coche", spainArt: "el", meaning: "car", sentence: "Muchos vecinos dejaron el **carro** en casa para ir en metro." },
+  { latam: "departamento", latamArt: "el", latamAlt: ["apartamento", "el apartamento"], spain: "piso", spainArt: "el", meaning: "apartment/flat", sentence: "Los estudiantes comparten un **departamento** cerca de la facultad." },
+  { latam: "boleto", latamArt: "el", latamAlt: ["pasaje", "el pasaje", "tiquete", "el tiquete"], spain: "billete", spainArt: "el", meaning: "ticket", sentence: "Compramos el **boleto** de tren con dos semanas de antelación." },
 ];
 
 // =============================================================================
@@ -2296,7 +2296,7 @@ export const drills: Drill[] = [
             const spSentence = pair.sentence.replace(pair.latam, pair.spain);
             return {
               prompt: `**Paper 2 Listening (Regional Variation · Madrid):**\nA Spanish speaker says: *«${spSentence}»*\n\nType the common **Latin American** equivalent of **\`${pair.spain}\`** (one word, without article).`,
-              answer: { type: "text", accept: [pair.latam, `${pair.latamArt} ${pair.latam}`], display: pair.latam },
+              answer: { type: "text", accept: [pair.latam, `${pair.latamArt} ${pair.latam}`, ...(pair.latamAlt ?? [])], display: pair.latam },
               traps,
               hint: `\`${pair.spain}\` means "${pair.meaning}" in Spain — what common word appears on Latin American IB listening tracks?`,
               solution: [

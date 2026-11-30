@@ -160,7 +160,7 @@ export const TOPIC_META: TopicMeta[] = [
         id: "relaciones-comunidad-voluntariado",
         heading: "Relaciones sociales, comunidad y compromiso social (Community & Volunteering)",
         level: "SL",
-        covers: "Civic engagement, youth volunteering (ONGs), intergenerational solidarity, formal vs informal register (tú vs usted) in community outreach & proposals.",
+        covers: "Civic engagement, youth volunteering (ONG), intergenerational solidarity, formal vs informal register (tú vs usted) in community outreach & proposals.",
       },
       {
         id: "educacion-mundo-laboral",

@@ -127,7 +127,7 @@ export const paper: ExamPaper = {
       traps: [
         {
           spec: { type: "text", accept: ["sin embargo", "en cambio"] },
-          feedback: "Both «sin embargo» and «en cambio» signal contrast, whereas sentence two presents a logical result/outcome of living between two languages.",
+          feedback: "Both «sin embargo» and «en cambio» signal contrast, whereas sentence two presents a logical result/outcome of those calls home.",
         },
         {
           spec: { type: "text", accept: ["mientras tanto"] },
@@ -135,12 +135,12 @@ export const paper: ExamPaper = {
         },
       ],
       hints: [
-        "Test the relationship between sentence one (living between two languages) and sentence two (weekly family calls keep their Spanish vocabulary alive).",
+        "Test the relationship between sentence one (emigrants use each call home to recover the regional expressions of their childhood) and sentence two (weekly family calls keep their Spanish vocabulary alive).",
         "Does sentence two contradict sentence one, happen simultaneously, or follow logically as a consequence («therefore / consequently»)?",
       ],
       solution: [
-        "Sentence one explains the bilingual reality of young emigrants navigating two languages.",
-        "Sentence two states the logical consequence of that linguistic pressure: weekly family conversations help preserve their Spanish vocabulary alongside affection.",
+        "Sentence one explains that young emigrants, living between two languages, use every call home to recover the regional expressions of their childhood.",
+        "Sentence two states the logical consequence of that habit: weekly family conversations help preserve their Spanish vocabulary alongside affection.",
         "Only **Por consiguiente** («consequently / therefore») expresses cause-to-effect cohesion here.",
       ],
       commonError: "Defaulting to *sin embargo* whenever two sentences appear back-to-back without verifying whether the logic is contrast or consequence.",
@@ -191,7 +191,7 @@ export const paper: ExamPaper = {
       commandTerm: "Identify",
       strategy: "Extract an exact two-word compound noun phrase matching a lexical definition",
       question:
-        "📖 **[Texto B — Editorial educativa mexicana: *Algoritmos en el aula: ¿aliados o nueva desigualdad?*]**\n\n«En los institutos públicos de Monterrey, varios programas piloto de tutoría con inteligencia artificial ya permiten adaptar ejercicios de matemáticas y redacción al ritmo individual de cada estudiante. Sin embargo, al viajar hacia comunidades serranas de Oaxaca donde el internet es intermitente, el entusiasmo inicial choca con una persistente brecha digital que amenaza con ampliar las diferencias educativas.»\n\n**IB Reading — Búsqueda de sinónimos:** Encuentra en el texto la **expresión exacta de dos palabras** que significa *«desigualdad en el acceso y aprovechamiento de las tecnologías de la información»*. Escribe SOLO esas dos palabras.",
+        "📖 **[Texto B — Editorial educativo mexicano: *Algoritmos en el aula: ¿aliados o nueva desigualdad?*]**\n\n«En los institutos públicos de Monterrey, varios programas piloto de tutoría con inteligencia artificial ya permiten adaptar ejercicios de matemáticas y redacción al ritmo individual de cada estudiante. Sin embargo, al viajar hacia comunidades serranas de Oaxaca donde el internet es intermitente, el entusiasmo inicial choca con una persistente brecha digital que amenaza con ampliar las diferencias educativas.»\n\n**IB Reading — Búsqueda de sinónimos:** Encuentra en el texto la **expresión exacta de dos palabras** que significa *«desigualdad en el acceso y aprovechamiento de las tecnologías de la información»*. Escribe SOLO esas dos palabras.",
       answer: {
         type: "text",
         accept: ["brecha digital", "la brecha digital", "una brecha digital"],
@@ -227,11 +227,11 @@ export const paper: ExamPaper = {
       commandTerm: "Justify",
       strategy: "Reject exaggerated «por completo» statements using precise minimal textual quotes",
       question:
-        "📖 **[Texto B — Editorial educativa mexicana: *Algoritmos en el aula: ¿aliados o nueva desigualdad?*]**\n\n«Aunque los tutores virtuales corrigen errores gramaticales al instante y liberan tiempo administrativo, el informe del Ministerio descarta de plano que estas herramientas puedan reemplazar el acompañamiento humano del profesorado. La empatía pedagógica, la resolución de conflictos en el aula y el estímulo del pensamiento crítico continúan dependiendo de docentes bien preparados.»\n\n**Afirmación:** *«El informe ministerial prevé que la inteligencia artificial sustituirá por completo a los profesores en el aula.»*\n\nSelecciona el veredicto correcto con su **justificación mínima exacta**.",
+        "📖 **[Texto B — Editorial educativo mexicano: *Algoritmos en el aula: ¿aliados o nueva desigualdad?*]**\n\n«Aunque los tutores virtuales corrigen errores gramaticales al instante y liberan tiempo administrativo, el informe de la Secretaría descarta de plano que estas herramientas puedan reemplazar el acompañamiento humano del profesorado. La empatía pedagógica, la resolución de conflictos en el aula y el estímulo del pensamiento crítico continúan dependiendo de docentes bien preparados.»\n\n**Afirmación:** *«El informe de la Secretaría prevé que la inteligencia artificial sustituirá por completo a los profesores en el aula.»*\n\nSelecciona el veredicto correcto con su **justificación mínima exacta**.",
       options: [
         "Verdadero — «los tutores virtuales corrigen errores gramaticales al instante y liberan tiempo»",
         "Falso — «La empatía pedagógica, la resolución de conflictos en el aula y el estímulo»",
-        "Verdadero — «el informe del Ministerio descarta de plano que estas herramientas puedan reemplazar»",
+        "Verdadero — «el informe de la Secretaría descarta de plano que estas herramientas puedan reemplazar»",
         "Falso — «descarta de plano que estas herramientas puedan reemplazar el acompañamiento humano del profesorado»",
       ],
       answerIndex: 3,
@@ -252,7 +252,7 @@ export const paper: ExamPaper = {
       commandTerm: "Identify",
       strategy: "Match feminine singular pronoun «ella» to its exact feminine antecedent noun phrase",
       question:
-        "📖 **[Texto B — Editorial educativa mexicana: *Algoritmos en el aula: ¿aliados o nueva desigualdad?*]**\n\n«Repartir dispositivos electrónicos sin un plan pedagógico suele resultar ineficaz. De hecho, los maestros de las escuelas rurales reclaman formación práctica continua, pues sin **ella** las tabletas nuevas acaban acumulando polvo en un armario tras el primer trimestre.»\n\n**IB Reading — Referente pronominal:** ¿A qué expresión exacta del texto se refiere el pronombre **«ella»**? Escribe las tres palabras exactas del texto.",
+        "📖 **[Texto B — Editorial educativo mexicano: *Algoritmos en el aula: ¿aliados o nueva desigualdad?*]**\n\n«Repartir dispositivos electrónicos sin un plan pedagógico suele resultar ineficaz. De hecho, los maestros de las escuelas rurales reclaman formación práctica continua, pues sin **ella** las tabletas nuevas acaban acumulando polvo en un armario tras el primer trimestre.»\n\n**IB Reading — Referente pronominal:** ¿A qué expresión exacta del texto se refiere el pronombre **«ella»**? Escribe las tres palabras exactas del texto.",
       answer: {
         type: "text",
         accept: ["formación práctica continua", "la formación práctica continua", "formación práctica", "formación"],
@@ -288,7 +288,7 @@ export const paper: ExamPaper = {
       commandTerm: "Interpret",
       strategy: "Evaluate balanced concession markers to identify editorial tone and authorial purpose",
       question:
-        "📖 **[Texto B — Editorial educativa mexicana: *Algoritmos en el aula: ¿aliados o nueva desigualdad?*]**\n\n«No debemos rechazar la innovación por miedo, pero tampoco abrazarla con ingenuidad comercial. Si la inteligencia artificial llega acompañada de conectividad universal, formación docente y criterios éticos transparentes, podrá enriquecer la enseñanza pública; de lo contrario, solo profundizará las fracturas sociales existentes.»\n\n**IB Reading — Tono y propósito:** ¿Qué opción describe mejor el tono y el propósito principal de este editorial?",
+        "📖 **[Texto B — Editorial educativo mexicano: *Algoritmos en el aula: ¿aliados o nueva desigualdad?*]**\n\n«No debemos rechazar la innovación por miedo, pero tampoco abrazarla con ingenuidad comercial. Si la inteligencia artificial llega acompañada de conectividad universal, formación docente y criterios éticos transparentes, podrá enriquecer la enseñanza pública; de lo contrario, solo profundizará las fracturas sociales existentes.»\n\n**IB Reading — Tono y propósito:** ¿Qué opción describe mejor el tono y el propósito principal de este editorial?",
       options: [
         "Equilibrado y crítico: sopesar el potencial educativo de la IA frente a los riesgos de desigualdad",
         "Entusiasta y publicitario: convencer a los colegios de comprar plataformas comerciales de inmediato",
@@ -314,7 +314,7 @@ export const paper: ExamPaper = {
       strategy: "Structure a 4-mark comparison into 2 clear benefits vs 2 concrete structural barriers",
       marks: 4,
       question:
-        "📖 **[Texto B — Editorial educativa mexicana: *Algoritmos en el aula: ¿aliados o nueva desigualdad?*]**\n\n«En las aulas urbanas mejor equipadas, los asistentes de inteligencia artificial personalizan los ejercicios de práctica según las dificultades de cada alumno y ofrecen retroalimentación inmediata en redacción, lo que alivia parte de la carga administrativa de los profesores. Sin embargo, en numerosas comunidades rurales la realidad es muy distinta: la conexión eléctrica y el acceso a internet sufren cortes frecuentes, y el profesorado carece de talleres prácticos para integrar estas aplicaciones en el currículo oficial.»\n\n**IB Reading — Comparación textual (4 marks):** Based on the passage, contrast **in English (in your own words)** two educational opportunities offered by AI platforms with two structural barriers faced by rural schools.",
+        "📖 **[Texto B — Editorial educativo mexicano: *Algoritmos en el aula: ¿aliados o nueva desigualdad?*]**\n\n«En las aulas urbanas mejor equipadas, los asistentes de inteligencia artificial personalizan los ejercicios de práctica según las dificultades de cada alumno y ofrecen retroalimentación inmediata en redacción, lo que alivia parte de la carga administrativa de los profesores. Sin embargo, en numerosas comunidades rurales la realidad es muy distinta: la conexión eléctrica y el acceso a internet sufren cortes frecuentes, y el profesorado carece de talleres prácticos para integrar estas aplicaciones en el currículo oficial.»\n\n**IB Reading — Comparación textual (4 marks):** Based on the passage, contrast **in English (in your own words)** two educational opportunities offered by AI platforms with two structural barriers faced by rural schools.",
       modelAnswer:
         "**Two educational opportunities:**\n1. **Personalised practice:** AI platforms tailor exercises to each individual student's specific learning pace and weaknesses.\n2. **Instant feedback & reduced admin load:** Students receive immediate writing corrections while teachers spend less time on routine administrative marking.\n\n**Two structural barriers in rural schools:**\n3. **Unreliable infrastructure:** Rural communities experience frequent interruptions to electricity and internet connectivity.\n4. **Lack of practical teacher training:** Rural educators lack hands-on workshops showing how to integrate these digital tools meaningfully into the national curriculum.",
       markScheme: [

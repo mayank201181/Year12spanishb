@@ -202,6 +202,8 @@ const AUNQUE_T2: readonly AunqueCase[] = [
 interface AunqueT3Case {
   inf: string;
   subj: string;
+  /** What follows the verb (direct object or infinitive complement). */
+  obj: string;
   impSub: string;
   impSubAlt: string;
   presInd: string;
@@ -214,6 +216,7 @@ const AUNQUE_T3: readonly AunqueT3Case[] = [
   {
     inf: "duplicar",
     subj: "los gobiernos",
+    obj: "sus esfuerzos",
     impSub: "duplicaran",
     impSubAlt: "duplicasen",
     presInd: "duplican",
@@ -224,6 +227,7 @@ const AUNQUE_T3: readonly AunqueT3Case[] = [
   {
     inf: "tener",
     subj: "las provincias del interior",
+    obj: "fibra óptica y buenos trenes",
     impSub: "tuvieran",
     impSubAlt: "tuviesen",
     presInd: "tienen",
@@ -234,6 +238,7 @@ const AUNQUE_T3: readonly AunqueT3Case[] = [
   {
     inf: "invertir",
     subj: "las multinacionales",
+    obj: "millones en sostenibilidad",
     impSub: "invirtieran",
     impSubAlt: "invirtiesen",
     presInd: "invierten",
@@ -244,6 +249,7 @@ const AUNQUE_T3: readonly AunqueT3Case[] = [
   {
     inf: "aprobar",
     subj: "el parlamento",
+    obj: "una ley de paridad",
     impSub: "aprobara",
     impSubAlt: "aprobase",
     presInd: "aprueba",
@@ -254,6 +260,7 @@ const AUNQUE_T3: readonly AunqueT3Case[] = [
   {
     inf: "reducir",
     subj: "las megaciudades",
+    obj: "el tráfico privado",
     impSub: "redujeran",
     impSubAlt: "redujesen",
     presInd: "reducen",
@@ -264,6 +271,7 @@ const AUNQUE_T3: readonly AunqueT3Case[] = [
   {
     inf: "prohibir",
     subj: "las autoridades",
+    obj: "toda explotación maderera",
     impSub: "prohibieran",
     impSubAlt: "prohibiesen",
     presInd: "prohíben",
@@ -274,6 +282,7 @@ const AUNQUE_T3: readonly AunqueT3Case[] = [
   {
     inf: "lograr",
     subj: "la cumbre climática",
+    obj: "un acuerdo vinculante",
     impSub: "lograra",
     impSubAlt: "lograse",
     presInd: "logra",
@@ -284,6 +293,7 @@ const AUNQUE_T3: readonly AunqueT3Case[] = [
   {
     inf: "poder",
     subj: "cada consumidor",
+    obj: "comprar solo productos certificados",
     impSub: "pudiera",
     impSubAlt: "pudiese",
     presInd: "puede",
@@ -315,7 +325,7 @@ const aunqueMoodDrill: Drill = {
     if (tier === 3) {
       const c = rng.pick(AUNQUE_T3);
       const timeTag = rng.pick(["hoy mismo", "de inmediato", "este año", "en este momento"]);
-      const prompt = `${frame} (${c.context}), completa con el **imperfecto de subjuntivo** de **${c.inf}** (una palabra):\n*Aunque ${c.subj} ________ (${c.inf}) ${timeTag} sus esfuerzos, ${c.condClause}.*`;
+      const prompt = `${frame} (${c.context}), completa con el **imperfecto de subjuntivo** de **${c.inf}** (una palabra):\n*Aunque ${c.subj} ________ (${c.inf}) ${timeTag} ${c.obj}, ${c.condClause}.*`;
       traps.push({
         spec: { type: "text", accept: [c.presInd] },
         feedback: `Look at the conditional verb in the main clause — a contrary-to-fact hypothesis (“even if…”) pairs with **imperfect subjunctive** (**${c.impSub}**), not present indicative *${c.presInd}*.`,

@@ -428,7 +428,9 @@ const impersonalSubjuntivoDrill: Drill = {
       traps,
       solution: [
         gate.why,
-        `${verb.note} Correct form: **${ans}**.`,
+        gate.needsSubj
+          ? `${verb.note} Correct form: **${ans}**.`
+          : `No mood change is needed: use the ordinary present indicative. Correct form: **${ans}**.`,
       ],
     };
   },
@@ -595,7 +597,7 @@ const creenciasConectoresDrill: Drill = {
         traps,
         solution: [
           op.subj ? `*${op.text}* triggers the **present subjunctive**.` : `*${op.text}* affirms opinion → **present indicative**.`,
-          `${verb.note} Answer: **${ans}**.`,
+          op.subj ? `${verb.note} Answer: **${ans}**.` : `Answer: **${ans}**.`,
         ],
       };
     }
@@ -627,7 +629,7 @@ const creenciasConectoresDrill: Drill = {
         traps,
         solution: [
           hypothetical ? "Hypothetical concession ('even if') after *aunque* → **present subjunctive**." : "Known observable fact after *aunque* → **present indicative**.",
-          `${verb.note} Answer: **${ans}**.`,
+          hypothetical ? `${verb.note} Answer: **${ans}**.` : `Answer: **${ans}**.`,
         ],
       };
     }
