@@ -233,7 +233,7 @@ export const guide: TopicGuide = {
         "Master **`aunque` + indicative** (known fact) vs **`aunque` + subjunctive** (hypothetical 'even if'), and **`no creo que` + subjunctive**.",
       ],
       whyItWorks:
-        "On Criterion B (Message) and IO Criterion B2 (Interaction), examiners actively penalise cultural clichés (*«en España todos van a misa y bailan flamenco»*). Explaining *why* secular youth still join *Semana Santa* or why Andean designers reclaim *polleras* demonstrates genuine intercultural depth.",
+        "On Criterion B (Message) and IO Criterion B2 (Message: conversation), examiners actively penalise cultural clichés (*«en España todos van a misa y bailan flamenco»*). Explaining *why* secular youth still join *Semana Santa* or why Andean designers reclaim *polleras* demonstrates genuine intercultural depth.",
       strategies: [
         "**The 'Lejos de + infinitivo' Contrast Frame:** Use *«Lejos de destruir los valores familiares, las subculturas juveniles suelen ofrecer...»* to knock down a simplistic stereotype in one sleek C1 clause.",
         "**Pair Two Contrasting Regions:** Whenever asked about 'Hispanic beliefs', pair a highly secularised context (Spain / Uruguay) with a syncretic or pluralistic context (Oaxaca, Mexico / Andes) to prove regional nuance.",
@@ -278,7 +278,7 @@ export const guide: TopicGuide = {
         "### 3. Indigenous Languages in Latin America & Bilingual Identity\n" +
         "- **Quechua** (Peru, Bolivia, Ecuador — ~8–10 million speakers; gave Spanish *cancha, papa, cóndor, carpa*).\n" +
         "- **Guaraní** (Paraguay — uniquely co-official nationwide and spoken by a majority of non-indigenous and indigenous Paraguayans alike, producing everyday bilingual mixing known as *jopará*).\n" +
-        "- **Náhuatl** (Mexico — language of the Mexica/Aztec Empire; gave Spanish and English *chocolate, aguacate, tomate, chicle, tiza*).\n" +
+        "- **Náhuatl** (Mexico — language of the Mexica/Aztec Empire; gave Spanish *chocolate, aguacate, tomate, chicle, tiza* (and English *chocolate, avocado, tomato*)).\n" +
         "- **Maya** languages (Guatemala, Yucatán) and **Aimara** (Bolivia, Peru).\n" +
         "- **Spanglish & US Hispanic Identity:** Far from 'broken Spanish', linguists describe *el espanglish* (*code-switching* / *alternancia de códigos* like *«Vamos a parquear el carro y llamar para atrás»*) as a rule-governed marker of **bicultural identity** among US Latinos — though it sparks lively debate between purists and sociolinguists.",
       diagram: `<svg viewBox="0 0 520 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four-quadrant map of Hispanophone linguistic diversity covering Peninsular co-official languages, Rioplatense voseo, Latin American indigenous languages, and US Spanglish bilingualism">

@@ -308,7 +308,7 @@ const POR_PARA_T2: PorParaSpec[] = [
     prep: "por",
     reason: "**Substitution / acting on behalf of someone** uses **por**.",
     build: (v) => `Como Lucas estaba enfermo, yo presenté el proyecto ______ ${v}.`,
-    vars: ["él", "su equipo", "toda la clase", "mi compañero", "ambos grupos"],
+    vars: ["él", "su equipo", "todo su grupo", "mi compañero", "ambos grupos"],
   },
   {
     prep: "por",
@@ -327,7 +327,7 @@ const POR_PARA_T2: PorParaSpec[] = [
 const POR_PARA_T3: PorParaSpec[] = [
   {
     prep: "por",
-    reason: "**Estar por + infinitivo** means “to be **in favour of** / **yet to be done**”.",
+    reason: "**Quedar / estar por + infinitivo** means “**yet to be done**” (*estar por* + infinitive can also mean “to be in favour of”).",
     build: (v) => `Todavía quedan tres propuestas ______ ${v} antes de cerrar el acta. (meaning: yet to be voted/reviewed)`,
     vars: ["votar", "revisar", "aprobar", "evaluar", "traducir"],
   },

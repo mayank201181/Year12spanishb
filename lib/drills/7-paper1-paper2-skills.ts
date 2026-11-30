@@ -539,7 +539,7 @@ const SYN_TIER1: SynonymItem[] = [
     distractorWhy: "Careful with false friends! `salida` means 'exit', whereas **`éxito`** means 'success/triumph'.",
     extracts: [
       "El mercado comunitario de libros fue un enorme **éxito** en Salamanca, con colas hasta la salida principal.",
-      "La feria científica juvenil obtuvo un gran **éxito** en Guadalajara, superando toda salida prevista de entradas.",
+      "La feria científica juvenil obtuvo un gran **éxito** en Guadalajara, con colas que llegaban hasta la salida del recinto.",
       "El taller intergeneracional de cocina alcanzó un notable **éxito** en Oviedo, llenando la sala hasta la salida.",
       "El festival de cortometrajes tuvo un rotundo **éxito** en Valparaíso, con debates animados a la salida del cine.",
     ],
@@ -641,7 +641,7 @@ const SYN_TIER2: SynonymItem[] = [
     extracts: [
       "Muchas aldeas temen **carecer** de pediatra permanente, incluso tras disponer de una nueva carretera comarcal.",
       "Varios institutos lamentan **carecer** de laboratorios actualizados pese a disponer de pizarras digitales.",
-      "Algunas rutas ciclistas siguen por **carecer** de sombra estival, aunque pueden disponer de fuentes públicas.",
+      "Algunas rutas ciclistas suelen **carecer** de sombra estival, aunque pueden disponer de fuentes públicas.",
       "Numerosas familias jóvenes reconocen **carecer** de ahorros suficientes para disponer de vivienda propia.",
     ],
   },
@@ -667,7 +667,7 @@ const SYN_TIER2: SynonymItem[] = [
     distractor: "acortar",
     distractorWhy: "`acortar` means 'to shorten', opposite of `alargar` ('to lengthen/extend').",
     extracts: [
-      "El teletrabajo sin normas suele **alargar** la jornada laboral en lugar de acortar los tiempos de descanso.",
+      "El teletrabajo sin normas suele **alargar** la jornada laboral en lugar de acortar las horas de trabajo.",
       "Las obras en el puerto podrían **alargar** el trayecto ferroviario antes de acortar las conexiones regionales.",
       "Evitar las pantallas nocturnas ayuda a **alargar** las horas de sueño profundo y acortar el insomnio juvenil.",
       "Los bibliotecarios decidieron **alargar** el horario de exámenes sin acortar las actividades culturales del sábado.",
@@ -1811,7 +1811,7 @@ const HL_TIER2: ProofreadCase[] = [
     wrongWord: "toman",
     rightWord: "tomen",
     accept: ["tomen"],
-    extraTrap: { word: "tome", feedback: "Check plural subject `los gobiernos` — use 3rd-person plural **`tomen`**." },
+    extraTrap: { word: "tome", feedback: "Check the plural subject — use 3rd-person plural **`tomen`**." },
     sentences: [
       "Es imprescindible que los gobiernos **toman** medidas firmes contra la deforestación.",
       "Es imprescindible que las autoridades **toman** en cuenta la voz del alumnado.",
@@ -2235,12 +2235,12 @@ export const drills: Drill[] = [
             },
           ];
           return {
-            prompt: `**Paper 2 Listening (Podcast ${city}):**\n*«Aunque al principio reservamos el auditorio para el ${d1}, ${pivot} celebraremos ${ev} el ${d2} por la tarde.»*\n\nOn which **day of the week** (in Spanish, without article) will the event actually take place?`,
+            prompt: `**Paper 2 Listening (Podcast ${city}):**\n*«Al principio reservamos el auditorio para el ${d1}; ${pivot}, celebraremos ${ev} el ${d2} por la tarde.»*\n\nOn which **day of the week** (in Spanish, without article) will the event actually take place?`,
             answer: { type: "text", accept: [d2, `el ${d2}`], display: d2 },
             traps,
             hint: `Hold off locking \`${d1}\` — look strictly after the pivot **«${pivot}»**.`,
             solution: [
-              `Initial bait day: \`${d1}\` (introduced by *Aunque al principio*).`,
+              `Initial bait day: \`${d1}\` (introduced by *Al principio*).`,
               `After **«${pivot}»**, the confirmed day is **\`${d2}\`**.`,
             ],
           };

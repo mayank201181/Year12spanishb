@@ -31,13 +31,13 @@ const AUNQUE_T1: readonly AunqueCase[] = [
   },
   {
     inf: "llover",
-    subj: "el clima invernal",
+    subj: "en otoño",
     ind: "llueve",
     sub: "llueva",
     factTail: "varios embalses andaluces siguen en mínimos",
     hypTail: "los acuíferos tardarán años en recuperarse",
-    factCue: "con mayor irregularidad en la península",
-    hypCue: "intensamente el mes que viene",
+    factCue: "con fuerza en el norte de la península",
+    hypCue: "intensamente este año",
     note: "Stem-changing *o → ue*: present indicative *llueve*, present subjunctive *llueva*.",
   },
   {
@@ -53,13 +53,13 @@ const AUNQUE_T1: readonly AunqueCase[] = [
   },
   {
     inf: "existir",
-    subj: "normativas forestales",
+    subj: "las normativas forestales",
     ind: "existen",
     sub: "existan",
     factTail: "la tala clandestina continúa avanzando",
     hypTail: "sin inspectores locales no serán eficaces",
     factCue: "ya en la cuenca amazónica",
-    hypCue: "más sanciones internacionales en el futuro",
+    hypCue: "en todos los países en el futuro",
     note: "Plural *-ir* verb: present indicative *existen*, present subjunctive *existan*.",
   },
   {
@@ -97,13 +97,13 @@ const AUNQUE_T1: readonly AunqueCase[] = [
   },
   {
     inf: "faltar",
-    subj: "recursos hídricos",
+    subj: "los recursos hídricos",
     ind: "faltan",
     sub: "falten",
     factTail: "persisten fugas en las tuberías antiguas",
     hypTail: "garantizaremos el abastecimiento doméstico",
     factCue: "actualmente en el sureste peninsular",
-    hypCue: "lluvias durante la próxima primavera",
+    hypCue: "durante la próxima primavera",
     note: "Plural *-ar* verb: indicative *faltan*, subjunctive *falten*.",
   },
 ];
@@ -171,7 +171,7 @@ const AUNQUE_T2: readonly AunqueCase[] = [
     sub: "haya",
     factTail: "la burocracia retrasa su llegada al campo",
     hypTail: "su impacto dependerá de una buena gestión",
-    factCue: "ya disponibles para energías limpias",
+    factCue: "ya ayudas públicas para energías limpias",
     hypCue: "más fondos europeos en el próximo presupuesto",
     note: "Impersonal *haber*: indicative *hay*, present subjunctive *haya*.",
   },
@@ -963,7 +963,7 @@ const CONN_T1: readonly ConnectorCase[] = [
     note: "**Sin embargo** (always two separate words!) introduces a clean formal contrast.",
   },
   {
-    sentence: "________ ________ ________ existen leyes contra la deforestación, su vigilancia sigue siendo insuficiente.",
+    sentence: "________ ________ ________ ________ existen leyes contra la deforestación, su vigilancia sigue siendo insuficiente.",
     cue: "four-word concessive conjunction starting with **a** (before a conjugated verb!)",
     accept: ["a pesar de que"],
     display: "a pesar de que",
@@ -981,8 +981,8 @@ const CONN_T1: readonly ConnectorCase[] = [
 
 const CONN_T2: readonly ConnectorCase[] = [
   {
-    sentence: "________ ________ ________ ________ la minería aporta ingresos fiscales, sus secuelas ambientales perduran siglos.",
-    cue: "four-word HL/C1 concessive frame (“while it is true that…”)",
+    sentence: "________ ________ ________ ________ ________ la minería aporta ingresos fiscales, sus secuelas ambientales perduran siglos.",
+    cue: "five-word HL/C1 concessive frame (“while it is true that…”)",
     accept: ["si bien es cierto que"],
     display: "si bien es cierto que",
     note: "**Si bien es cierto que** + indicative concedes an opponent's premise politely before rebutting it.",
@@ -1027,7 +1027,7 @@ const CONN_T2: readonly ConnectorCase[] = [
 
 const CONN_T3: readonly ConnectorCase[] = [
   {
-    sentence: "________ ________ el comercio justo tenga un precio más alto, garantiza ingresos dignos al caficultor.",
+    sentence: "________ ________ el comercio justo tiene un precio más alto, garantiza ingresos dignos al caficultor.",
     cue: "two-word formal concessive conjunction starting with **s** (“although / while”)",
     accept: ["si bien"],
     display: "si bien",
@@ -1062,8 +1062,8 @@ const CONN_T3: readonly ConnectorCase[] = [
     note: "**Ahora bien** introduces a thoughtful qualification or caveat in C1 essays.",
   },
   {
-    sentence: "Se instalaron bibliotecas en las comunas ________ ________ ________ los jóvenes tuvieran espacios seguros.",
-    cue: "four-word formal purpose conjunction starting with **c** (“in order that”, always subjunctive)",
+    sentence: "Se instalaron bibliotecas en las comunas ________ ________ ________ ________ ________ los jóvenes tuvieran espacios seguros.",
+    cue: "five-word formal purpose conjunction starting with **c** (“in order that”, always subjunctive)",
     accept: ["con el fin de que", "con el objeto de que"],
     display: "con el fin de que",
     note: "**Con el fin de que** + subjunctive upgrades simple *para que* to Band 10–12 register.",

@@ -136,7 +136,7 @@ When the main-clause trigger is in the **Present, Future, Present Perfect, or Im
         "No subject change in a WEIRDO clause → use the **infinitive**, not *que + subjunctive* (*Quiero viajar*, NOT *Quiero que viaje*).",
         "Never place the **future tense** directly after *cuando, en cuanto, hasta que, tan pronto como* — use the **present subjunctive** (*cuando llegues*).",
         "**Certainty triggers indicative** (*creo que, es verdad que, es obvio que*); **negated certainty triggers subjunctive** (*no creo que, no es verdad que*).",
-        "Every **imperfect subjunctive** form is built 100% regularly from the **ellos preterite** minus *-ron* (including *fueran → fuera*, *supieron → supiera*, *durmieron → durmiera*) — and *nosotros* always carries a written accent (*habláramos, tuviéramos*).",
+        "Every **imperfect subjunctive** form is built 100% regularly from the **ellos preterite** minus *-ron* (including *fueron → fuera*, *supieron → supiera*, *durmieron → durmiera*) — and *nosotros* always carries a written accent (*habláramos, tuviéramos*).",
       ],
       whyItWorks:
         "Spanish separates what the speaker **asserts as real** (indicative) from what the speaker **projects, evaluates, doubts, or leaves open** (subjunctive). Because Paper 1 tasks constantly ask you to persuade, recommend reforms, and evaluate hypothetical consequences, the subjunctive is the grammatical engine of B2–C1 argumentation.",
@@ -327,7 +327,7 @@ When the main-clause trigger is in the **Present, Future, Present Perfect, or Im
 | **Carta formal** | Professional | Formal (*usted*) | Sender & recipient details, city & date, **Asunto:**, formal salutation (*Estimado/a Sr./Sra.…* + colon!), objective/polite tone, formal closing + full name. | *Estimado Sr. Alcalde:* / *Me dirijo a usted con el fin de…* … *Atentamente, / Reciba un cordial saludo,* |
 | **Informe** | Professional | Formal, objective | Clear factual title, **Para / De / Fecha**, introduction stating aim/data source, **numbered/titled subheadings**, objective findings, concise conclusions/recommendations. | *Informe sobre el uso del transporte escolar* · *1. Introducción · 2. Hallazgos · 3. Conclusiones* |
 | **Propuesta** | Professional | Formal, persuasive | Action-focused title, recipient/date, clear objective, rationale/problem analysis, **numbered action plan (steps, budget/feasibility)**, persuasive conclusion. | *Propuesta para reducir el desperdicio alimentario* · *Objetivos · Plan de acción · Beneficios previstos* |
-| **Folleto / Guía** | Professional | Semi-formal, engaging | Eye-catching title & slogan, short scannable sections with subheadings, bullet points/tips, imperative/exhortative verbs, practical info/contact call to action. | *¡Descubre un turismo responsable!* · *¿Sabías que…?* · *Más información en…* |
+| **Folleto / Guía** | Mass Media | Semi-formal, engaging | Eye-catching title & slogan, short scannable sections with subheadings, bullet points/tips, imperative/exhortative verbs, practical info/contact call to action. | *¡Descubre un turismo responsable!* · *¿Sabías que…?* · *Más información en…* |
 | **Artículo** | Mass Media | Semi-formal to formal | Engaging **headline**, **byline** (*Por…*), punchy lead paragraph (who/what/why), 2–3 subheadings, balanced evidence/quotes, memorable closing line. | *La revolución silenciosa del teletrabajo* — *Por Elena Vargas* |
 | **Editorial** | Mass Media | Formal, authoritative | Newspaper-style headline, **institutional voice (*nosotros* / impersonal)** — NO personal anecdotes or “I think”!, clear stance on a topical issue, persuasive conclusion. | *Desde este periódico consideramos imprescindible que…* / *Es hora de que la sociedad…* |
 | **Entrevista** | Mass Media | Semi-formal to formal | Headline, brief **contextual introduction** introducing the interviewee, clearly formatted **Q&A turns** (*Periodista:* / *Dra. Morales:*), brief closing wrap-up. | *Hoy conversamos con la Dra. Morales sobre…* · **P:** *¿Cómo surgió…?* **R:** *…* |
@@ -361,7 +361,7 @@ Every Paper 1 prompt gives **3 text-type choices**: one is **clearly the best ma
   <text x="221" y="198" font-family="system-ui,sans-serif" font-size="11" fill="#2b140c">• Carta formal</text>
   <text x="221" y="216" font-family="system-ui,sans-serif" font-size="11" fill="#2b140c">• Informe (subheadings)</text>
   <text x="221" y="234" font-family="system-ui,sans-serif" font-size="11" fill="#2b140c">• Propuesta (action plan)</text>
-  <text x="221" y="252" font-family="system-ui,sans-serif" font-size="11" fill="#2b140c">• Folleto / Guía</text>
+  <text x="221" y="252" font-family="system-ui,sans-serif" font-size="11" fill="#2b140c">• Correo formal</text>
   <text x="221" y="276" font-family="system-ui,sans-serif" font-size="10" font-style="italic" fill="#6b483a">Objective, structured, clear</text>
   <rect x="406" y="130" width="178" height="162" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
   <rect x="406" y="130" width="178" height="30" rx="10" fill="#7c3aed"/>
@@ -370,7 +370,7 @@ Every Paper 1 prompt gives **3 text-type choices**: one is **clearly the best ma
   <text x="416" y="198" font-family="system-ui,sans-serif" font-size="11" fill="#2b140c">• Artículo &amp; Editorial</text>
   <text x="416" y="216" font-family="system-ui,sans-serif" font-size="11" fill="#2b140c">• Entrevista (Q&amp;A)</text>
   <text x="416" y="234" font-family="system-ui,sans-serif" font-size="11" fill="#2b140c">• Discurso (rhetorical)</text>
-  <text x="416" y="252" font-family="system-ui,sans-serif" font-size="11" fill="#2b140c">• Reseña (review/verdict)</text>
+  <text x="416" y="252" font-family="system-ui,sans-serif" font-size="11" fill="#2b140c">• Reseña · Folleto / Guía</text>
   <text x="416" y="276" font-family="system-ui,sans-serif" font-size="10" font-style="italic" fill="#6b483a">Persuasive, public reach</text>
 </svg>`,
       diagramCaption:

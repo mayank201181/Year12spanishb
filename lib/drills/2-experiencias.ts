@@ -169,8 +169,8 @@ const ASPECT_TIER2: Array<{
     target: "imperfecto",
     answer: "veíamos",
     wrongAspect: "vimos",
-    template: (_s, place) => `Mientras caminábamos por la costa de ${place}, _____ (ver) decenas de barcos anclados.`,
-    reason: "Ongoing background observation paired with *mientras* takes the irregular *imperfecto* of *ver*: **veíamos**.",
+    template: (_s, place) => `Cada tarde, mientras caminábamos por la costa de ${place}, _____ (ver) decenas de barcos anclados.`,
+    reason: "Repeated habitual observation (*cada tarde*) takes the irregular *imperfecto* of *ver*: **veíamos**.",
   },
   {
     infinitive: "hacer",
@@ -187,7 +187,7 @@ const ASPECT_TIER2: Array<{
     target: "imperfecto",
     answer: "era",
     wrongAspect: "fue",
-    template: (_s, place) => `Antes de la llegada de los cruceros, ${place} _____ (ser) un lugar mucho más tranquilo.`,
+    template: (_s, place) => `Antes de la llegada de los cruceros, la zona de ${place} _____ (ser) un lugar mucho más tranquilo.`,
     reason: "Describing a past characteristic over an unbounded era (*antes de...*) uses the irregular *imperfecto* **era**.",
   },
   {
@@ -261,7 +261,7 @@ const ASPECT_TIER3: Array<{
     subjType: "yo",
     answer: "pude",
     wrongAspect: "podía",
-    template: (_s, place) => `Aquel lunes en ${place}, no _____ (poder = failed to) reservar entrada porque el cupo estaba agotado.`,
+    template: (_s, place) => `Aquel lunes en ${place}, yo no _____ (poder = failed to) reservar entrada porque el cupo estaba agotado.`,
     reason: "A completed failure to do something takes *no poder* in the *indefinido*: **pude**.",
   },
   {
@@ -490,7 +490,7 @@ const pluscuamperfectoSecuencia: Drill = {
         feedback: `That's the present perfect (*${presentAux} ${v.part}*). Before another past event (*antes de llegar*), use the *pluscuamperfecto*: **${ans}**.`,
       });
       return {
-        prompt: `Write the two-word *pretérito pluscuamperfecto* of **${v.inf}** (${subj.label}):\n*«Antes de instalarse en ${city}, ${subj.text} ya _____ ${v.obj}.»*`,
+        prompt: `Write the two-word *pretérito pluscuamperfecto* of **${v.inf}** (${subj.label}):\n*«Antes de la mudanza a ${city}, ${subj.text} ya _____ ${v.obj}.»*`,
         answer: { type: "text", accept: [ans] },
         traps,
         hint: `Combine the *imperfecto* of *haber* (**${subj.aux}**) with the regular past participle (*-ado / -ido*).`,
@@ -965,7 +965,7 @@ const SOLER_ACTIVITIES = [
   "prolongar la sobremesa los domingos hasta las seis",
   "ayudar a las comisiones falleras en el taller",
   "tejer alfombras de aserrín durante toda la madrugada",
-  "reunirse con los padrinos antes de la quinceañera",
+  "visitar a los padrinos antes de la quinceañera",
   "encender velas en el cementerio de Oaxaca",
 ] as const;
 
@@ -1023,7 +1023,7 @@ const tradicionesRitosCultura: Drill = {
     if (rng.bool(0.55)) {
       const s = rng.pick(SOLER_SUBJECTS);
       const act = rng.pick(SOLER_ACTIVITIES);
-      const era = rng.pick(["Antiguamente,", "Hace décadas,", "De pequeños,", "En tiempos de mis abuelos,"]);
+      const era = rng.pick(["Antiguamente,", "Hace décadas,", "En aquella época,", "En tiempos de mis abuelos,"]);
       traps.push({
         spec: { type: "text", accept: [s.bad] },
         feedback: `*Soler* is defective and NEVER takes the *pretérito indefinido* (*${s.bad}*); past customs always take the *imperfecto* (**${s.form}**).`,
@@ -1201,7 +1201,7 @@ const HL_SUBJ_VERBS: SubjVerb[] = [
       nosotros: ["fuéramos", "fuésemos"],
     },
     presentSubjTrap: { yo_el: "sea", ellos: "sean", nosotros: "seamos" },
-    contextObj: "capaz de tender puentes entre ambas culturas",
+    contextObj: "un puente entre ambas culturas",
   },
   // Tier 3: compound / j-stem / stem-changing preterites & nosotros focus
   {

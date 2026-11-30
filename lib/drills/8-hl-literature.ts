@@ -334,10 +334,10 @@ const vozNarrativaDrill: Drill = {
         },
       );
       return {
-        prompt: `Read this original Spanish literary extract:\n> *«Aquel martes decidí abandonar la casa antes del alba. Tomé ${secret} con manos temblorosas y crucé ${place} sabiendo que mi propia vida jamás volvería a ser la misma.»*\n\nIdentify the exact Spanish **narrative voice** (two words).`,
+        prompt: `Read this original Spanish literary extract:\n> *«Aquel martes decidí abandonar la casa antes del alba. Tomé ${secret} con manos temblorosas y me detuve ${place} sabiendo que mi propia vida jamás volvería a ser la misma.»*\n\nIdentify the exact Spanish **narrative voice** (two words).`,
         answer: { type: "text", accept: ["narrador protagonista", "el narrador protagonista"], display: "narrador protagonista" },
         traps,
-        hint: "Notice the first-person verbs (*decidí, tomé, crucé*) recounting the speaker's OWN central turning point.",
+        hint: "Notice the first-person verbs (*decidí, tomé, me detuve*) recounting the speaker's OWN central turning point.",
         solution: [
           "A first-person voice narrating their own central drama is a **narrador protagonista**.",
         ],
@@ -370,7 +370,7 @@ const vozNarrativaDrill: Drill = {
       traps.push(
         {
           spec: { type: "text", accept: ["monólogo interior", "el monólogo interior"] },
-          feedback: "Notice the passage stays in **third person past** (*miró*, *apretó*) while weaving in her unspoken questions without quotation marks — that exact technique is **estilo indirecto libre**.",
+          feedback: "Notice the passage stays in **third person past** (*se detuvo*, *guardó*) while weaving in her unspoken questions without quotation marks — that exact technique is **estilo indirecto libre**.",
         },
       );
       return {
@@ -422,7 +422,7 @@ const vozNarrativaDrill: Drill = {
       },
     );
     return {
-      prompt: `Read this original Spanish literary extract:\n> *«Todos mienten cuando dicen que destruí ${secret} por rencor ${place}. Solo lo quemé para salvar a ${m} de sí mismo; nadie más comprende mi absoluta generosidad.»*\n\nWrite the exact Spanish term for this biased, self-contradicting narrator (three words).`,
+      prompt: `Read this original Spanish literary extract:\n> *«Todos mienten cuando dicen que destruí ${secret} por rencor ${place}. Solo actué así para salvar a ${m} de sí mismo; nadie más comprende mi absoluta generosidad.»*\n\nWrite the exact Spanish term for this biased, self-contradicting narrator (three words).`,
       answer: {
         type: "text",
         accept: ["narrador poco fiable", "el narrador poco fiable", "narrador no fiable", "el narrador no fiable"],

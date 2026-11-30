@@ -68,7 +68,7 @@ export const guide: TopicGuide = {
             "How can you connect Antoni Gaudí's *La Sagrada Família* to *Ingenio humano* without merely describing it as 'a famous tourist church in Barcelona'?",
           steps: [
             "Name the engineering principle: **la biomímesis** (biomimicry)—Gaudí studied hanging chains (*arcos catenarios*) and forest canopies to distribute weight without heavy external buttresses.",
-            "Connect to modern technology: today's architects use **impresión 3D** and **diseño paramétrico** to finish Gaudí's 19th-century geometrical models.",
+            "Connect to modern technology: today's architects use **impresión 3D** and **diseño paramétrico** to realise Gaudí's early-20th-century geometrical models.",
             "Evaluate the cultural tension: balance **patrimonio arquitectónico** (heritage) against **masificación turística** (overtourism) in Barcelona.",
           ],
           answer:
@@ -502,7 +502,7 @@ export const guide: TopicGuide = {
       {
         title: "La Sagrada Família: Biomimicry Meets 3D Parametric Design",
         detail:
-          "Antoni Gaudí worked out Barcelona's basilica geometry in the 1880s using upside-down hanging chains (*arcos catenarios*). A century later, architects use 3D scanning and CNC stone milling to realise his intricate hyperboloid vaults.",
+          "Antoni Gaudí took over Barcelona's basilica in 1883 and refined its geometry over four decades, testing forms with upside-down hanging chains (*arcos catenarios*). A century later, architects use 3D scanning and CNC stone milling to realise his intricate hyperboloid vaults.",
         emoji: "⛪",
       },
       {

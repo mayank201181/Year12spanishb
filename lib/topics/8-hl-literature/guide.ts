@@ -9,7 +9,7 @@ export const guide: TopicGuide = {
   summary:
     "Master transferable HL literary-extract analysis on ANY two Hispanic works (zero prescribed set texts): 20-minute prep protocol, authentic Spanish literary metalanguage, bridging extract → whole work → Prescribed Theme, and top-band FA2029 Individual Oral discussion.",
   intro:
-    "At Higher Level, IB Spanish B requires you to study **two literary works originally written in Spanish**, chosen freely by your teacher — **there is no IB prescribed set-text list**. In your **HL Individual Oral (25% of your final grade, 30 marks)**, you receive two ~300-word extracts (one from each studied work), pick one, prepare for **20 minutes**, deliver a **3–4 minute** analytical presentation, and sustain two spontaneous discussions totalling **12–15 minutes**. Every skill in this guide is 100% transferable to any novel, play, short-story collection, or poetry volume from Spain or Latin America. Whenever a classic Hispanic text is cited for illustration, it is explicitly marked **[Example work — not a set text]**. *(Provisional: aligned to the published FA2029 subject brief; full guide due Feb 2027.)*",
+    "At Higher Level, IB Spanish B requires you to study **two literary works originally written in Spanish**, chosen freely by your teacher — **there is no IB prescribed set-text list**. In your **HL Individual Oral (25% of your final grade, 30 marks)**, you receive two ~300-word extracts (one from each studied work), pick one, prepare for **20 minutes**, deliver a **3–4 minute** analytical presentation, and sustain two spontaneous discussions (4–5 and 5–6 minutes), for **12–15 minutes** in total. Every skill in this guide is 100% transferable to any novel, play, short-story collection, or poetry volume from Spain or Latin America. Whenever a classic Hispanic text is cited for illustration, it is explicitly marked **[Example work — not a set text]**. *(Provisional: aligned to the published FA2029 subject brief; full guide due Feb 2027.)*",
 
   guide: [
     // =========================================================================
@@ -40,7 +40,7 @@ Treat those 20 minutes like a surgical checklist rather than a panicked writing 
 4. **Minutes 13–18 — Draft ≤10 Micro-Bullets (*Guion de hasta 10 viñetas*):** Write **8–10 short cue bullets** (ideally 4–8 words each — NEVER full prose sentences). Organise them across four presentation blocks: *Contexto/Tesis → Análisis cercano → Obra completa y cultura → Reflexión temática*.
 5. **Minutes 18–20 — Silent Rehearsal of Opening & Pivot (*Ensayo mental*):** Mentally rehearse your first two sentences in natural B2–C1 Spanish (naming author, title, moment in plot, and central thesis) and your transition into the wider work so you enter the room calm and authoritative.
 
-### Sample Original ~270-Word Close-Reading Extract
+### Sample Original ~210-Word Close-Reading Extract
 *(Original practice passage written in the style of Hispanic rural psychological realism — self-contained for transferable technique practice.)*
 
 > *«Desde la ventana del segundo piso, Elena observaba cómo el polvo de la carretera volvía a borrar las huellas del último autobús. En San Lorenzo nadie se marchaba del todo; los que partían hacia la capital dejaban siempre una silla vacía en el comedor y un silencio más pesado que la cal de los muros. Su abuela cosía junto al brasero sin levantar la vista, contando las puntadas como si con cada hilo pudiera remendar los años perdidos.*

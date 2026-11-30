@@ -396,7 +396,7 @@ Every IB Paper 1 prompt hides four explicit signals. Underline them in the exam 
         {
           title: "Decoding Register & Regional Lexis in a Dialogue",
           problem:
-            "Transcript (Colombian student speaking to a Spanish exchange host): *«¿Sabés qué? En mi colegio nos prohibieron sacar el celular en clase, aunque en la biblioteca todavía podemos usar la computadora para investigar.»* Identify two Latin American lexical items and their Peninsular Spanish equivalents.",
+            "Transcript (Argentine student speaking to a Spanish exchange host): *«¿Sabés qué? En mi colegio nos prohibieron sacar el celular en clase, aunque en la biblioteca todavía podemos usar la computadora para investigar.»* Identify two Latin American lexical items and their Peninsular Spanish equivalents.",
           steps: [
             "**Lexical item 1:** `el celular` (Latin America) = **`el móvil`** (Spain).",
             "**Lexical item 2:** `la computadora` (Latin America; also `el computador` in Colombia/Chile) = **`el ordenador`** (Spain).",
@@ -415,7 +415,7 @@ Every IB Paper 1 prompt hides four explicit signals. Underline them in the exam 
         "Authentic spoken Spanish is full of natural hesitation, qualification, and perspective-shifting — IB Listening tasks mirror real-life radio and interviews by testing whether you follow the **complete arc of an utterance** instead of cherry-picking isolated cognates.",
       strategies: [
         "Practise **shadow-note coding**: draw a quick strike-through arrow (`mar → mié`, `40 → 18 → 35`) during Play 1 so you visually track how a speaker revises facts.",
-        "Listen weekly to 5 minutes of varied Hispanophone podcasts (e.g., *Radio Ambulante* for Latin America + *RNE / Hoy por Hoy* for Spain) at 1.0x speed without subtitles first, then replay with transcript to spot every pivot.",
+        "Listen weekly to 5 minutes of varied Hispanophone podcasts (e.g., *Radio Ambulante* for Latin America + *RNE* or Cadena SER's *Hoy por Hoy* for Spain) at 1.0x speed without subtitles first, then replay with transcript to spot every pivot.",
         "On listening gap-fills, check grammar fit immediately after Play 2 (e.g., if the printed line ends with `las`, your missing word must be feminine plural!).",
       ],
       thinkDeeper:
@@ -431,7 +431,7 @@ Every IB Paper 1 prompt hides four explicit signals. Underline them in the exam 
       level: "HL",
       discovery: {
         problem:
-          "Read this 48-word draft written by a strong Year 12 HL student aiming for Band 10–12 on Criterion A:\n\n*«Es imprescindible que los gobiernos toman medidas urgentes para solucionar el problema medioambiental, porque si no hacemos nada hoy, las consecuencias seran muy grave. Ademas, muchas personas piensan que la economia es mas importante que el planeta, pero yo creo que necesitamos buscar un equilibrio.»*\n\nCount how many **Criterion A slips** (subjunctive, gender/number agreement, missing *tildes*) are hiding in those two sentences — and spot what makes the phrasing feel like **Band 7–8** rather than **Band 11–12**.",
+          "Read this 45-word draft written by a strong Year 12 HL student aiming for Band 10–12 on Criterion A:\n\n*«Es imprescindible que los gobiernos toman medidas urgentes para solucionar el problema medioambiental, porque si no hacemos nada hoy, las consecuencias seran muy grave. Ademas, muchas personas piensan que la economia es mas importante que el planeta, pero yo creo que necesitamos buscar un equilibrio.»*\n\nCount how many **Criterion A slips** (subjunctive, gender/number agreement, missing *tildes*) are hiding in those two sentences — and spot what makes the phrasing feel like **Band 7–8** rather than **Band 11–12**.",
         idea:
           "There are **6 concrete accuracy slips**: (1) `toman` → **`tomen`** (subjunctive after `es imprescindible que`), (2) `seran` → **`serán`**, (3) `muy grave` → **`muy graves`** (plural agreement with `las consecuencias`), (4) `Ademas` → **`Además`**, (5) `economia` → **`economía`**, (6) `mas` → **`más`**. Stylistically, phrases like *«muy graves»*, *«pero yo creo que»*, and *«necesitamos buscar»* read as clean IGCSE/B1; upgrading them to **`devastadoras`**, **`si bien es cierto que..., no obstante conviene...`**, and **`de ahí que resulte prioritario hallar un equilibrio`** lifts the script straight into **Band 10–12**!",
       },

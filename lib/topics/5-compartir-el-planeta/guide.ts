@@ -144,7 +144,7 @@ Notice the crucial structural difference: **a pesar de** (without *que*) takes a
 - **Resolución de conflictos y memoria histórica:** How do societies heal after dictatorship or civil war?
   - **Colombia:** The 2016 *Acuerdo de Paz* and the *Comisión de la Verdad* pursue **justicia restaurativa**, **reparación a las víctimas**, and **reconciliación**.
   - **España:** Debates around the *Ley de Memoria Democrática* examine how to honour victims of the Civil War and Francoist dictatorship while fostering civic coexistence (**convivencia**).
-  - **Argentina & Chile:** Organisations such as the *Abuelas de Plaza de Mayo* pioneered forensic truth-seeking under the banner **Memoria, Verdad y Justicia**.
+  - **Argentina:** Organisations such as the *Abuelas de Plaza de Mayo* pioneered forensic truth-seeking under the banner **Memoria, Verdad y Justicia**.
 
 ### High-Impact Advocacy Grammar (Subjunctive of Influence & Value Judgements)
 
@@ -242,7 +242,7 @@ Notice the crucial structural difference: **a pesar de** (without *que*) takes a
       whyItWorks:
         "Criterion B (Message) awards top marks when ideas are developed with cultural depth rather than translated English platitudes. Citing *la consulta previa*, *la Comisión de la Verdad*, or *la brecha salarial* shows genuine intercultural engagement with the Hispanophone world.",
       strategies: [
-        "Use **vulnerar** or **conculcar** instead of the anglicised verb *violar* when referring to abstract human rights (*vulnerar los derechos fundamentales*).",
+        "Use **vulnerar** or **conculcar** instead of the everyday verb *violar* when referring to abstract human rights (*vulnerar los derechos fundamentales*).",
         "In Paper 2 Reading, pay close attention to **tone** in human-rights articles: distinguish objective reporting (*informa*, *señala*) from denunciation (*denuncia*, *condena*, *reivindica*).",
         "For the Individual Oral, link a visual stimulus (SL) or literary extract (HL) directly to one specific Hispanophone right or historical-memory debate.",
       ],
@@ -276,7 +276,7 @@ Notice the crucial structural difference: **a pesar de** (without *que*) takes a
 |---|---|---|---|
 | **Artículo de opinión** | Mass media | Semi-formal / engaging; general readership | Evaluating fast fashion vs ethical consumption |
 | **Propuesta** | Professional | Formal (*usted/ustedes*); council or committee | Proposing a rural broadband & youth-housing plan for *la España vaciada* |
-| **Folleto informativo** | Professional | Direct, persuasive (*tú/usted*); local citizens | Promoting a school/town fair-trade campaign |
+| **Folleto informativo** | Mass media | Direct, persuasive (*tú/usted*); local citizens | Promoting a school/town fair-trade campaign |
 | **Carta al director** | Mass media | Formal (*Estimado/a director/a*); newspaper editor | Reacting critically to a news report on gentrification or water waste |`,
       diagram: `<svg viewBox="0 0 640 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mirror comparison between España vaciada rural depopulation and Latin American megacities">
   <rect x="0" y="0" width="640" height="240" rx="14" fill="#fdf7f4" stroke="#eed3c6" stroke-width="1.5"/>
@@ -560,7 +560,7 @@ Because *de ahí que* refers back to a cause already known and focuses on its lo
       },
       {
         front: "vulnerar los derechos humanos / la impunidad",
-        back: "to violate human rights (more idiomatic than *violar*) / impunity (lack of accountability).",
+        back: "to violate human rights (more formal than *violar*) / impunity (lack of accountability).",
         level: "SL",
       },
       {

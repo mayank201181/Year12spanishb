@@ -2,7 +2,7 @@ import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
   hook:
-    "Every summer, over 15 million tourists walk Barcelona's narrow Gothic Quarter—while on the other side of the Atlantic, hundreds of thousands of families leave their hometowns in search of opportunity, packing recipes, idioms, and marigold petals in their suitcases. In **Experiencias**, you discover how travel, rituals, and migration are never just chapters in a passport—they are living forces that remake language, cities, and identity.",
+    "Every year, over 15 million tourists walk Barcelona's narrow Gothic Quarter—while on the other side of the Atlantic, hundreds of thousands of families leave their hometowns in search of opportunity, packing recipes, idioms, and marigold petals in their suitcases. In **Experiencias**, you discover how travel, rituals, and migration are never just chapters in a passport—they are living forces that remake language, cities, and identity.",
   didYouKnow: [
     "In **Barcelona**, the city council announced plans to phase out more than 10,000 licensed tourist apartments (*pisos turísticos*) by 2028 so housing can return to local residents—a landmark test case in Europe's debate over *turistificación*.",
     "To protect the fragile ecosystem of Ecuador's **Islas Galápagos**, visitors undergo strict biosecurity bag inspections on arrival and follow certified naturalist guides along designated paths so wildlife habitats never exceed their *capacidad de carga*.",

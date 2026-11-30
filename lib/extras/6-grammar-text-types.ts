@@ -2,7 +2,7 @@ import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
   hook:
-    "Why can a single vowel flip *Busco un médico que habla quechua* (“I’m looking for Dr García”) into *Busco un médico que hable quechua* (“Does one even exist?”) — and why can picking a *blog* instead of a *propuesta* cost you 4 marks on Paper 1 before the examiner finishes paragraph one? Welcome to the engine room of Band 10–12 IB Spanish B.",
+    "Why can a single vowel flip *Busco a un médico que habla quechua* (“I’m looking for Dr García”) into *Busco un médico que hable quechua* (“Does one even exist?”) — and why can picking a *blog* instead of a *propuesta* cost you 4 marks on Paper 1 before the examiner finishes paragraph one? Welcome to the engine room of Band 10–12 IB Spanish B.",
   didYouKnow: [
     "Spanish is one of the very few living languages with **two completely interchangeable imperfect subjunctive endings** (*hablara* and *hablase*) — a historical accident from Latin’s pluperfect indicative (*cantaveram → cantara*) merging with its pluperfect subjunctive (*cantavissem → cantase*)!",
     "Spanish even possesses a **future subjunctive** (*hablare, fuere, hubiere*), mostly retired from modern speech yet still alive in Spanish constitutional law and classic proverbs such as *“Donde fueres, haz lo que vieres”* (“When in Rome, do as the Romans do”).",
@@ -16,7 +16,7 @@ export const extras: TopicExtras = {
       title: "The Paper 1 Text-Type Speed-Triage Challenge",
       emoji: "🗂️",
       materials: [
-        "12 index cards naming IB text types (*diario, carta informal, correo electrónico, blog, carta formal, informe, propuesta, folleto, artículo, editorial, entrevista, discurso, reseña*)",
+        "13 index cards naming IB text types (*diario, carta informal, correo electrónico, blog, carta formal, informe, propuesta, folleto, artículo, editorial, entrevista, discurso, reseña*)",
         "A 60-second timer and 5 past Paper 1 prompts",
       ],
       steps: [

@@ -118,7 +118,7 @@ export const paper: ExamPaper = {
       commandTerm: "Identify",
       strategy: "Diagnose logical relationship (cause → consequence) in IB Reading gap-fill cohesion",
       question:
-        "📖 **[Texto A — Artículo cultural: *La sobremesa digital de una generación emigrada*]**\n\n«Al vivir entre dos idiomas, muchos emigrantes jóvenes alternan expresiones del país de acogida con giros regionales de su infancia. **[___]**, sus conversaciones semanales con la familia no solo transmiten afecto, sino que también mantienen viva su riqueza léxica en español.»\n\n**IB Reading — Cohesión textual:** Elige el conector exacto del recuadro que encaja lógicamente en **[___]**:\n\n`sin embargo` · `por consiguiente` · `en cambio` · `mientras tanto`\n\nEscribe SOLO el conector correcto en español.",
+        "📖 **[Texto A — Artículo cultural: *La sobremesa digital de una generación emigrada*]**\n\n«Al vivir entre dos idiomas, muchos emigrantes jóvenes aprovechan cada llamada a casa para recuperar los giros regionales de su infancia. **[___]**, sus conversaciones semanales con la familia no solo transmiten afecto, sino que también mantienen viva su riqueza léxica en español.»\n\n**IB Reading — Cohesión textual:** Elige el conector exacto del recuadro que encaja lógicamente en **[___]**:\n\n`sin embargo` · `por consiguiente` · `en cambio` · `mientras tanto`\n\nEscribe SOLO el conector correcto en español.",
       answer: {
         type: "text",
         accept: ["por consiguiente", "Por consiguiente"],

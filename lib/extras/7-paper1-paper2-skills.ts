@@ -9,7 +9,7 @@ export const extras: TopicExtras = {
     "On **Paper 1**, choosing the single *most appropriate* text type out of the 3 offered unlocks Band 5–6 on Criterion C (20% of the paper) — and simultaneously lifts Criteria A and B because register (`tú` vs `usted`) and paragraph layout naturally click into place.",
     "In **Paper 2 Reading True/False + Justification** questions, copying one extra irrelevant or contradictory clause after the right phrase can turn a 1-mark answer into **0 marks** because IB examiners cannot verify you pinpointed the exact proof.",
     "Spanish is spoken natively across **more than 20 countries** — which is why IB Paper 2 Listening intentionally pairs Peninsular Spanish (*distinción* `/θ/`, `vosotros`, `ordenador`) with Latin American accents (*seseo* `/s/`, Rioplatense *voseo* and *sheísmo*, `computadora`, `celular`).",
-    "Psycholinguistic eye-tracking studies show that when writers re-read their own drafts for overall meaning, their brain silently auto-fills missing *tildes* and wrong verb endings — which is why single-pass **T-C-S-P-V** proofreading catches up to three times more errors.",
+    "Proofreading research suggests that when writers re-read their own drafts for overall meaning, their brain silently auto-fills missing *tildes* and wrong verb endings — which is why single-pass **T-C-S-P-V** proofreading catches far more errors.",
     "The **FA2029 IB Language B Subject Brief** (provisional; full guide due February 2027) sharpens the focus on **critical thinking and authentic conceptual understanding** — rewarding HL essays that anticipate and refute counter-arguments (*Si bien es cierto que..., no obstante...*) rather than listing one-sided points.",
   ],
 
