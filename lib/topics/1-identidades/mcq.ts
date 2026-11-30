@@ -161,11 +161,11 @@ export const mcqPapers: Paper[] = [
           "soportar",
           "atenderse",
           "apoyar",
-          "asistir",
+          "aguantar",
         ],
         answerIndex: 2,
         explanation:
-          "*Apoyar* (or *respaldar*) means 'to support'. *Soportar* is a notorious false friend meaning 'to endure / put up with', while *asistir* without *a* rarely means 'support' in this context (usually *asistir a* = 'to attend').",
+          "*Apoyar* (or *respaldar*) means 'to support'. *Soportar* is a notorious false friend meaning 'to endure / put up with', and *aguantar* is a near-synonym of *soportar* ('to put up with').",
         hints: [
           "Watch out for the classic false friend *soportar*, which means 'to tolerate/endure'.",
           "Choose the natural Spanish verb meaning 'to support' emotionally.",
@@ -400,14 +400,14 @@ export const mcqPapers: Paper[] = [
         question:
           "Select the exact verb form to express a **known, observable fact** after `aunque`:\n\n*«Aunque la asistencia semanal a misa _____ en España durante las últimas décadas, las fiestas locales siguen uniendo a los barrios.»*",
         options: [
-          "haya disminuido",
+          "haber disminuido",
           "ha disminuido",
           "disminuya",
-          "disminuyera",
+          "disminuyendo",
         ],
         answerIndex: 1,
         explanation:
-          "When **`aunque`** concedes a **verified real fact** ('although / even though it is true that...'), Spanish uses the **indicative** (*ha disminuido*). Subjunctive (*haya disminuido / disminuya*) would turn the clause into a hypothetical or unverified possibility ('even if').",
+          "When **`aunque`** concedes a **verified real fact** ('although / even though it is true that...'), Spanish uses the **indicative** (*ha disminuido*). The indicative is the form that asserts the fact as information; present subjunctive *disminuya* would read as a hypothetical 'even if', and an infinitive or gerund cannot follow *aunque* here. (A perfect subjunctive after *aunque* can also present a known fact as shared background, so it is not offered as a distractor.)",
         hints: [
           "Check the stem: is the writer stating a real statistical trend or an imaginary scenario?",
           "Known real fact after *aunque* → indicative; hypothetical 'even if' → subjunctive.",
@@ -987,14 +987,14 @@ export const mcqPapers: Paper[] = [
         question:
           "[HL] Choose the sentence that uses **dar por sentado** accurately with the correct mood when negated:",
         options: [
-          "No debemos dar por sentado que las lenguas indígenas sobreviven sin inversión pública.",
+          "No debemos dar por sentado que las lenguas indígenas sobreviviendo sin inversión pública.",
           "No debemos dar por sentado que las lenguas indígenas sobrevivir sin inversión pública.",
           "Debemos dar por sentado que las lenguas indígenas sobrevivan sin inversión pública.",
           "No debemos dar por sentado que las lenguas indígenas sobrevivan sin inversión pública.",
         ],
         answerIndex: 3,
         explanation:
-          "*No dar por sentado que* ('not to take for granted that') negates certainty and triggers the **present subjunctive** (**sobrevivan**). Affirmative *dar por sentado que* would take indicative, and *que + infinitive* is ungrammatical.",
+          "*No dar por sentado que* ('not to take for granted that') negates certainty and triggers the **present subjunctive** (**sobrevivan**). Affirmative *dar por sentado que* would take indicative (also heard after the negated form, so it is not offered here), and *que* + infinitive or gerund is ungrammatical.",
         hints: [
           "*Dar por sentado* means 'to take for granted'; negating it introduces uncertainty/denial.",
           "Negated certainty + *que* demands the subjunctive mood (*sobrevivan*).",

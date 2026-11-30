@@ -15,7 +15,7 @@ export const practice: TopicPractice = {
       question:
         "Conjugate **fomentar** (*nosotros*, present subjunctive) to complete this healthy-lifestyle recommendation:\n\n*«Es imprescindible que _____ hábitos alimentarios equilibrados desde pequeños.»*",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["fomentemos"],
         display: "fomentemos",
       },
@@ -46,7 +46,7 @@ export const practice: TopicPractice = {
       question:
         "Complete with the exact present subjunctive form of **reducir** (*nosotros*):\n\n*«Urge que _____ el consumo diario de alimentos ultraprocesados.»*",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["reduzcamos"],
         display: "reduzcamos",
       },
@@ -81,7 +81,7 @@ export const practice: TopicPractice = {
       question:
         "Conjugate **aumentar** (3rd person singular) in the correct mood (indicative or subjunctive):\n\n*«Es innegable que la falta crónica de sueño _____ la ansiedad en los adolescentes.»*",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["aumenta"],
         display: "aumenta",
       },
@@ -136,7 +136,7 @@ export const practice: TopicPractice = {
       question:
         "Complete this negated opinion statement using the present subjunctive of **destruir** (3rd person plural):\n\n*«No creo que las subculturas urbanas _____ la cohesión familiar.»*",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["destruyan"],
         display: "destruyan",
       },
@@ -167,7 +167,7 @@ export const practice: TopicPractice = {
       question:
         "Give the exact Rioplatense **voseo** present indicative form of **tener** (include the written accent):\n\n*«Vos _____ que cuidar mejor tu salud mental.»*",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["tenés"],
         display: "tenés",
       },
@@ -200,7 +200,7 @@ export const practice: TopicPractice = {
         "Name the pre-Roman **language isolate** co-official in Spain's País Vasco and northern Navarra (one Spanish word).",
       answer: {
         type: "text",
-        accept: ["euskera", "el euskera", "vasco", "el vasco"],
+        accept: ["euskera", "el euskera", "euskara", "el euskara", "vasco", "el vasco", "vascuence", "el vascuence"],
         display: "euskera",
       },
       traps: [
@@ -227,7 +227,7 @@ export const practice: TopicPractice = {
       question:
         "Name the indigenous language that enjoys nationwide co-official status alongside Spanish in **Paraguay** (include exact Spanish accent).",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["guaraní", "el guaraní"],
         display: "guaraní",
       },
@@ -259,7 +259,7 @@ export const practice: TopicPractice = {
       question:
         "Give the exact Rioplatense **voseo** affirmative imperative of **venir** (include the written accent):\n\n*«¡_____ a merendar con nosotros!»*",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["vení"],
         display: "vení",
       },
@@ -287,7 +287,7 @@ export const practice: TopicPractice = {
       question:
         "[HL] Complete this Band 11 sentence after the C1 connector **`de ahí que`** using the present subjunctive of **ser** (3rd person singular):\n\n*«La lengua refleja la memoria colectiva; de ahí que _____ vital salvaguardar las variedades locales.»*",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["sea"],
         display: "sea",
       },
@@ -330,7 +330,7 @@ export const practice: TopicPractice = {
           question:
             "Complete this sentence with the exact present subjunctive of **dormir** (*nosotros*):\n\n*«Conviene que todos _____ lo suficiente para rendir bien en los estudios.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["durmamos"],
             display: "durmamos",
           },
@@ -365,7 +365,7 @@ export const practice: TopicPractice = {
           question:
             "Complete with the exact present subjunctive of **garantizar** (3rd person plural — watch Spanish spelling before *e*):\n\n*«Resulta fundamental que los colegios _____ acceso gratuito a psicólogos escolares.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["garanticen"],
             display: "garanticen",
           },
@@ -427,7 +427,7 @@ export const practice: TopicPractice = {
           question:
             "Complete with the correct mood of **bastar** (3rd person singular):\n\n*«No es cierto que hacer ejercicio por sí solo _____ para prevenir todo tipo de agotamiento.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["baste"],
             display: "baste",
           },
@@ -517,7 +517,7 @@ export const practice: TopicPractice = {
           ],
           hints: [
             "Contrast top-down consumer policy (Chile/Mexico) with everyday social ritual (Spain).",
-            "Connect physical nutrition (*ultraprocessados, azúcar/sodio*) with emotional/community cohesion.",
+            "Connect physical nutrition (*ultraprocesados, azúcar/sodio*) with emotional/community cohesion.",
           ],
         },
         {
@@ -530,7 +530,7 @@ export const practice: TopicPractice = {
           question:
             "Complete this sentence stating a **verified statistical fact** with the correct mood of **crecer** (3rd person singular present):\n\n*«Aunque el número de bodas civiles _____ cada año en España, las celebraciones familiares conservan gran peso social.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["crece"],
             display: "crece",
           },
@@ -559,7 +559,7 @@ export const practice: TopicPractice = {
           question:
             "Complete this **hypothetical concession** ('even if') with the present subjunctive of **ser** (3rd person singular):\n\n*«Aunque un ciudadano no _____ practicante, puede valorar el patrimonio artístico de la Semana Santa.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["sea"],
             display: "sea",
           },
@@ -610,7 +610,7 @@ export const practice: TopicPractice = {
           question:
             "Complete this stereotype-refuting C1 clause with the exact verb form of **debilitar**:\n\n*«Lejos de _____ los lazos familiares, la diversidad cultural los fortalece.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["debilitar"],
             display: "debilitar",
           },
@@ -695,7 +695,7 @@ export const practice: TopicPractice = {
           question:
             "Complete this Paper 1 sentence using the exact present subjunctive of **ofrecer** (3rd person plural):\n\n*«Es aconsejable que los comedores escolares _____ más legumbres y fruta de temporada.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["ofrezcan"],
             display: "ofrezcan",
           },
@@ -775,7 +775,7 @@ export const practice: TopicPractice = {
           question:
             "Complete this ESCAPA purpose clause with the exact present subjunctive of **poder** (3rd person plural):\n\n*«El ayuntamiento inaugura pistas deportivas gratuitas con el fin de que todos los jóvenes _____ practicar deporte sin barreras económicas.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["puedan"],
             display: "puedan",
           },
@@ -881,7 +881,7 @@ export const practice: TopicPractice = {
           question:
             "Convert standard *tú hablas* into its exact Rioplatense **voseo** present indicative form (include the tilde): *vos _____*.",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["hablás"],
             display: "hablás",
           },
@@ -908,7 +908,7 @@ export const practice: TopicPractice = {
           question:
             "Give the irregular Rioplatense **voseo** present indicative form of **ser** (*vos _____*):",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["sos"],
             display: "sos",
           },
@@ -953,7 +953,7 @@ export const practice: TopicPractice = {
             "Pronouncing `z`, `ce/ci`, and `s` alike as `/s/` is called **seseo**.",
           ],
           hints: [
-            "The word literally starts with the letter name of *s* (*ese*).",
+            "The word is built by repeating the sound of the letter *s* (*se-se-o*).",
           ],
         },
         {
@@ -966,7 +966,7 @@ export const practice: TopicPractice = {
           question:
             "Give the everyday Mexican Spanish word (with article) for 'city bus' — a false-friend regionalism that means 'truck/lorry' in Spain (include exact accent).",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["el camión", "camión"],
             display: "el camión",
           },
@@ -1030,7 +1030,7 @@ export const practice: TopicPractice = {
           question:
             "Convert the Peninsular plural greeting *«¿Cómo estáis vosotros?»* into the universal Latin American informal plural equivalent (give ONLY the conjugated verb for *ustedes*, with accent): *«¿Cómo _____ ustedes?»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["están"],
             display: "están",
           },
@@ -1132,7 +1132,7 @@ export const practice: TopicPractice = {
           question:
             "[HL] Complete this balanced C1 sentence with the correct mood of **favorecer** (3rd person singular) after **`Si bien`**:\n\n*«Si bien la tecnología _____ el contacto inmediato con la diáspora, no sustituye el arraigo presencial.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["favorece"],
             display: "favorece",
           },
@@ -1182,7 +1182,7 @@ export const practice: TopicPractice = {
           question:
             "[HL] Complete this C1 consecutive clause after **`de ahí que`** with the exact present subjunctive of **convenir** (3rd person singular):\n\n*«Las variedades regionales enriquecen el patrimonio común; de ahí que _____ erradicar la glotofobia desde la escuela.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["convenga"],
             display: "convenga",
           },
@@ -1268,7 +1268,7 @@ export const practice: TopicPractice = {
           question:
             "Complete this Rioplatense *voseo* present indicative sentence with the exact form of **querer** (include tilde):\n\n*«¿Por qué vos siempre _____ estudiar con música tan alta?»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["querés"],
             display: "querés",
           },
@@ -1300,7 +1300,7 @@ export const practice: TopicPractice = {
           question:
             "[HL] Complete this negated idiom sentence using the present subjunctive of **sobrevivir** (3rd person plural):\n\n*«No podemos dar por sentado que las lenguas originarias _____ sin inversión educativa.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["sobrevivan"],
             display: "sobrevivan",
           },
@@ -1405,7 +1405,7 @@ export const practice: TopicPractice = {
       question:
         "Complete this complex health sentence using the **imperfect subjunctive** (`-ra` form) of **priorizar** (3rd person plural) after a past-tense trigger:\n\n*«Los médicos insistieron en que los centros escolares _____ el descanso y la salud emocional.»*",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["priorizaran", "priorizasen"],
         display: "priorizaran",
       },
@@ -1434,7 +1434,7 @@ export const practice: TopicPractice = {
       question:
         "Give the single **irregular** Rioplatense *voseo* affirmative imperative of **ir** (used constantly in Argentina/Uruguay instead of *¡ve!*, include exact accent):",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["andá"],
         display: "andá",
       },
@@ -1466,7 +1466,7 @@ export const practice: TopicPractice = {
       question:
         "[HL] Complete this formal essay sentence with the exact 3rd-person singular present tense of the C1 verb **menoscabar** ('to undermine / erode'):\n\n*«La burla hacia los acentos rurales _____ la dignidad de sus hablantes.»*",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["menoscaba"],
         display: "menoscaba",
       },
@@ -1488,7 +1488,7 @@ export const practice: TopicPractice = {
       question:
         "[HL] Complete this formal Spanish sentence with the exact present subjunctive of **haber** (impersonal 'there is/are') after **`de ahí que`**:\n\n*«Las subculturas evolucionan con rapidez; de ahí que _____ tanta diversidad estética en las ciudades hispanas.»*",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["haya"],
         display: "haya",
       },
@@ -1687,7 +1687,7 @@ export const practice: TopicPractice = {
       question:
         "**[HL] Individual Oral Part 3 Preparation:** *«¿Hasta qué punto las redes sociales globales amenazan o enriquecen la identidad cultural de los jóvenes hispanohablantes?»* Draft a structured **Band 10–12 spoken-register response** in Spanish (approx. 100–130 words) balancing BOTH threat and enrichment with concrete Hispanic examples and at least two C1 discourse markers (6 marks).",
       modelAnswer:
-        "A mi juicio, las plataformas digitales constituyen un verdadero arma de doble filo para la identidad juvenil hispanohablante. Por un lado, es innegable que la presión estética algorítmica y la avalancha de anglicismos superfluos pueden homogeneizar los gustos locales y menoscabar la autoestima adolescente. No obstante, lejos de limitarse a imponer modelos ajenos, las redes también han abierto espacios vibrantes de reivindicación cultural: hoy jóvenes indígenas en México y Bolivia difunden el náhuatl, el quechua y el arte textil tradicional en vídeos breves que alcanzan a millones de personas. En definitiva, el impacto depende del uso crítico; de ahí que convenga fomentar la alfabetización digital y el orgullo pluricultural desde la infancia.",
+        "A mi juicio, las plataformas digitales constituyen una verdadera arma de doble filo para la identidad juvenil hispanohablante. Por un lado, es innegable que la presión estética algorítmica y la avalancha de anglicismos superfluos pueden homogeneizar los gustos locales y menoscabar la autoestima adolescente. No obstante, lejos de limitarse a imponer modelos ajenos, las redes también han abierto espacios vibrantes de reivindicación cultural: hoy jóvenes indígenas en México y Bolivia difunden el náhuatl, el quechua y el arte textil tradicional en vídeos breves que alcanzan a millones de personas. En definitiva, el impacto depende del uso crítico; de ahí que convenga fomentar la alfabetización digital y el orgullo pluricultural desde la infancia.",
       markScheme: [
         {
           point: "Frames balanced thesis immediately using a C1 idiom (`arma de doble filo`) and opinion opener",

@@ -198,7 +198,7 @@ export const practice: TopicPractice = {
       strategy: "T-C-S-P-V Pass S (Subjuntivo)",
       question:
         "[HL] Fix the single mood error in this HL sentence: *«El ruido nocturno afecta al rendimiento escolar; de ahí que el ayuntamiento **debe** restringir el tráfico pesado.»* Type only the corrected Spanish verb.",
-      answer: { type: "text", accept: ["deba"], display: "deba" },
+      answer: { type: "text", exact: true, accept: ["deba"], display: "deba" },
       traps: [
         { spec: { type: "text", accept: ["debe"] }, feedback: "`debe` is indicative — **`de ahí que`** ALWAYS demands the subjunctive (`deba`)!" },
         { spec: { type: "text", accept: ["deban"] }, feedback: "Check subject number: `el ayuntamiento` is singular, so use **`deba`**, not plural `deban`." },
@@ -727,7 +727,7 @@ export const practice: TopicPractice = {
           strategy: "T-C-S-P-V Pass T (Diacritic Tildes)",
           question:
             "[HL] Pass T (*Tildes*): Spot the single word missing a **diacritic accent** in this HL sentence: *«Aunque la campaña educativa funcionó bien, necesitamos mas financiación para las escuelas rurales.»* Type the corrected Spanish word with its accent.",
-          answer: { type: "text", accept: ["más"], display: "más" },
+          answer: { type: "text", exact: true, accept: ["más"], display: "más" },
           traps: [
             { spec: { type: "text", accept: ["mas"] }, feedback: "Without a tilde, `mas` is a literary synonym for 'but' (`pero`) — 'more' MUST carry an accent: **`más`**!" },
           ],
@@ -749,7 +749,7 @@ export const practice: TopicPractice = {
           strategy: "T-C-S-P-V Pass S (WEIRDO Subjunctive)",
           question:
             "[HL] Pass S (*Subjuntivo*): Correct the verb after the negative belief trigger in this HL draft: *«No creo que el turismo masivo **beneficia** a los comercios tradicionales del centro histórico.»* Type only the corrected Spanish verb.",
-          answer: { type: "text", accept: ["beneficie"], display: "beneficie" },
+          answer: { type: "text", exact: true, accept: ["beneficie"], display: "beneficie" },
           traps: [
             { spec: { type: "text", accept: ["beneficia"] }, feedback: "Affirmative `creo que` takes indicative, but negative **`no creo que`** triggers the subjunctive (`beneficie`)!" },
             { spec: { type: "text", accept: ["beneficien"] }, feedback: "Check the subject: `el turismo masivo` is singular, so use **`beneficie`**." },
@@ -841,7 +841,7 @@ export const practice: TopicPractice = {
           strategy: "Type 2 Si-Clause Accuracy",
           question:
             "[HL] Pass S (*Subjuntivo*): Fix the erroneous verb tense inside the `si`-clause of this HL conditional sentence: *«Si las ciudades **invertirían** más en transporte nocturno, disminuirían los accidentes de tráfico.»* Type the correct imperfect subjunctive (`-ra` or `-se` form).",
-          answer: { type: "text", accept: ["invirtieran", "invirtiesen"], display: "invirtieran" },
+          answer: { type: "text", exact: true, accept: ["invirtieran", "invirtiesen"], display: "invirtieran" },
           traps: [
             { spec: { type: "text", accept: ["invertirían"] }, feedback: "Never put the conditional tense directly after `si`! Type 2 `si`-clauses require the **imperfect subjunctive** (`invirtieran`)." },
             { spec: { type: "text", accept: ["inviertan"] }, feedback: "`inviertan` is present subjunctive — with a conditional main clause (`disminuirían`), use **imperfect subjunctive** (`invirtieran`)." },
@@ -1127,7 +1127,7 @@ export const practice: TopicPractice = {
       strategy: "Type 3 Pluperfect Subjunctive Proofreading",
       question:
         "[HL] Fix the erroneous verb in this Type 3 counterfactual `si`-clause: *«Si el ayuntamiento **habría** consultado a los vecinos antes de aprobar el plan, se habrían evitado las manifestaciones.»* Type only the corrected auxiliary verb (`-ra` or `-se` form).",
-      answer: { type: "text", accept: ["hubiera", "hubiese"], display: "hubiera" },
+      answer: { type: "text", exact: true, accept: ["hubiera", "hubiese"], display: "hubiera" },
       traps: [
         { spec: { type: "text", accept: ["habría"] }, feedback: "Never use conditional `habría` directly inside a `si`-clause — use pluperfect subjunctive **`hubiera`** (or `hubiese`)!" },
         { spec: { type: "text", accept: ["había"] }, feedback: "`había` is pluperfect indicative; a past counterfactual `si`-clause requires pluperfect **subjunctive** (`hubiera`)." },
@@ -1151,7 +1151,7 @@ export const practice: TopicPractice = {
       strategy: "Concessive Mood Nuance (Aunque + Subjunctive)",
       question:
         "[HL] Complete this Band 11–12 hypothetical concession with the exact **present subjunctive** form of **`surgir`**: *«Aunque _______ dificultades económicas durante el primer año, el programa de becas seguirá adelante.»* Type one Spanish verb.",
-      answer: { type: "text", accept: ["surjan"], display: "surjan" },
+      answer: { type: "text", exact: true, accept: ["surjan"], display: "surjan" },
       traps: [
         { spec: { type: "text", accept: ["surgen"] }, feedback: "`surgen` is indicative (known present fact); here we refer to uncertain future difficulties (*durante el primer año... seguirá*), requiring subjunctive **`surjan`**!" },
         { spec: { type: "text", accept: ["surgan"] }, feedback: "Watch Spanish orthography! Verbs ending in `-gir` change `g → j` before `a` to keep the `/x/` sound: **`surjan`**." },

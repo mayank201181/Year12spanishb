@@ -396,7 +396,7 @@ export const drills: Drill[] = [
         });
         return {
           prompt: `Convert the bolded present-indicative verb from informal *tú* to formal **usted** (1 word): *«Sabemos que **${item.tu}** (${item.inf}) ${ctx}.»*`,
-          answer: { type: "text", accept: [item.usted], display: item.usted },
+          answer: { type: "text", exact: true, accept: [item.usted], display: item.usted },
           traps,
           hint: "Formal *usted* always uses the 3rd person singular verb form (drop the final *-s*).",
           solution: [
@@ -414,7 +414,7 @@ export const drills: Drill[] = [
         });
         return {
           prompt: `Convert the bolded imperative from *tú* to formal **usted** (${ctx}): *«**${item.tu}**»* (${item.inf}).`,
-          answer: { type: "text", accept: [item.usted], display: item.usted },
+          answer: { type: "text", exact: true, accept: [item.usted], display: item.usted },
           traps,
           hint: "Both affirmative and negative *usted* imperatives use the 3rd person singular **present subjunctive**.",
           solution: [
@@ -431,7 +431,7 @@ export const drills: Drill[] = [
       });
       return {
         prompt: `Convert the entire bolded phrase from *tú* to formal **usted** (${ctx}): *«**${item.tu}**»* (${item.inf}).`,
-        answer: { type: "text", accept: [item.usted], display: item.usted },
+        answer: { type: "text", exact: true, accept: [item.usted], display: item.usted },
         traps,
         hint: "Audit BOTH pronouns/possessives (*te → le/se*, *tu → su*) AND the verb ending/accent mark.",
         solution: [
@@ -466,7 +466,7 @@ export const drills: Drill[] = [
             : "Type 3: `Si + hubiera/hubiese + participio → habría + participio`. Never put *habría* after *si*.";
       return {
         prompt: `${lead} Complete with the correct form of **${item.inf}**: *«${item.before} ______ ${item.after}»*`,
-        answer: { type: "text", accept: item.accept, display: item.display },
+        answer: { type: "text", exact: true, accept: item.accept, display: item.display },
         traps,
         hint,
         solution: [
@@ -536,7 +536,7 @@ export const drills: Drill[] = [
       const sentence = `${item.before ? `${item.before} ` : ""}______${item.after ? ` ${item.after}` : ""}`;
       return {
         prompt: `${aud} Fill the blank using the ${item.cue}: *«${sentence}»*`,
-        answer: { type: "text", accept: item.accept, display: item.display },
+        answer: { type: "text", exact: true, accept: item.accept, display: item.display },
         traps,
         hint: item.note,
         solution: [
@@ -565,7 +565,7 @@ export const drills: Drill[] = [
         });
         return {
           prompt: `[HL] Complete the **condicional compuesto** (2 words) of **${item.inf}**: *«${cond} ${item.subject} ______ ${item.context}.»*`,
-          answer: { type: "text", accept: [ans], display: ans },
+          answer: { type: "text", exact: true, accept: [ans], display: ans },
           traps,
           hint: `Combine conditional of *haber* matching *${item.subject}* (**${item.aux}**) + past participle of **${item.inf}** (check for irregulars!).`,
           solution: [
@@ -585,7 +585,7 @@ export const drills: Drill[] = [
         return {
           prompt: `${tag} Condense the bolded Type 3 *si*-clause into the C1 **De haber + participio** frame (3 words): *«**${item.siClause}**, ${item.main}»*`,
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: [item.deHaber, item.deHaber.toLowerCase()],
             display: item.deHaber,
           },
@@ -606,7 +606,7 @@ export const drills: Drill[] = [
       });
       return {
         prompt: `${label} Verb: **${item.inf}**. *«${item.opener} ______ ${item.subjectNoun}.»*`,
-        answer: { type: "text", accept: [ans], display: ans },
+        answer: { type: "text", exact: true, accept: [ans], display: ans },
         traps,
         hint: `Check whether the grammatical subject (*${item.subjectNoun}*) is singular (**se habría**) or plural (**se habrían**).`,
         solution: [

@@ -385,7 +385,7 @@ const preteritoVsImperfecto: Drill = {
       });
       return {
         prompt: `Write the exact past verb form (*pretérito indefinido* or *imperfecto*) for **${e.infinitive}**:\n*«${sentence}»*`,
-        answer: { type: "text", accept: [e.answer] },
+        answer: { type: "text", exact: true, accept: [e.answer] },
         traps,
         hint: `Look at the time trigger: is the verb painting an ongoing backdrop/habit (*imperfecto*) or a completed event (*indefinido*)?`,
         solution: [
@@ -410,7 +410,7 @@ const preteritoVsImperfecto: Drill = {
       });
       return {
         prompt: `Complete with the accurate irregular past form (*indefinido* or *imperfecto*):\n*«${sentence}»*`,
-        answer: { type: "text", accept: [e.answer] },
+        answer: { type: "text", exact: true, accept: [e.answer] },
         traps,
         hint: `Decide first between ongoing backdrop/habit (*imperfecto*) and completed action (*indefinido*), then check irregular stems.`,
         solution: [
@@ -434,7 +434,7 @@ const preteritoVsImperfecto: Drill = {
     });
     return {
       prompt: `Meaning-shift past tense! Complete with the exact form of **${e.infinitive}** (*${e.meaningCue}*):\n*«${sentence}»*`,
-      answer: { type: "text", accept: [e.answer] },
+      answer: { type: "text", exact: true, accept: [e.answer] },
       traps,
       hint: `State verbs (*saber, conocer, poder, querer*) shift meaning in the *pretérito indefinido* vs *imperfecto*.`,
       solution: [
@@ -514,7 +514,7 @@ const pluscuamperfectoSecuencia: Drill = {
       });
       return {
         prompt: `Write the two-word *pretérito pluscuamperfecto* of **${v.inf}** (${subj.label}):\n*«Antes de la mudanza a ${city}, ${subj.text} ya _____ ${v.obj}.»*`,
-        answer: { type: "text", accept: [ans] },
+        answer: { type: "text", exact: true, accept: [ans] },
         traps,
         hint: `Combine the *imperfecto* of *haber* (**${subj.aux}**) with the regular past participle (*-ado / -ido*).`,
         solution: [
@@ -534,7 +534,7 @@ const pluscuamperfectoSecuencia: Drill = {
     if (tier === 2) {
       return {
         prompt: `Complete with the two-word *pluscuamperfecto* (irregular participle of **${v.inf}**, ${subj.label}):\n*«Cuando llegó el otoño en ${city}, ${subj.text} ya _____ ${v.obj}.»*`,
-        answer: { type: "text", accept: [ans] },
+        answer: { type: "text", exact: true, accept: [ans] },
         traps,
         hint: `Recall **REVV MAC PHDD** for the irregular participle of **${v.inf}**.`,
         solution: [
@@ -557,7 +557,7 @@ const pluscuamperfectoSecuencia: Drill = {
     ]);
     return {
       prompt: `Place the adverb **${adv}** accurately and form the *pluscuamperfecto* of **${v.inf}** (${subj.label}):\n*«${anchor}, ${subj.text} _____ (${adv} / ${v.inf}) ${v.obj}.»*`,
-      answer: { type: "text", accept: [fullAns] },
+      answer: { type: "text", exact: true, accept: [fullAns] },
       traps,
       hint: `Keep *haber* and the irregular participle glued together—put **${adv}** right before **${subj.aux}**.`,
       solution: [
@@ -1032,7 +1032,7 @@ const tradicionesRitosCultura: Drill = {
       });
       return {
         prompt: `Write the two-word present-tense *pasiva refleja* (*se* + **${v.inf}**) agreeing with the subject:\n*«${opener} _____ ${obj}.»*`,
-        answer: { type: "text", accept: [ans] },
+        answer: { type: "text", exact: true, accept: [ans] },
         traps,
         hint: `Check whether *${obj}* is singular or plural, then make the verb after *se* agree with it.`,
         solution: [
@@ -1053,7 +1053,7 @@ const tradicionesRitosCultura: Drill = {
       });
       return {
         prompt: `Complete this description of an ancestral custom using the *imperfecto* of **soler** (${s.label}):\n*«${era} ${s.subj} _____ ${act}.»*`,
-        answer: { type: "text", accept: [s.form] },
+        answer: { type: "text", exact: true, accept: [s.form] },
         traps,
         hint: `*Soler* only conjugates in present and imperfect—never in the preterite!`,
         solution: [
@@ -1079,7 +1079,7 @@ const tradicionesRitosCultura: Drill = {
       });
       return {
         prompt: `Write the two-word *imperfecto* *pasiva refleja* (*se* + **${v.inf}**) describing how this custom was practised in the past:\n*«${era} en ${v.place}, _____ ${obj}.»*`,
-        answer: { type: "text", accept: [ans] },
+        answer: { type: "text", exact: true, accept: [ans] },
         traps,
         hint: `Use *se* + the *imperfecto* of **${v.inf}**, matching the number of *${obj}*.`,
         solution: [
@@ -1330,7 +1330,7 @@ const imperfectoSubjuntivoHl: Drill = {
     const stem = v.ellosPret.slice(0, -3);
     return {
       prompt: `[HL] Complete with the exact *imperfecto de subjuntivo* of **${v.inf}** (${subj.label}):\n*«${trigger.text} ${subj.text} _____ ${v.contextObj}.»*`,
-      answer: { type: "text", accept: [raForm, seForm], display: raForm },
+      answer: { type: "text", exact: true, accept: [raForm, seForm], display: raForm },
       traps,
       hint: `Start from the *ellos* preterite (**${v.ellosPret}**), drop *-ron* → *${stem}-*, and add the *-ra / -se* ending${subj.key === "nosotros" ? " (don't forget the tilde on *nosotros*!)" : ""}.`,
       solution: [

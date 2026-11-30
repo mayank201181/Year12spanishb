@@ -86,7 +86,7 @@ Think of a Spanish narrative like a **theatre stage**:
           yourTurn: {
             question:
               "Complete with the exact 3rd-person singular past form of **saber** to mean *'found out'*: *«Aquel verano, la alcaldesa _____ que el alquiler había subido un treinta por ciento.»*",
-            answer: { type: "text", accept: ["supo"] },
+            answer: { type: "text", exact: true, accept: ["supo"] },
             solution:
               "Finding out at a specific moment (*aquel verano*) triggers the *pretérito indefinido* of *saber*: **supo** (*sabía* would mean she already knew beforehand).",
           },
@@ -185,7 +185,7 @@ To describe ancestral or habitual customs fluently in the past and present, mast
           yourTurn: {
             question:
               "Complete with the correct present-tense *pasiva refleja* form of **celebrar**: *«En muchos países hispanoamericanos, _____ (celebrar) las quinceañeras con música, baile y una reunión familiar.»*",
-            answer: { type: "text", accept: ["se celebran"] },
+            answer: { type: "text", exact: true, accept: ["se celebran"] },
             solution:
               "Because the passive subject *las quinceañeras* is plural, the *pasiva refleja* takes the 3rd-person plural verb: **se celebran**.",
           },
@@ -298,7 +298,7 @@ To narrate life stories at B2–C1 level, you need three coordinated past layers
           yourTurn: {
             question:
               "Complete with the 3rd-person plural *pretérito pluscuamperfecto* of **escribir**: *«Antes de emigrar a Buenos Aires, mis abuelos ya _____ varias cartas a su tío.»*",
-            answer: { type: "text", accept: ["habían escrito"] },
+            answer: { type: "text", exact: true, accept: ["habían escrito"] },
             solution:
               "*Escribir* has the irregular participle **escrito**; with *mis abuelos* (ellos), the *pluscuamperfecto* is **habían escrito**.",
           },
@@ -409,7 +409,7 @@ How to form the **imperfecto de subjuntivo** with zero guesswork:
           yourTurn: {
             question:
               "[HL] Complete with the 3rd-person plural *imperfecto de subjuntivo* of **tener**: *«Era sorprendente que aquellos inmigrantes _____ tanta resiliencia frente al desarraigo.»*",
-            answer: { type: "text", accept: ["tuvieran", "tuviesen"] },
+            answer: { type: "text", exact: true, accept: ["tuvieran", "tuviesen"] },
             solution:
               "*Ellos* preterite of *tener* is *tuvieron* → drop *-ron* → add *-ran* or *-sen*: **tuvieran** / **tuviesen**.",
           },

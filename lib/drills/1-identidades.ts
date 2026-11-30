@@ -371,7 +371,7 @@ const impersonalSubjuntivoDrill: Drill = {
       const ans = useNos ? verb.subjNos : verb.subjEllos;
       const indWrong = useNos ? verb.indNos : verb.indEllos;
       const obj = useNos ? verb.objNos : verb.objEllos;
-      const ansSpec: AnswerSpec = { type: "text", accept: [ans], display: ans };
+      const ansSpec: AnswerSpec = { type: "text", exact: true, accept: [ans], display: ans };
       addSafeTrap(traps, ansSpec, [indWrong], `*${indWrong}* is present indicative; *${trigger}* requires the **present subjunctive**.`);
       addSafeTrap(traps, ansSpec, [verb.inf], `Because *que* + a specific subject follows, you must conjugate *${verb.inf}* in the subjunctive rather than using the infinitive.`);
       return {
@@ -394,7 +394,7 @@ const impersonalSubjuntivoDrill: Drill = {
       const ans = useNos ? verb.subjNos : verb.subjEllos;
       const indWrong = useNos ? verb.indNos : verb.indEllos;
       const obj = useNos ? verb.objNos : verb.objEllos;
-      const ansSpec: AnswerSpec = { type: "text", accept: [ans], display: ans };
+      const ansSpec: AnswerSpec = { type: "text", exact: true, accept: [ans], display: ans };
       addSafeTrap(traps, ansSpec, [indWrong], `*${indWrong}* is indicative! Apply the *yo*-stem rule for the present subjunctive.`);
       addSafeTrap(traps, ansSpec, [verb.inf], "Never place an infinitive directly after `que` + subject.");
       return {
@@ -418,7 +418,7 @@ const impersonalSubjuntivoDrill: Drill = {
     const obj = usePlural ? verb.objEllos : verb.obj3s;
     const ans = gate.needsSubj ? (usePlural ? verb.subjEllos : verb.subj3s) : (usePlural ? verb.indEllos : verb.ind3s);
     const wrongMood = gate.needsSubj ? (usePlural ? verb.indEllos : verb.ind3s) : (usePlural ? verb.subjEllos : verb.subj3s);
-    const ansSpec: AnswerSpec = { type: "text", accept: [ans], display: ans };
+    const ansSpec: AnswerSpec = { type: "text", exact: true, accept: [ans], display: ans };
     addSafeTrap(traps, ansSpec, [wrongMood], `Check the mood gate! ${gate.why}`);
     addSafeTrap(traps, ansSpec, [verb.inf], "A conjugated verb is required after `que` + a specific subject.");
     return {
@@ -512,7 +512,7 @@ const lexicoSaludDrill: Drill = {
     }
     return {
       prompt: `${frame}\n\nProvide the exact Spanish term for **${item.clue}** (use accurate Spanish accents):`,
-      answer: { type: "text", accept: item.accept, display: item.answer },
+      answer: { type: "text", exact: true, accept: item.accept, display: item.answer },
       hint: `Check Spanish spelling, article gender (if requested), and written accents (*á é í ó ú ñ*).`,
       traps,
       solution: [
@@ -580,7 +580,7 @@ const creenciasConectoresDrill: Drill = {
       const op = rng.pick(OPINION_TRIGGERS);
       const ans = op.subj ? (plural ? verb.subj3p : verb.subj3s) : (plural ? verb.ind3p : verb.ind3s);
       const wrong = op.subj ? (plural ? verb.ind3p : verb.ind3s) : (plural ? verb.subj3p : verb.subj3s);
-      const ansSpec: AnswerSpec = { type: "text", accept: [ans], display: ans };
+      const ansSpec: AnswerSpec = { type: "text", exact: true, accept: [ans], display: ans };
       addSafeTrap(
         traps,
         ansSpec,
@@ -612,7 +612,7 @@ const creenciasConectoresDrill: Drill = {
         "la identidad cultural continúa transformándose",
         "las celebraciones comunitarias siguen vigentes",
       ]);
-      const ansSpec: AnswerSpec = { type: "text", accept: [ans], display: ans };
+      const ansSpec: AnswerSpec = { type: "text", exact: true, accept: [ans], display: ans };
       addSafeTrap(
         traps,
         ansSpec,
@@ -654,7 +654,7 @@ const creenciasConectoresDrill: Drill = {
       );
       return {
         prompt: `Complete this C1 stereotype-refuting opener with the exact form of **${verb.inf}**:\n\n*«Lejos de _____ ${clause}, ${followup}.»*`,
-        answer: { type: "text", accept: [verb.inf], display: verb.inf },
+        answer: { type: "text", exact: true, accept: [verb.inf], display: verb.inf },
         hint: "What verb form ALWAYS follows Spanish prepositions (*de, sin, antes de, lejos de*)?",
         traps,
         solution: [
@@ -678,7 +678,7 @@ const creenciasConectoresDrill: Drill = {
         ]);
     const ans = plural ? verb.subj3p : verb.subj3s;
     const indWrong = plural ? verb.ind3p : verb.ind3s;
-    const ansSpec: AnswerSpec = { type: "text", accept: [ans], display: ans };
+    const ansSpec: AnswerSpec = { type: "text", exact: true, accept: [ans], display: ans };
     addSafeTrap(traps, ansSpec, [indWrong], `*${escConj}* belongs to ESCAPA (always subjunctive!) — never indicative.`);
     addSafeTrap(traps, ansSpec, [verb.inf], `After *${escConj}* + subject, conjugate *${verb.inf}* in the present subjunctive.`);
     return {
@@ -799,7 +799,7 @@ const variedadesDrill: Drill = {
       }
       return {
         prompt: `${frame} **${city}**, convert *tú ${verb.tuPres}* (**${verb.inf}**) into the exact Rioplatense **voseo** present indicative (include the written accent):\n\n*«¿Vos siempre _____ ${verb.ctxPres}?»*`,
-        answer: { type: "text", accept: [verb.vosPres], display: verb.vosPres },
+        answer: { type: "text", exact: true, accept: [verb.vosPres], display: verb.vosPres },
         hint: verb.inf === "ser" ? "*Ser* has a unique 3-letter *voseo* form!" : "Drop *-r*, add *-s*, accent the final vowel — and drop any stem diphthong!",
         traps,
         solution: [
@@ -818,7 +818,7 @@ const variedadesDrill: Drill = {
         traps.push({ spec: { type: "text", accept: [verb.tuImp] }, feedback: `*${verb.tuImp}* is the *tú* command; for *voseo* drop *-r* from the infinitive and accent the final vowel (except *ir → andá*).` });
         return {
           prompt: `A friend in **${city}** uses Rioplatense **voseo**. Give the exact **affirmative imperative** of **${verb.inf}** (include the tilde!):\n\n*«¡Che, _____ ${verb.ctxImp}!»*`,
-          answer: { type: "text", accept: [verb.vosImp], display: verb.vosImp },
+          answer: { type: "text", exact: true, accept: [verb.vosImp], display: verb.vosImp },
           hint: verb.inf === "ir" ? "*Ir* is the sole irregular *voseo* imperative — it borrows from *andar*!" : "Drop the final *-r* from the infinitive and add a tilde to the final vowel.",
           traps,
           solution: [
@@ -972,7 +972,7 @@ const registroC1HlDrill: Drill = {
       }
       return {
         prompt: `[HL] Editing ${genre}, replace **${item.igcse}** with the crisp, natural Spanish Band 10–12 equivalent (include article and exact accents):`,
-        answer: { type: "text", accept: item.accept, display: item.answer },
+        answer: { type: "text", exact: true, accept: item.accept, display: item.answer },
         hint: "Use standard FundéuRAE equivalents or natural Spanish collective epicene nouns.",
         traps,
         solution: [
@@ -987,7 +987,7 @@ const registroC1HlDrill: Drill = {
       const isDeAhi = rng.bool(0.55);
       if (isDeAhi) {
         const lead = rng.pick(HL_CAUSE_LEADS);
-        const ansSpec: AnswerSpec = { type: "text", accept: [verb.subj3s], display: verb.subj3s };
+        const ansSpec: AnswerSpec = { type: "text", exact: true, accept: [verb.subj3s], display: verb.subj3s };
         addSafeTrap(traps, ansSpec, [verb.ind3s], `*${verb.ind3s}* is indicative! The HL connector **de ahí que** ALWAYS demands the **subjunctive** (*${verb.subj3s}*).`);
         addSafeTrap(traps, ansSpec, [verb.inf], "After *de ahí que*, conjugate the verb in the present subjunctive.");
         return {
@@ -1006,7 +1006,7 @@ const registroC1HlDrill: Drill = {
         "no obstante debemos analizar su impacto con rigor",
         "sin embargo no podemos olvidar las lenguas minoritarias",
       ]);
-      const ansSpec: AnswerSpec = { type: "text", accept: [verb.ind3s], display: verb.ind3s };
+      const ansSpec: AnswerSpec = { type: "text", exact: true, accept: [verb.ind3s], display: verb.ind3s };
       addSafeTrap(traps, ansSpec, [verb.subj3s], `Careful! Formal **Si bien** introduces an acknowledged real fact and takes the **indicative** (*${verb.ind3s}*).`);
       addSafeTrap(traps, ansSpec, [verb.inf], "After *Si bien*, conjugate the verb in the indicative mood.");
       return {

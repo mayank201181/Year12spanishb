@@ -1056,7 +1056,7 @@ export const drills: Drill[] = [
       const ans = verb.forms[pron];
       const indic = verb.indic[pron];
 
-      const answer: AnswerSpec = { type: "text", accept: [ans], display: ans };
+      const answer: AnswerSpec = { type: "text", exact: true, accept: [ans], display: ans };
       const traps: Trap[] = [];
       if (indic !== ans && checkAnswer(answer, indic).status !== "correct") {
         traps.push({
@@ -1147,7 +1147,7 @@ export const drills: Drill[] = [
 
       return {
         prompt: `Type the exact conjugated form of **ser** or **estar** to match the intended meaning:\n*${sentence}*`,
-        answer: { type: "text", accept: [spec.ans], display: spec.ans },
+        answer: { type: "text", exact: true, accept: [spec.ans], display: spec.ans },
         hint: "Check both the **meaning shift** (inherent quality / event / action passive → *ser*; temporary state / physical location / resultant state → *estar*) AND the subject/tense.",
         traps,
         solution: [
@@ -1225,7 +1225,7 @@ export const drills: Drill[] = [
         ];
         return {
           prompt: `[HL] Type the exact **imperfect subjunctive** (*-ra* or *-se* form, with any required accent mark) of **${entry.inf}** (${PRON_LABEL[entry.pron]}):\n*${sentence}*`,
-          answer: { type: "text", accept: [entry.ra, entry.se], display: entry.ra },
+          answer: { type: "text", exact: true, accept: [entry.ra, entry.se], display: entry.ra },
           hint: `Take the 3rd-person plural preterite (**${entry.ellosPret}**), drop *-ron*, and add the imperfect subjunctive ending for **${PRON_LABEL[entry.pron]}** (accent *nosotros*!).`,
           traps,
           solution: [
@@ -1268,7 +1268,7 @@ export const drills: Drill[] = [
       ];
       return {
         prompt: `[HL] Conjugate **${entry.verb}** accurately after **de ahí que**:\n*${lead}; de ahí que ______ (${entry.verb}) ${entry.tail}*`,
-        answer: { type: "text", accept: [entry.subj], display: entry.subj },
+        answer: { type: "text", exact: true, accept: [entry.subj], display: entry.subj },
         hint: "Remember the HL Band 10–12 rule: **de ahí que** ALWAYS triggers the **subjunctive**!",
         traps,
         solution: [

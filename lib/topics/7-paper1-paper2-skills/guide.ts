@@ -521,7 +521,7 @@ Never "just re-read" your essay from start to finish — your brain auto-correct
             question:
               "Spot and fix the single subjunctive error after a C1 consequence connector in this HL sentence: *«Las redes sociales amplifican los bulos en segundos; de ahí que los colegios **deben** enseñar verificación crítica desde los doce años.»* Type only the corrected Spanish verb form.",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["deban"],
               display: "deban",
             },

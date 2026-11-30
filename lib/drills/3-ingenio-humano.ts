@@ -514,7 +514,7 @@ export const drills: Drill[] = [
         });
         return {
           prompt: `Completa la **pasiva refleja** en presente (escribe solo \`se\` + verbo): «En ${city} ________ (${item.inf}) ${obj} ${item.context}.»`,
-          answer: { type: "text", accept: [ans, ans.charAt(0).toUpperCase() + ans.slice(1)], display: ans },
+          answer: { type: "text", exact: true, accept: [ans, ans.charAt(0).toUpperCase() + ans.slice(1)], display: ans },
           solution: [
             `Identifica el sujeto paciente inanimado: «${obj}» (${plural ? "plural" : "singular"}).`,
             `En pasiva refleja el verbo concuerda en número con el sustantivo inanimado → **${ans}**.`,
@@ -537,7 +537,7 @@ export const drills: Drill[] = [
           });
           return {
             prompt: `Completa el **se impersonal** en ${past ? "pretérito indefinido" : "presente"} (solo \`se\` + verbo): «En ${city} ________ (${imp.inf}) ${imp.humanObj} ${imp.context}.»`,
-            answer: { type: "text", accept: [ans, ans.charAt(0).toUpperCase() + ans.slice(1)], display: ans },
+            answer: { type: "text", exact: true, accept: [ans, ans.charAt(0).toUpperCase() + ans.slice(1)], display: ans },
             solution: [
               `«${imp.humanObj}» es un objeto directo humano introducido por *a* personal.`,
               `La *a* personal bloquea la pasiva refleja y obliga al **se impersonal** (SIEMPRE singular) → **${ans}**.`,
@@ -557,7 +557,7 @@ export const drills: Drill[] = [
           });
           return {
             prompt: `Completa la **pasiva refleja** en pretérito indefinido (solo \`se\` + verbo): «El año pasado en ${city} ________ (${item.inf}) ${obj} ${item.context}.»`,
-            answer: { type: "text", accept: [ans, ans.charAt(0).toUpperCase() + ans.slice(1)], display: ans },
+            answer: { type: "text", exact: true, accept: [ans, ans.charAt(0).toUpperCase() + ans.slice(1)], display: ans },
             solution: [
               `«${obj}» es un sustantivo inanimado ${plural ? "plural" : "singular"}.`,
               `Pasiva refleja en pretérito indefinido concordado → **${ans}**.`,
@@ -589,7 +589,7 @@ export const drills: Drill[] = [
         }
         return {
           prompt: `Completa la **pasiva perifrástica** en pretérito (\`ser\` + participio concordado + preposición del agente, 3 palabras): «${p.subj} ________ (${p.inf}) ________ ${p.agent}.»`,
-          answer: { type: "text", accept: [ans], display: ans },
+          answer: { type: "text", exact: true, accept: [ans], display: ans },
           solution: [
             `Sujeto paciente: «${p.subj}» (${p.genderNumLabel}) → pretérito de *ser*: **${p.serPret}**.`,
             `Participio concordado de *${p.inf}*: **${p.part}**.`,
@@ -612,7 +612,7 @@ export const drills: Drill[] = [
           });
           return {
             prompt: `Completa la **pasiva refleja** en futuro simple (2 palabras: \`se\` + verbo): «El próximo año en ${city} ________ (${item.inf}) ${obj} ${item.context}.»`,
-            answer: { type: "text", accept: [ans, ans.charAt(0).toUpperCase() + ans.slice(1)], display: ans },
+            answer: { type: "text", exact: true, accept: [ans, ans.charAt(0).toUpperCase() + ans.slice(1)], display: ans },
             solution: [
               `Futuro simple de *${item.inf}* en concordancia con «${obj}» → **${ans}** (con tilde aguda).`,
             ],
@@ -627,7 +627,7 @@ export const drills: Drill[] = [
           });
           return {
             prompt: `Completa la **pasiva refleja en subjuntivo** (2 palabras: \`se\` + verbo): «En ${city} es urgente que ________ (${item.inf}) ${item.plObj} ${item.context}.»`,
-            answer: { type: "text", accept: [ans], display: ans },
+            answer: { type: "text", exact: true, accept: [ans], display: ans },
             solution: [
               "*Es urgente que* activa el presente de subjuntivo.",
               `Con «${item.plObj}» (inanimado plural) → **${ans}**.`,

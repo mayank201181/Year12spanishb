@@ -14,7 +14,7 @@ export const practice: TopicPractice = {
       guideRef: "subjuntivo-completo",
       question:
         "Conjugate *tener* in the **present subjunctive** (*nosotros*) to complete: *Es fundamental que todos nosotros ______ (tener) acceso a agua limpia.*",
-      answer: { type: "text", accept: ["tengamos"], display: "tengamos" },
+      answer: { type: "text", exact: true, accept: ["tengamos"], display: "tengamos" },
       traps: [
         {
           spec: { type: "text", accept: ["tenemos"] },
@@ -43,7 +43,7 @@ export const practice: TopicPractice = {
       guideRef: "subjuntivo-completo",
       question:
         "Give the exact **present subjunctive** (*ellos/ellas*) of the DISHES irregular verb *saber*: *No creo que ellos ______ (saber) las consecuencias del proyecto.*",
-      answer: { type: "text", accept: ["sepan"], display: "sepan" },
+      answer: { type: "text", exact: true, accept: ["sepan"], display: "sepan" },
       traps: [
         {
           spec: { type: "text", accept: ["saben"] },
@@ -118,7 +118,7 @@ export const practice: TopicPractice = {
       guideRef: "contrastes-clave-por-para-ser-estar",
       question:
         "Conjugate *ser* or *estar* in the present tense (*3rd person singular*) for an **event location**: *La ceremonia de graduación ______ en el auditorio municipal.*",
-      answer: { type: "text", accept: ["es"], display: "es" },
+      answer: { type: "text", exact: true, accept: ["es"], display: "es" },
       traps: [
         {
           spec: { type: "text", accept: ["está"] },
@@ -142,7 +142,7 @@ export const practice: TopicPractice = {
       guideRef: "subjuntivo-completo",
       question:
         "Complete the future time clause with the exact verb form: *Empezaremos la campaña de reciclaje tan pronto como ______ (llegar) los contenedores nuevos.*",
-      answer: { type: "text", accept: ["lleguen"], display: "lleguen" },
+      answer: { type: "text", exact: true, accept: ["lleguen"], display: "lleguen" },
       traps: [
         {
           spec: { type: "text", accept: ["llegarán"] },
@@ -175,7 +175,7 @@ export const practice: TopicPractice = {
       guideRef: "contrastes-clave-por-para-ser-estar",
       question:
         "Complete the Type 2 hypothetical *si*-clause with the exact **imperfect subjunctive** of *poder* (*yo*): *Si ______ (poder) estudiar en Salamanca, mejoraría mi español rápidamente.*",
-      answer: { type: "text", accept: ["pudiera", "pudiese"], display: "pudiera" },
+      answer: { type: "text", exact: true, accept: ["pudiera", "pudiese"], display: "pudiera" },
       traps: [
         {
           spec: { type: "text", accept: ["podría"] },
@@ -260,7 +260,7 @@ export const practice: TopicPractice = {
       guideRef: "estilo-c1-conectores-hl",
       question:
         "[HL] Conjugate *resultar* accurately after *de ahí que*: *El consumo excesivo de pantallas afecta al descanso juvenil; de ahí que ______ (resultar) urgente establecer límites.*",
-      answer: { type: "text", accept: ["resulte"], display: "resulte" },
+      answer: { type: "text", exact: true, accept: ["resulte"], display: "resulte" },
       traps: [
         {
           spec: { type: "text", accept: ["resulta"] },
@@ -298,7 +298,7 @@ export const practice: TopicPractice = {
           guideRef: "subjuntivo-completo",
           question:
             "Complete the ESCAPA clause with the exact present subjunctive of *poder* (*nosotros*): *Debemos reservar la sala hoy para que ______ (poder, nosotros) ensayar mañana.*",
-          answer: { type: "text", accept: ["podamos"], display: "podamos" },
+          answer: { type: "text", exact: true, accept: ["podamos"], display: "podamos" },
           traps: [
             {
               spec: { type: "text", accept: ["puedamos"] },
@@ -326,7 +326,7 @@ export const practice: TopicPractice = {
           guideRef: "subjuntivo-completo",
           question:
             "Complete the present subjunctive (*tú*) of *dar* (don't forget the diacritic if needed!): *Espero que me ______ (dar, tú) tu opinión sincera sobre el borrador.*",
-          answer: { type: "text", accept: ["des"], display: "des" },
+          answer: { type: "text", exact: true, accept: ["des"], display: "des" },
           traps: [
             {
               spec: { type: "text", accept: ["das"] },
@@ -354,7 +354,7 @@ export const practice: TopicPractice = {
           guideRef: "subjuntivo-completo",
           question:
             "Conjugate *sentir* in the **present subjunctive** (*nosotros*): *Ojalá no ______ (sentir, nosotros) nunca indiferencia ante la injusticia social.*",
-          answer: { type: "text", accept: ["sintamos"], display: "sintamos" },
+          answer: { type: "text", exact: true, accept: ["sintamos"], display: "sintamos" },
           traps: [
             {
               spec: { type: "text", accept: ["sentamos"] },
@@ -382,7 +382,7 @@ export const practice: TopicPractice = {
           guideRef: "subjuntivo-completo",
           question:
             "Complete with the exact **imperfect subjunctive** (*nosotros*, including accent mark!) of *hacer*: *El tutor nos sugirió que ______ (hacer, nosotros) un cuestionario anónimo.*",
-          answer: { type: "text", accept: ["hiciéramos", "hiciésemos"], display: "hiciéramos" },
+          answer: { type: "text", exact: true, accept: ["hiciéramos", "hiciésemos"], display: "hiciéramos" },
           traps: [
             {
               spec: { type: "text", accept: ["hagamos"] },
@@ -431,7 +431,7 @@ export const practice: TopicPractice = {
           guideRef: "contrastes-clave-por-para-ser-estar",
           question:
             "Complete with the accurate present-tense form of **ser** or **estar** (*nosotros*): *Aunque el trayecto en tren es largo, ______ seguros de que merece la pena reducir las emisiones.*",
-          answer: { type: "text", accept: ["estamos"], display: "estamos" },
+          answer: { type: "text", exact: true, accept: ["estamos"], display: "estamos" },
           traps: [
             {
               spec: { type: "text", accept: ["somos"] },
@@ -455,7 +455,7 @@ export const practice: TopicPractice = {
           guideRef: "contrastes-clave-por-para-ser-estar",
           question:
             "Use the *perífrasis verbal* **acabar de + infinitivo** (*yo*, present tense) to complete: *______ (just publish, yo) una reseña sobre el último festival de cine iberoamericano.*",
-          answer: { type: "text", accept: ["acabo de publicar"], display: "Acabo de publicar" },
+          answer: { type: "text", exact: true, accept: ["acabo de publicar"], display: "Acabo de publicar" },
           traps: [
             {
               spec: { type: "text", accept: ["acabé de publicar"] },
@@ -507,7 +507,7 @@ export const practice: TopicPractice = {
           guideRef: "subjuntivo-completo",
           question:
             "Complete the **indefinite adjective clause** accurately: *En nuestra localidad todavía no hay ninguna asociación juvenil que ______ (ofrecer) clases gratuitas de programación.*",
-          answer: { type: "text", accept: ["ofrezca"], display: "ofrezca" },
+          answer: { type: "text", exact: true, accept: ["ofrezca"], display: "ofrezca" },
           traps: [
             {
               spec: { type: "text", accept: ["ofrece"] },
@@ -778,7 +778,7 @@ export const practice: TopicPractice = {
           question:
             "Complete the **Type 3 past counterfactual *si*-clause** with the *nosotros* pluperfect subjunctive of *actuar*: *Si ______ (actuar, nosotros) diez años antes, habríamos salvado gran parte del bosque.*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["hubiéramos actuado", "hubiésemos actuado"],
             display: "hubiéramos actuado",
           },
@@ -809,7 +809,7 @@ export const practice: TopicPractice = {
           guideRef: "contrastes-clave-por-para-ser-estar",
           question:
             "Complete after **como si** with the exact form of *saber* (*él*): *Habla sobre la historia de Bolivia como si lo ______ (saber) todo, aunque nunca ha visitado el país.*",
-          answer: { type: "text", accept: ["supiera", "supiese"], display: "supiera" },
+          answer: { type: "text", exact: true, accept: ["supiera", "supiese"], display: "supiera" },
           traps: [
             {
               spec: { type: "text", accept: ["sabe"] },
@@ -837,7 +837,7 @@ export const practice: TopicPractice = {
           guideRef: "subjuntivo-completo",
           question:
             "Complete the **present perfect subjunctive** (*tú*) of *escribir* (irregular past participle!): *Me sorprende que todavía no ______ (escribir, tú) tu reseña para el periódico.*",
-          answer: { type: "text", accept: ["hayas escrito"], display: "hayas escrito" },
+          answer: { type: "text", exact: true, accept: ["hayas escrito"], display: "hayas escrito" },
           traps: [
             {
               spec: { type: "text", accept: ["has escrito"] },
@@ -945,7 +945,7 @@ export const practice: TopicPractice = {
           guideRef: "estilo-c1-conectores-hl",
           question:
             "[HL] Conjugate *haber* accurately after *de ahí que* in the present tense zone: *Los alquileres en el casco histórico se han duplicado; de ahí que ______ (haber) tantas protestas vecinales.*",
-          answer: { type: "text", accept: ["haya"], display: "haya" },
+          answer: { type: "text", exact: true, accept: ["haya"], display: "haya" },
           traps: [
             {
               spec: { type: "text", accept: ["hay"] },
@@ -1328,7 +1328,7 @@ export const practice: TopicPractice = {
       guideRef: "subjuntivo-completo",
       question:
         "Complete the **double-negation mood trap** with the exact present-tense form of *tener* (*tú*): *No dudo en absoluto de que tú ______ (tener) la preparación necesaria para el puesto.*",
-      answer: { type: "text", accept: ["tienes"], display: "tienes" },
+      answer: { type: "text", exact: true, accept: ["tienes"], display: "tienes" },
       traps: [
         {
           spec: { type: "text", accept: ["tengas"] },
@@ -1352,7 +1352,7 @@ export const practice: TopicPractice = {
       guideRef: "subjuntivo-completo",
       question:
         "Complete the **past-tense time clause** with the exact verb form of *llegar* (*yo*): *Ayer, en cuanto ______ (llegar, yo) al aeropuerto de Ciudad de México, llamé a mi familia anfitriona.*",
-      answer: { type: "text", accept: ["llegué"], display: "llegué" },
+      answer: { type: "text", exact: true, accept: ["llegué"], display: "llegué" },
       traps: [
         {
           spec: { type: "text", accept: ["llegue"] },
@@ -1380,7 +1380,7 @@ export const practice: TopicPractice = {
       guideRef: "estilo-c1-conectores-hl",
       question:
         "[HL] Complete with the exact **present subjunctive** (*nosotros*) of *seguir* after the C1 concessive trigger: *Por mucho que ______ (seguir, nosotros) aplazando el debate, la transición ecológica es inevitable.*",
-      answer: { type: "text", accept: ["sigamos"], display: "sigamos" },
+      answer: { type: "text", exact: true, accept: ["sigamos"], display: "sigamos" },
       traps: [
         {
           spec: { type: "text", accept: ["seguimos"] },

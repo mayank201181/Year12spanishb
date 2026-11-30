@@ -15,7 +15,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "ocio-viajes-turismo",
         strategy: "Camera Test (Backdrop vs Interruption)",
         question:
-          "Select the grammatically accurate pair to complete this travel recount:\n*«Mientras _____ por el casco antiguo de Palma, un grupo de vecinos _____ una pancarta sobre el alquiler.»*",
+          "Select the pair that presents the walk as the ongoing backdrop and the banner as a sudden, completed interruption:\n*«Mientras _____ por el casco antiguo de Palma, de repente un grupo de vecinos _____ una pancarta sobre el alquiler.»*",
         options: [
           "paseábamos / desplegó",
           "paseamos / desplegaba",
@@ -135,7 +135,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "ocio-viajes-turismo",
         strategy: "Bounded vs Unbounded Past Time",
         question:
-          "Choose the correct verb form to complete this sentence with a clearly bounded duration:\n*«El voluntario ambiental _____ tres meses enteros en las Islas Galápagos.»*",
+          "Choose the correct verb form to narrate one single, completed stay with a clearly bounded duration:\n*«El año pasado, el voluntario ambiental _____ tres meses enteros en las Islas Galápagos.»*",
         options: [
           "pasó",
           "pasaba",
@@ -144,10 +144,10 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "A completed, explicitly bounded time span (*tres meses enteros*) always requires the *pretérito indefinido* (**pasó**), regardless of how long it lasted. *Pasaba* or *solía pasar* would describe an open-ended habit rather than one completed three-month stay.",
+          "A single completed stay with an explicitly bounded time span (*el año pasado… tres meses enteros*) takes the *pretérito indefinido* (**pasó**), regardless of how long it lasted. *Pasaba* or *solía pasar* would describe a repeated habit (*cada verano pasaba tres meses…*) rather than one completed three-month stay.",
         hints: [
           "Does *tres meses enteros* have a clear start and end?",
-          "Even long durations take the *pretérito indefinido* once their boundary is stated.",
+          "A single completed period takes the *pretérito indefinido* however long it lasted.",
         ],
       },
       {
@@ -433,16 +433,16 @@ export const mcqPapers: Paper[] = [
           "Which sentence places the adverb correctly in a *pretérito pluscuamperfecto* narrative?",
         options: [
           "Mis padres habían nunca visto nevar antes de mudarse a Madrid",
-          "Mis padres habían ya resuelto todos los trámites en el consulado",
+          "Mis padres habían resuelto todos ya los trámites en el consulado",
           "Mis padres nunca habían visto nevar antes de mudarse a Madrid",
           "Mis padres habían todavía no vuelto a su pueblo natal desde 2015",
         ],
         answerIndex: 2,
         explanation:
-          "In Spanish compound tenses, adverbs (*nunca, ya, todavía no*) must NEVER split *haber* from the past participle. Place *nunca* directly before *habían*: **nunca habían visto**.",
+          "In Spanish compound tenses, adverbs (*nunca, ya, todavía no*) are normally not placed between *haber* and the past participle (*nunca* and *todavía no* cannot go there at all; *habían ya resuelto* survives only as a marked literary order). Place *nunca* directly before *habían*: **nunca habían visto**.",
         hints: [
-          "Remember the golden rule: *haber* and its past participle are inseparable in Spanish.",
-          "Eliminate any option that inserts *nunca*, *ya*, or *todavía no* between *habían* and the participle.",
+          "Remember the working rule: keep *haber* and its past participle together.",
+          "Eliminate any option that inserts *nunca* or *todavía no* between *habían* and the participle, or that strands *ya* inside the noun phrase.",
         ],
       },
       {
@@ -758,7 +758,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "The past emotion trigger *les sorprendió que* requires subjunctive mood in past time sequence: the *imperfecto de subjuntivo* (**crearan** or *creasen*). Present subjunctive (*crean*) clashes with the past main clause, while *creaban/crearon* are indicative.",
+          "The past emotion trigger *les sorprendió que* requires subjunctive mood in past time sequence: the *imperfecto de subjuntivo* (**crearan** or *creasen*). *Crean* is present indicative of *crear* (its present subjunctive, *creen*, would also clash with the past main clause), and *creaban/crearon* are likewise indicative.",
         hints: [
           "First check mood: does *sorprender que* trigger indicative or subjunctive?",
           "Next check tense: *sorprendió* is past, so the subordinate verb must shift to *imperfecto de subjuntivo*.",

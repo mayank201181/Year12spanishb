@@ -773,7 +773,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Check three details: (1) irregular past participle of *resolver*, (2) main clause takes *habría* (not *hubiera*), and (3) passive *se* agrees with singular *la huelga*.",
+          "Check three details: (1) irregular past participle of *resolver*, (2) the stem asks for the *condicional compuesto*, i.e. *habría* (*hubiera resuelto* is also accepted in a main clause, but it is pluperfect subjunctive, not the tense requested), and (3) passive *se* agrees with singular *la huelga*.",
           "Remember the irregular participle pair: *volver → vuelto*, *resolver → resuelto*.",
         ],
         explanation:

@@ -11,7 +11,7 @@ export const practice: TopicPractice = {
       guideRef: "relaciones-comunidad-voluntariado",
       question:
         "Convert ONLY the verb **colaboras** from informal *tú* to formal **usted** in: *«Sabemos que usted ______ con el banco de alimentos.»* (Present indicative, 1 word.)",
-      answer: { type: "text", accept: ["colabora"], display: "colabora" },
+      answer: { type: "text", exact: true, accept: ["colabora"], display: "colabora" },
       traps: [
         { spec: { type: "text", accept: ["colaboras"] }, feedback: "Drop the final -s when shifting from tú to usted." },
         { spec: { type: "text", accept: ["colabore"] }, feedback: "Wait—this gap asks for the present indicative (usted form of colaboras); colabore is present subjunctive." },
@@ -35,7 +35,7 @@ export const practice: TopicPractice = {
       guideRef: "relaciones-comunidad-voluntariado",
       question:
         "Write the formal **usted** affirmative imperative of **apoyar** (1 word) in: *«Por favor, ______ nuestra iniciativa vecinal.»*",
-      answer: { type: "text", accept: ["apoye"], display: "apoye" },
+      answer: { type: "text", exact: true, accept: ["apoye"], display: "apoye" },
       traps: [
         { spec: { type: "text", accept: ["apoya"] }, feedback: "«Apoya» is the informal tú imperative; usted uses the present subjunctive." },
         { spec: { type: "text", accept: ["apoyes"] }, feedback: "Drop the -s: «apoyes» is informal tú subjunctive." },
@@ -106,7 +106,7 @@ export const practice: TopicPractice = {
       guideRef: "ley-orden-ciudadania",
       question:
         "Complete this **Type 1** `si`-clause with the correct form of **invertir** (1 word): *«Si el ayuntamiento ______ en bibliotecas públicas, aumentará la participación juvenil.»*",
-      answer: { type: "text", accept: ["invierte"], display: "invierte" },
+      answer: { type: "text", exact: true, accept: ["invierte"], display: "invierte" },
       traps: [
         { spec: { type: "text", accept: ["invierta"] }, feedback: "Never use the present subjunctive directly after «si»! Type 1 takes the present indicative." },
         { spec: { type: "text", accept: ["invertirá"] }, feedback: "Do not put the future tense inside the «si»-clause; use the present indicative." },
@@ -130,7 +130,7 @@ export const practice: TopicPractice = {
       guideRef: "ley-orden-ciudadania",
       question:
         "Complete this **Type 2** hypothetical `si`-clause with the imperfect subjunctive of **tener** (1 word): *«Si los centros educativos ______ más mediadores, bajaría el acoso escolar.»*",
-      answer: { type: "text", accept: ["tuvieran", "tuviesen"], display: "tuvieran" },
+      answer: { type: "text", exact: true, accept: ["tuvieran", "tuviesen"], display: "tuvieran" },
       traps: [
         { spec: { type: "text", accept: ["tendrían"] }, feedback: "Never place the conditional directly after «si»! Use the imperfect subjunctive." },
         { spec: { type: "text", accept: ["tengan"] }, feedback: "Never place the present subjunctive after «si»." },
@@ -154,7 +154,7 @@ export const practice: TopicPractice = {
       guideRef: "ley-orden-ciudadania",
       question:
         "Complete the main clause of this **Type 2** policy proposal with the simple conditional of **poder** (1 word): *«Si se ampliaran las becas de transporte, más estudiantes rurales ______ asistir a la universidad.»*",
-      answer: { type: "text", accept: ["podrían"], display: "podrían" },
+      answer: { type: "text", exact: true, accept: ["podrían"], display: "podrían" },
       traps: [
         { spec: { type: "text", accept: ["pueden"] }, feedback: "Match the imperfect subjunctive «ampliaran» with the simple conditional, not present indicative." },
         { spec: { type: "text", accept: ["poderían"] }, feedback: "«Poder» has an irregular conditional stem: drop the -e- (podr- + -ían)." },
@@ -178,7 +178,7 @@ export const practice: TopicPractice = {
       guideRef: "relaciones-comunidad-voluntariado",
       question:
         "Convert the bolded negative imperative + pronoun from *tú* to formal **usted** (3 words): *«**No te olvides** de confirmar su asistencia al acto solidario.»*",
-      answer: { type: "text", accept: ["No se olvide", "no se olvide"], display: "No se olvide" },
+      answer: { type: "text", exact: true, accept: ["No se olvide", "no se olvide"], display: "No se olvide" },
       traps: [
         { spec: { type: "text", accept: ["no te olvide", "No te olvide"] }, feedback: "Remember to change the reflexive pronoun too: te → se for usted." },
         { spec: { type: "text", accept: ["no se olvides", "No se olvides"] }, feedback: "Drop the -s on the verb for 3rd person singular usted." },
@@ -202,7 +202,7 @@ export const practice: TopicPractice = {
       guideRef: "instituciones-desigualdad-hl",
       question:
         "[HL] Complete this **Type 3** policy critique with the **condicional compuesto** of **reducir** (2 words): *«Si el gobierno hubiera impulsado la FP Dual en 2012, ______ el paro juvenil de forma notable.»*",
-      answer: { type: "text", accept: ["habría reducido"], display: "habría reducido" },
+      answer: { type: "text", exact: true, accept: ["habría reducido"], display: "habría reducido" },
       traps: [
         { spec: { type: "text", accept: ["hubiera reducido"] }, feedback: "Use «habría» (conditional compound) in the main clause; «hubiera» belongs in the si-clause." },
         { spec: { type: "text", accept: ["había reducido"] }, feedback: "«Había reducido» is pluperfect indicative, not conditional compound." },
@@ -226,7 +226,7 @@ export const practice: TopicPractice = {
       guideRef: "instituciones-desigualdad-hl",
       question:
         "[HL] Complete this C1 consequence clause using the correct present-subjunctive form of **ser** (1 word): *«La economía sumergida priva de derechos a miles de jóvenes; de ahí que ______ urgente reformar la inspección laboral.»*",
-      answer: { type: "text", accept: ["sea"], display: "sea" },
+      answer: { type: "text", exact: true, accept: ["sea"], display: "sea" },
       traps: [
         { spec: { type: "text", accept: ["es"] }, feedback: "«De ahí que» ALWAYS triggers the subjunctive, never the indicative!" },
         { spec: { type: "text", accept: ["será"] }, feedback: "«De ahí que» requires the subjunctive mood, not the future indicative." },
@@ -257,7 +257,7 @@ export const practice: TopicPractice = {
           guideRef: "relaciones-comunidad-voluntariado",
           question:
             "Write the formal **usted** affirmative imperative of **hacer** (1 word) in: *«Por favor, ______ todo lo posible por difundir esta convocatoria solidaria.»*",
-          answer: { type: "text", accept: ["haga"], display: "haga" },
+          answer: { type: "text", exact: true, accept: ["haga"], display: "haga" },
           traps: [
             { spec: { type: "text", accept: ["haz"] }, feedback: "«Haz» is informal tú imperative; usted uses the present subjunctive." },
             { spec: { type: "text", accept: ["hace"] }, feedback: "«Hace» is present indicative, not the usted imperative." },
@@ -310,7 +310,7 @@ export const practice: TopicPractice = {
           question:
             "Replace the false friend *«realicé»* with the exact 1st-person preterite phrase (4 words, including the preposition before *que*) meaning *«I realized»*: *«Ayer ______ ______ ______ ______ que la FP Dual ofrece grandes salidas.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["me di cuenta de", "me di cuenta de que"],
             display: "me di cuenta de",
           },
@@ -359,7 +359,7 @@ export const practice: TopicPractice = {
           guideRef: "ley-orden-ciudadania",
           question:
             "Complete this **Type 2** hypothetical `si`-clause with the imperfect subjunctive of **hacer** (1 word): *«Si el ayuntamiento ______ una consulta vecinal, el parque respondería a las necesidades reales.»*",
-          answer: { type: "text", accept: ["hiciera", "hiciese"], display: "hiciera" },
+          answer: { type: "text", exact: true, accept: ["hiciera", "hiciese"], display: "hiciera" },
           traps: [
             { spec: { type: "text", accept: ["haría"] }, feedback: "Never use the conditional directly after «si»! Use the imperfect subjunctive." },
             { spec: { type: "text", accept: ["haga"] }, feedback: "Never use the present subjunctive directly after «si»." },
@@ -383,7 +383,7 @@ export const practice: TopicPractice = {
           guideRef: "ley-orden-ciudadania",
           question:
             "Complete this **Type 1** civic proposal with the simple future of **disminuir** (1 word): *«Si ampliamos los centros juveniles de barrio, ______ la delincuencia menor.»*",
-          answer: { type: "text", accept: ["disminuirá"], display: "disminuirá" },
+          answer: { type: "text", exact: true, accept: ["disminuirá"], display: "disminuirá" },
           traps: [
             { spec: { type: "text", accept: ["disminuiría"] }, feedback: "«Ampliamos» is present indicative (Type 1), so pair it with the simple future, not the conditional." },
           ],
@@ -406,7 +406,7 @@ export const practice: TopicPractice = {
           question:
             "Complete this **Type 3** `si`-clause with the pluperfect subjunctive of **aprobar** (2 words): *«Si el parlamento ______ ______ la ley de reinserción en 2018, habría bajado la reincidencia.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["hubiera aprobado", "hubiese aprobado"],
             display: "hubiera aprobado",
           },
@@ -431,7 +431,7 @@ export const practice: TopicPractice = {
           guideRef: "relaciones-comunidad-voluntariado",
           question:
             "Complete this formal `usted` imperative of **buscar** (applying the *-car* orthographic rule, 1 word): *«Señor concejal, ______ soluciones dialogadas con las asociaciones del barrio.»*",
-          answer: { type: "text", accept: ["busque"], display: "busque" },
+          answer: { type: "text", exact: true, accept: ["busque"], display: "busque" },
           traps: [
             { spec: { type: "text", accept: ["busca"] }, feedback: "«Busca» is informal tú imperative; usted uses the present subjunctive." },
             { spec: { type: "text", accept: ["busce"] }, feedback: "Watch the spelling rule: -car verbs change c → qu before e to preserve the hard /k/ sound." },
@@ -836,7 +836,7 @@ export const practice: TopicPractice = {
           guideRef: "ley-orden-ciudadania",
           question:
             "Complete this sentence with the irregular imperfect subjunctive of **poder** (1 word): *«Si todos los municipios ______ ofrecer transporte gratuito a estudiantes, disminuiría el abandono escolar.»*",
-          answer: { type: "text", accept: ["pudieran", "pudiesen"], display: "pudieran" },
+          answer: { type: "text", exact: true, accept: ["pudieran", "pudiesen"], display: "pudieran" },
           traps: [
             { spec: { type: "text", accept: ["podrían"] }, feedback: "Never place the conditional directly after «si»! Use imperfect subjunctive." },
             { spec: { type: "text", accept: ["puedan"] }, feedback: "Never place the present subjunctive after «si»." },
@@ -859,7 +859,7 @@ export const practice: TopicPractice = {
           guideRef: "ley-orden-ciudadania",
           question:
             "Complete this **como si** clause with the imperfect subjunctive of **existir** (1 word): *«Algunas empresas fijan horarios abusivos como si no ______ el derecho a la desconexión digital.»*",
-          answer: { type: "text", accept: ["existiera", "existiese"], display: "existiera" },
+          answer: { type: "text", exact: true, accept: ["existiera", "existiese"], display: "existiera" },
           traps: [
             { spec: { type: "text", accept: ["existe"] }, feedback: "«Como si» ALWAYS takes the imperfect (or pluperfect) subjunctive, never the indicative." },
             { spec: { type: "text", accept: ["exista"] }, feedback: "«Como si» NEVER takes the present subjunctive." },
@@ -882,7 +882,7 @@ export const practice: TopicPractice = {
           guideRef: "instituciones-desigualdad-hl",
           question:
             "[HL] Complete this **condicional compuesto** using the irregular past participle of **abrir** (2 words): *«De haber recibido financiación municipal, la asociación ______ ______ un centro de mediación en enero.»*",
-          answer: { type: "text", accept: ["habría abierto"], display: "habría abierto" },
+          answer: { type: "text", exact: true, accept: ["habría abierto"], display: "habría abierto" },
           traps: [
             { spec: { type: "text", accept: ["habría abrido"] }, feedback: "«Abrir» has an irregular past participle ending in -ierto (abierto)." },
             { spec: { type: "text", accept: ["hubiera abierto"] }, feedback: "Main clauses in Type 3 conditionals take «habría», not «hubiera»." },
@@ -906,7 +906,7 @@ export const practice: TopicPractice = {
           question:
             "[HL] Rewrite the bolded Type 3 `si`-clause using the C1 condensed frame **De haber + participio** (3 words): *«**Si hubieran regulado** los alquileres turísticos, las familias jóvenes habrían permanecido en el barrio.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["De haber regulado", "de haber regulado"],
             display: "De haber regulado",
           },
@@ -931,7 +931,7 @@ export const practice: TopicPractice = {
           guideRef: "instituciones-desigualdad-hl",
           question:
             "[HL] Complete this formal institutional recommendation with the present subjunctive of **garantizar** (1 word, respecting orthographic changes): *«Instamos al Ayuntamiento a que ______ becas de transporte para todo el alumnado rural.»*",
-          answer: { type: "text", accept: ["garantice"], display: "garantice" },
+          answer: { type: "text", exact: true, accept: ["garantice"], display: "garantice" },
           traps: [
             { spec: { type: "text", accept: ["garantiza"] }, feedback: "«Instar a que» expresses formal influence and requires the present subjunctive." },
             { spec: { type: "text", accept: ["garantizará"] }, feedback: "Use the present subjunctive (garantice), not the future indicative." },
@@ -954,7 +954,7 @@ export const practice: TopicPractice = {
           guideRef: "instituciones-desigualdad-hl",
           question:
             "[HL] Complete this mixed conditional (past cause → present consequence) using the simple conditional of **tener** (1 word): *«Si se hubieran construido viviendas públicas hace veinte años, los jóvenes españoles hoy ______ una emancipación más temprana.»*",
-          answer: { type: "text", accept: ["tendrían"], display: "tendrían" },
+          answer: { type: "text", exact: true, accept: ["tendrían"], display: "tendrían" },
           traps: [
             { spec: { type: "text", accept: ["habrían tenido"] }, feedback: "Notice the time marker «hoy»! A present consequence requires the simple conditional, not conditional compound." },
             { spec: { type: "text", accept: ["tuvieran"] }, feedback: "«Tuvieran» is imperfect subjunctive, which belongs inside the si-clause, not the main clause." },
@@ -978,7 +978,7 @@ export const practice: TopicPractice = {
           question:
             "[HL] Complete this passive-`se` policy evaluation using the **condicional compuesto** of **evitar** (3 words, including `se`): *«De haberse inspeccionado los contratos temporales a tiempo, ______ ______ ______ numerosos abusos laborales.»*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["se habrían evitado"],
             display: "se habrían evitado",
           },
@@ -1487,7 +1487,7 @@ export const practice: TopicPractice = {
       guideRef: "relaciones-comunidad-voluntariado",
       question:
         "Convert this entire bolded informal affirmative imperative + enclitic pronoun into formal **usted** with exact accentuation (1 word): *«Señora concejala, **cuéntanos** qué medidas aprobará el Ayuntamiento.»*",
-      answer: { type: "text", accept: ["cuéntenos"], display: "cuéntenos" },
+      answer: { type: "text", exact: true, accept: ["cuéntenos"], display: "cuéntenos" },
       traps: [
         { spec: { type: "text", accept: ["cuentenos"] }, feedback: "Accent mark required! Attaching «nos» creates an esdrújula word: cuéntenos." },
         { spec: { type: "text", accept: ["nos cuente"] }, feedback: "In affirmative imperatives, pronouns MUST attach to the end of the verb: cuéntenos." },
@@ -1511,7 +1511,7 @@ export const practice: TopicPractice = {
       guideRef: "instituciones-desigualdad-hl",
       question:
         "[HL] Complete this complex policy evaluation combining **condicional compuesto** of **poner** (irregular participle) + **en marcha** (2 words for the verb only): *«De haber contado con consenso parlamentario en 2021, el ministerio ______ ______ en marcha la reforma de la FP mucho antes.»*",
-      answer: { type: "text", accept: ["habría puesto"], display: "habría puesto" },
+      answer: { type: "text", exact: true, accept: ["habría puesto"], display: "habría puesto" },
       traps: [
         { spec: { type: "text", accept: ["habría ponido"] }, feedback: "«Poner» has an irregular past participle: puesto." },
         { spec: { type: "text", accept: ["hubiera puesto"] }, feedback: "Use «habría» in the main clause, not «hubiera»." },
@@ -1534,7 +1534,7 @@ export const practice: TopicPractice = {
       guideRef: "ley-orden-ciudadania",
       question:
         "Complete this **nosotros** imperfect subjunctive form of irregular **reducir** (1 word, with exact Spanish accent): *«Si ______ la brecha salarial en un diez por ciento, crecería el bienestar familiar.»*",
-      answer: { type: "text", accept: ["redujéramos", "redujésemos"], display: "redujéramos" },
+      answer: { type: "text", exact: true, accept: ["redujéramos", "redujésemos"], display: "redujéramos" },
       traps: [
         { spec: { type: "text", accept: ["reducieramos", "reduciéramos"] }, feedback: "*-ducir* verbs use the irregular preterite stem *-duj-* (redujeron → redujéramos, no 'c' or 'i')." },
         { spec: { type: "text", accept: ["redujeramos"] }, feedback: "Every nosotros imperfect subjunctive form carries a mandatory accent before -ramos: redujéramos." },

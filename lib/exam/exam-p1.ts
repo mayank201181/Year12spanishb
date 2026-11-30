@@ -297,7 +297,7 @@ export const paper: ExamPaper = {
       question:
         "**[HL] Proofreading Sweep (Criterion A Precision):**\n\nSpot and fix the single verb mood/spelling error in this HL Paper 1 sentence:\n\n*«Es fundamental que las autoridades educativas buscan soluciones reales contra la brecha digital en las zonas rurales.»*\n\nType ONLY the **one** corrected Spanish verb form.",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["busquen"],
         display: "busquen",
       },

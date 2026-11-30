@@ -139,7 +139,7 @@ export const guide: TopicGuide = {
             question:
               "Convert ONLY the imperative verb phrase **«no dudes»** from *tú* to formal *usted* (used in *«No dudes en contactarnos»*).",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["no dude", "No dude"],
               display: "no dude",
             },
@@ -278,7 +278,7 @@ export const guide: TopicGuide = {
             question:
               "Complete this Type 2 hypothetical reform with the correct verb form of **tener**: *«Si los municipios ______ (tener) más presupuestos participativos, los jóvenes confiarían más en las instituciones.»*",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["tuvieran", "tuviesen"],
               display: "tuvieran / tuviesen",
             },
@@ -347,7 +347,7 @@ export const guide: TopicGuide = {
             question:
               "Complete this HL sentence with the **condicional compuesto** (3rd person singular) of **resolver**: *«De haber dialogado con los sindicatos, el ministerio ______ (resolver) el conflicto laboral antes de la huelga.»*",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["habría resuelto"],
               display: "habría resuelto",
             },

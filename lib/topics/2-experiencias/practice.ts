@@ -12,7 +12,7 @@ export const practice: TopicPractice = {
       strategy: "Meaning-Changing Preterite Verbs",
       question:
         "Complete the sentence with the exact 3rd-person singular past form of **conocer** to mean *'met for the first time'*:\n*«Durante su voluntariado en Costa Rica, Mateo _____ a una bióloga marina que cambió su vocación.»*",
-      answer: { type: "text", accept: ["conoció"] },
+      answer: { type: "text", exact: true, accept: ["conoció"] },
       traps: [
         {
           spec: { type: "text", accept: ["conocía"] },
@@ -38,7 +38,7 @@ export const practice: TopicPractice = {
       strategy: "Imperfecto for Ongoing Backdrop",
       question:
         "Complete with the 1st-person plural *imperfecto* of **recorrer** to describe the ongoing backdrop:\n*«Mientras _____ los senderos de Machu Picchu, una niebla densa cubrió la montaña.»*",
-      answer: { type: "text", accept: ["recorríamos"] },
+      answer: { type: "text", exact: true, accept: ["recorríamos"] },
       traps: [
         {
           spec: { type: "text", accept: ["recorrimos"] },
@@ -84,7 +84,7 @@ export const practice: TopicPractice = {
       strategy: "Defective Verb Soler",
       question:
         "Complete this sentence about a childhood family custom using the 1st-person plural *imperfecto* of **soler**:\n*«Cada noviembre, mis padres y yo _____ colocar fotos de los abuelos en la ofrenda.»*",
-      answer: { type: "text", accept: ["solíamos"] },
+      answer: { type: "text", exact: true, accept: ["solíamos"] },
       traps: [
         {
           spec: { type: "text", accept: ["solimos"] },
@@ -114,7 +114,7 @@ export const practice: TopicPractice = {
       strategy: "Pasiva Refleja Number Agreement",
       question:
         "Complete with the present-tense *pasiva refleja* (two words: *se* + verb) of **quemar**:\n*«La noche del 19 de marzo, _____ cientos de monumentos satíricos durante Las Fallas de Valencia.»*",
-      answer: { type: "text", accept: ["se queman"] },
+      answer: { type: "text", exact: true, accept: ["se queman"] },
       traps: [
         {
           spec: { type: "text", accept: ["se quema"] },
@@ -159,7 +159,7 @@ export const practice: TopicPractice = {
       strategy: "Pluscuamperfecto Irregular Participle",
       question:
         "Complete with the 3rd-person singular *pretérito pluscuamperfecto* (two words) of **volver**:\n*«Cuando entrevistaron a Javier en Quito, ya _____ de España hacía cinco años.»*",
-      answer: { type: "text", accept: ["había vuelto"] },
+      answer: { type: "text", exact: true, accept: ["había vuelto"] },
       traps: [
         {
           spec: { type: "text", accept: ["había volvido"] },
@@ -205,7 +205,7 @@ export const practice: TopicPractice = {
       strategy: "Como Si + Imperfect Subjunctive",
       question:
         "[HL] Complete with the 3rd-person singular *imperfecto de subjuntivo* of **vivir**:\n*«Mi abuela recordaba su pueblo andaluz como si todavía _____ frente a la plaza mayor.»*",
-      answer: { type: "text", accept: ["viviera", "viviese"] },
+      answer: { type: "text", exact: true, accept: ["viviera", "viviese"] },
       traps: [
         {
           spec: { type: "text", accept: ["vivía"] },
@@ -235,7 +235,7 @@ export const practice: TopicPractice = {
       strategy: "Nosotros Imperfect Subjunctive + Tilde",
       question:
         "[HL] Complete with the 1st-person plural *imperfecto de subjuntivo* of **tener**:\n*«A mis padres les conmovió que nosotros _____ tanto interés por la historia de su emigración.»*",
-      answer: { type: "text", accept: ["tuviéramos", "tuviésemos"] },
+      answer: { type: "text", exact: true, accept: ["tuviéramos", "tuviésemos"] },
       traps: [
         {
           spec: { type: "text", accept: ["tengamos"] },
@@ -272,7 +272,7 @@ export const practice: TopicPractice = {
           strategy: "Meaning-Changing Preterite Verbs",
           question:
             "Complete with the exact 1st-person singular past form of **saber** to mean *'found out'*:\n*«Ayer _____ que el Ayuntamiento de Barcelona limitará aún más las licencias de pisos turísticos.»*",
-          answer: { type: "text", accept: ["supe"] },
+          answer: { type: "text", exact: true, accept: ["supe"] },
           traps: [
             {
               spec: { type: "text", accept: ["sabía"] },
@@ -297,7 +297,7 @@ export const practice: TopicPractice = {
           strategy: "Meaning-Changing Preterite (No Poder = Failed)",
           question:
             "Complete with the exact 3rd-person plural past form of **poder** to convey that they *failed to* enter:\n*«Los viajeros no _____ entrar en Machu Picchu porque el cupo diario ya estaba completo.»*",
-          answer: { type: "text", accept: ["pudieron"] },
+          answer: { type: "text", exact: true, accept: ["pudieron"] },
           traps: [
             {
               spec: { type: "text", accept: ["podían"] },
@@ -413,7 +413,7 @@ export const practice: TopicPractice = {
           strategy: "Pasiva Refleja Agreement",
           question:
             "Complete with the present-tense *pasiva refleja* (two words) of **colocar**:\n*«En los altares del Día de los Muertos, _____ velas, fotografías y flores de cempasúchil.»*",
-          answer: { type: "text", accept: ["se colocan"] },
+          answer: { type: "text", exact: true, accept: ["se colocan"] },
           traps: [
             {
               spec: { type: "text", accept: ["se coloca"] },
@@ -495,7 +495,7 @@ export const practice: TopicPractice = {
           strategy: "Narrating Interrupted Past Scenes",
           question:
             "Rewrite the verb in brackets in the correct past tense (*indefinido* or *imperfecto*):\n*«El sol (ponerse) _____ sobre el Pacífico cuando el capitán anunció que habíamos avistado ballenas.»*",
-          answer: { type: "text", accept: ["se ponía"] },
+          answer: { type: "text", exact: true, accept: ["se ponía"] },
           traps: [
             {
               spec: { type: "text", accept: ["se puso"] },
@@ -521,7 +521,7 @@ export const practice: TopicPractice = {
           strategy: "Past Habit vs Single Completed Event",
           question:
             "Choose the exact 3rd-person plural past form of **celebrar** for this single completed historical event:\n*«En 2016, los valencianos _____ con entusiasmo la declaración de Las Fallas como Patrimonio Inmaterial por la UNESCO.»*",
-          answer: { type: "text", accept: ["celebraron"] },
+          answer: { type: "text", exact: true, accept: ["celebraron"] },
           traps: [
             {
               spec: { type: "text", accept: ["celebraban"] },
@@ -584,7 +584,7 @@ export const practice: TopicPractice = {
           strategy: "Preterite Irregulars in Travel Recounts",
           question:
             "Complete with the 1st-person plural *pretérito indefinido* of **tener** to recount a completed setback:\n*«El verano pasado _____ un retraso de seis horas en el aeropuerto de Lima.»*",
-          answer: { type: "text", accept: ["tuvimos"] },
+          answer: { type: "text", exact: true, accept: ["tuvimos"] },
           traps: [
             {
               spec: { type: "text", accept: ["teníamos"] },
@@ -790,7 +790,7 @@ export const practice: TopicPractice = {
           strategy: "Pluperfect Irregular Participles",
           question:
             "Complete with the 3rd-person singular *pretérito pluscuamperfecto* (two words) of **hacer**:\n*«Antes de embarcar hacia Buenos Aires, mi bisabuelo ya _____ una maleta de madera con sus herramientas.»*",
-          answer: { type: "text", accept: ["había hecho"] },
+          answer: { type: "text", exact: true, accept: ["había hecho"] },
           traps: [
             {
               spec: { type: "text", accept: ["había hacido"] },
@@ -815,7 +815,7 @@ export const practice: TopicPractice = {
           strategy: "Pluperfect Irregular Participles",
           question:
             "Complete with the 1st-person plural *pretérito pluscuamperfecto* (two words) of **ver**:\n*«Cuando llegamos a Salamanca en enero, nunca antes _____ un invierno tan frío.»*",
-          answer: { type: "text", accept: ["habíamos visto"] },
+          answer: { type: "text", exact: true, accept: ["habíamos visto"] },
           traps: [
             {
               spec: { type: "text", accept: ["habíamos vido"] },
@@ -861,7 +861,7 @@ export const practice: TopicPractice = {
           strategy: "Pluperfect Irregular Participles (Resolver)",
           question:
             "Complete with the 3rd-person plural *pretérito pluscuamperfecto* (two words) of **resolver**:\n*«Al cabo de un año, los abogados todavía no _____ el expediente de homologación.»*",
-          answer: { type: "text", accept: ["habían resuelto"] },
+          answer: { type: "text", exact: true, accept: ["habían resuelto"] },
           traps: [
             {
               spec: { type: "text", accept: ["habían resolvido"] },
@@ -924,7 +924,7 @@ export const practice: TopicPractice = {
           strategy: "Past Emotion Trigger + Imperfect Subjunctive",
           question:
             "[HL] Complete with the 3rd-person singular *imperfecto de subjuntivo* of **mantener**:\n*«Me emocionó profundamente que mi madre _____ intacto su acento porteño tras treinta años en España.»*",
-          answer: { type: "text", accept: ["mantuviera", "mantuviese"] },
+          answer: { type: "text", exact: true, accept: ["mantuviera", "mantuviese"] },
           traps: [
             {
               spec: { type: "text", accept: ["mantenga"] },
@@ -954,7 +954,7 @@ export const practice: TopicPractice = {
           strategy: "Irregular Imperfect Subjunctive of Saber",
           question:
             "[HL] Complete with the 3rd-person plural *imperfecto de subjuntivo* of **saber**:\n*«Era improbable que los lectores europeos _____ las causas históricas de aquel éxodo sin escuchar a los protagonistas.»*",
-          answer: { type: "text", accept: ["supieran", "supiesen"] },
+          answer: { type: "text", exact: true, accept: ["supieran", "supiesen"] },
           traps: [
             {
               spec: { type: "text", accept: ["sabían"] },
@@ -984,7 +984,7 @@ export const practice: TopicPractice = {
           strategy: "Como Si + Irregular Imperfect Subjunctive (Ser)",
           question:
             "[HL] Complete with the 3rd-person singular *imperfecto de subjuntivo* of **ser**:\n*«Hablaba de Cartagena de Indias como si aún _____ una niña corriendo junto a la muralla.»*",
-          answer: { type: "text", accept: ["fuera", "fuese"] },
+          answer: { type: "text", exact: true, accept: ["fuera", "fuese"] },
           traps: [
             {
               spec: { type: "text", accept: ["era"] },
@@ -1014,7 +1014,7 @@ export const practice: TopicPractice = {
           strategy: "Nosotros Imperfect Subjunctive (Poder)",
           question:
             "[HL] Complete with the 1st-person plural *imperfecto de subjuntivo* of **poder**:\n*«Mis abuelos ahorraron durante décadas para que nosotros _____ estudiar en la universidad sin deudas.»*",
-          answer: { type: "text", accept: ["pudiéramos", "pudiésemos"] },
+          answer: { type: "text", exact: true, accept: ["pudiéramos", "pudiésemos"] },
           traps: [
             {
               spec: { type: "text", accept: ["podamos"] },
@@ -1114,7 +1114,7 @@ export const practice: TopicPractice = {
           strategy: "Antes de Que + Imperfect Subjunctive",
           question:
             "[HL] Complete with the 3rd-person singular *imperfecto de subjuntivo* of **desaparecer**:\n*«El documental recogió los testimonios de los emigrantes asturianos antes de que _____ aquella generación.»*",
-          answer: { type: "text", accept: ["desapareciera", "desapareciese"] },
+          answer: { type: "text", exact: true, accept: ["desapareciera", "desapareciese"] },
           traps: [
             {
               spec: { type: "text", accept: ["desapareció"] },
@@ -1333,7 +1333,7 @@ export const practice: TopicPractice = {
       strategy: "Meaning-Changing Preterite Quartet",
       question:
         "Complete with the exact 3rd-person singular past form of **querer** to express an active refusal:\n*«A pesar de las protestas vecinales, la cadena hotelera no _____ cancelar la construcción en la costa protegida.»*",
-      answer: { type: "text", accept: ["quiso"] },
+      answer: { type: "text", exact: true, accept: ["quiso"] },
       traps: [
         {
           spec: { type: "text", accept: ["quería"] },
@@ -1359,7 +1359,7 @@ export const practice: TopicPractice = {
       strategy: "Ojalá + Pluperfect Subjunctive for Past Regret",
       question:
         "[HL] Complete with the exact two-word 1st-person plural *pluscuamperfecto de subjuntivo* of **aprender** to express an unfulfilled past regret:\n*«Ojalá _____ guaraní con nuestra abuela antes de mudarnos a Buenos Aires.»*",
-      answer: { type: "text", accept: ["hubiéramos aprendido", "hubiésemos aprendido"] },
+      answer: { type: "text", exact: true, accept: ["hubiéramos aprendido", "hubiésemos aprendido"] },
       traps: [
         {
           spec: { type: "text", accept: ["habíamos aprendido"] },
@@ -1389,7 +1389,7 @@ export const practice: TopicPractice = {
       strategy: "De Ahí Que + Subjunctive",
       question:
         "[HL] Complete with the 3rd-person singular *imperfecto de subjuntivo* of **decidir** following *de ahí que* in a historical context:\n*«La crisis industrial redujo drásticamente el empleo en el norte; de ahí que mi abuelo _____ emigrar a Montevideo en 1954.»*",
-      answer: { type: "text", accept: ["decidiera", "decidiese"] },
+      answer: { type: "text", exact: true, accept: ["decidiera", "decidiese"] },
       traps: [
         {
           spec: { type: "text", accept: ["decidió"] },

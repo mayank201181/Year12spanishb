@@ -925,7 +925,7 @@ const puenteTemaDrill: Drill = {
       });
       return {
         prompt: `Complete this Band 10–12 HL literary bridge sentence with the exact **present-subjunctive** form of **${v.inf}** (single conjugated verb only):\n\n*«${trigger} _______ (${v.inf}) ${v.objectPhrase}.»*`,
-        answer: { type: "text", accept: [v.presSubj3s], display: v.presSubj3s },
+        answer: { type: "text", exact: true, accept: [v.presSubj3s], display: v.presSubj3s },
         traps,
         hint: `Identify the WEIRDO / consequence trigger (*${trigger}*) and conjugate **${v.inf}** in 3rd-person singular present subjunctive.`,
         solution: [
@@ -950,7 +950,7 @@ const puenteTemaDrill: Drill = {
     );
     return {
       prompt: `${framing} with the exact two-word **pluscuamperfecto de subjuntivo** of **${cf.inf}** (\`-ra\` or \`-se\` auxiliary accepted):\n\n*«${cf.sentenceBefore} _______ (${cf.inf}) ${cf.sentenceAfter}»*`,
-      answer: { type: "text", accept: cf.plupAccept, display: cf.plupDisplay },
+      answer: { type: "text", exact: true, accept: cf.plupAccept, display: cf.plupDisplay },
       traps,
       hint: `Formula: *hubiera / hubiese* + past participle of **${cf.inf}** (watch irregular participles like *roto, abierto, escrito, vuelto, dicho*!).`,
       solution: [

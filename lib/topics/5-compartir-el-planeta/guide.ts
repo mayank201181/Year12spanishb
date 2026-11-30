@@ -81,7 +81,7 @@ Notice the crucial structural difference: **a pesar de** (without *que*) takes a
           yourTurn: {
             question:
               "Conjugate **ser** in the blank (one word, lowercase):\n*Aunque la transición ecológica ________ (ser) costosa en el futuro, protegerá nuestra biodiversidad.*",
-            answer: { type: "text", accept: ["sea"], display: "sea" },
+            answer: { type: "text", exact: true, accept: ["sea"], display: "sea" },
             solution:
               "Future/hypothetical concession (“even if it is costly in the future”) requires the present subjunctive of *ser* → **sea**.",
           },
@@ -208,7 +208,7 @@ Notice the crucial structural difference: **a pesar de** (without *que*) takes a
           yourTurn: {
             question:
               "Conjugate **proteger** (3rd-person singular present subjunctive, watch the *g → j* spelling change!):\n*Instamos al Estado a que ________ (proteger) a los defensores del medio ambiente.*",
-            answer: { type: "text", accept: ["proteja"], display: "proteja" },
+            answer: { type: "text", exact: true, accept: ["proteja"], display: "proteja" },
             solution:
               "From *yo protejo*, the *g* shifts to *j* before *-a* to preserve the /x/ sound → **proteja**.",
           },
@@ -470,7 +470,7 @@ Because *de ahí que* refers back to a cause already known and focuses on its lo
           yourTurn: {
             question:
               "Conjugate **deber** (3rd-person plural present subjunctive) after *de ahí que*:\n*El agua dulce es un bien finito; de ahí que las administraciones ________ (deber) priorizar el riego eficiente.*",
-            answer: { type: "text", accept: ["deban"], display: "deban" },
+            answer: { type: "text", exact: true, accept: ["deban"], display: "deban" },
             solution:
               "**de ahí que** always triggers the subjunctive; *deber* in 3rd-person plural present subjunctive is **deban**.",
           },
@@ -489,7 +489,7 @@ Because *de ahí que* refers back to a cause already known and focuses on its lo
           yourTurn: {
             question:
               "Conjugate **carecer** (3rd-person plural present subjunctive; watch *-cer → -zc-*) in:\n*No es que los consumidores ________ (carecer) de ética, sino que los precios justos resultan inaccesibles para muchos.*",
-            answer: { type: "text", accept: ["carezcan"], display: "carezcan" },
+            answer: { type: "text", exact: true, accept: ["carezcan"], display: "carezcan" },
             solution:
               "From *yo carezco*, the present subjunctive stem is *carezc-* → 3rd-person plural **carezcan**.",
           },

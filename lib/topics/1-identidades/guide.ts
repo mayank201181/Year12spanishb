@@ -97,7 +97,7 @@ export const guide: TopicGuide = {
             question:
               "Complete the sentence with the exact present subjunctive form of **reducir** (nosotros): *«Es urgente que _____ el consumo de bebidas azucaradas en los institutos.»*",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["reduzcamos"],
               display: "reduzcamos",
             },
@@ -206,7 +206,7 @@ export const guide: TopicGuide = {
             question:
               "Complete this negated opinion sentence with the exact present subjunctive form of **destruir** (3rd person singular): *«No creo que la secularización _____ la solidaridad comunitaria.»*",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["destruya"],
               display: "destruya",
             },
@@ -330,7 +330,7 @@ export const guide: TopicGuide = {
             question:
               "Give the exact Rioplatense *voseo* present indicative form of **tener** (*vos _____*):",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["tenés"],
               display: "tenés",
             },
@@ -433,7 +433,7 @@ export const guide: TopicGuide = {
             question:
               "Complete this C1 HL connector sentence with the exact present subjunctive form of **ser** (3rd person singular): *«El lenguaje inclusivo suscita intensos debates sociales; de ahí que _____ necesario analizarlo con rigor lingüístico.»*",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["sea"],
               display: "sea",
             },

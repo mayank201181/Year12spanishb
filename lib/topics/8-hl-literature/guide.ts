@@ -379,7 +379,7 @@ Memorise and internalise versatile transition frames that move effortlessly betw
             question:
               "Complete this Band 10–12 bridge sentence with the exact present-subjunctive form of *reflejar*: *«De ahí que el simbolismo de la casa _______ (reflejar) las tensiones de clase de la época.»* (Write the single conjugated verb only.)",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["refleje"],
               display: "refleje",
             },

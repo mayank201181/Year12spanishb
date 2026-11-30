@@ -102,7 +102,7 @@ When the main-clause trigger is in the **Present, Future, Present Perfect, or Im
             question:
               "Conjugate *dormir* in the **present subjunctive** (*nosotros*) to complete: *El médico recomienda que ______ (dormir, nosotros) al menos ocho horas.*",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["durmamos"],
               display: "durmamos",
             },
@@ -123,7 +123,7 @@ When the main-clause trigger is in the **Present, Future, Present Perfect, or Im
             question:
               "Give the **imperfect subjunctive** (él/ella/usted, *-ra* form) of *tener* to complete: *Sería ideal que cada barrio ______ (tener) un centro cultural.*",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["tuviera", "tuviese"],
               display: "tuviera",
             },
@@ -271,7 +271,7 @@ When the main-clause trigger is in the **Present, Future, Present Perfect, or Im
             question:
               "Complete the Type 2 *si*-clause with the correct form of *poder*: *Si los ciudadanos ______ (poder) votar a los dieciséis años, participaría más gente joven.*",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["pudieran", "pudiesen"],
               display: "pudieran",
             },
@@ -557,7 +557,7 @@ Examiners reward authentic idioms ONLY when they fit the text's register. Compar
             question:
               "Complete with the correct form of *ser* after *de ahí que*: *La desinformación se propaga en segundos; de ahí que ______ (ser) vital fomentar la alfabetización mediática.*",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["sea"],
               display: "sea",
             },

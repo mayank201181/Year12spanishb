@@ -19,17 +19,17 @@ export const mcqPapers: Paper[] = [
         question:
           "Elige la forma verbal correcta para expresar un **hecho real y comprobado**:\n*Aunque las temperaturas en Andalucía ________ cada verano, el consumo de agua apenas disminuye.*",
         options: [
-          "suban sin control alguno",
+          "subir sin control alguno",
           "hubieran subido bastante",
           "suben de forma constante",
           "subieran progresivamente",
         ],
         answerIndex: 2,
         explanation:
-          "Because rising summer temperatures in Andalusia are presented as an established reality (“even though temperatures rise steadily”), *aunque* takes the **present indicative** (*suben*). The subjunctive forms (*suban*, *subieran*, *hubieran subido*) would frame the rise as hypothetical, uncertain, or counterfactual.",
+          "Because rising summer temperatures in Andalusia are presented as an established reality (“even though temperatures rise steadily”), *aunque* takes the **present indicative** (*suben*). The subjunctive forms *subieran* and *hubieran subido* would frame the rise as hypothetical or counterfactual, and an infinitive cannot follow *aunque* here. (A present subjunctive after *aunque* can also present a known fact as shared background, so it is not offered as a distractor.)",
         hints: [
           "Check whether the speaker treats the temperature rise as a verified reality or a hypothetical future.",
-          "Known facts after *aunque* (“even though”) require the indicative mood.",
+          "To assert a fact as real, verified information after *aunque* (“even though”), use the indicative mood.",
         ],
       },
       {
@@ -180,14 +180,14 @@ export const mcqPapers: Paper[] = [
         question:
           "Completa esta frase con la conjugación correcta (atención al cambio ortográfico):\n*Por mucho que los ciudadanos ________ (reducir) el plástico doméstico, hace falta regular a las grandes corporaciones.*",
         options: [
-          "reducen",
+          "reduzen",
           "reducan",
           "reduzcon",
           "reduzcan",
         ],
         answerIndex: 3,
         explanation:
-          "**Por mucho que** (“no matter how much”) triggers the **present subjunctive** here. Because *reducir* has the irregular *yo* form *reduzco*, the subjunctive stem is *reduzc-* across all persons → **reduzcan** (*ellos*). *Reducen* is indicative, while *reducan* and *reduzcon* are non-existent forms.",
+          "**Por mucho que** (“no matter how much”) triggers the **present subjunctive** here. Because *reducir* has the irregular *yo* form *reduzco*, the subjunctive stem is *reduzc-* across all persons → **reduzcan** (*ellos*). *Reduzen*, *reducan* and *reduzcon* are non-existent forms.",
         hints: [
           "Check the mood after *por mucho que* expressing a concession.",
           "Start from the *yo* present indicative of *reducir* (*reduzco*), drop *-o*, and add *-an*.",
@@ -674,10 +674,10 @@ export const mcqPapers: Paper[] = [
         question:
           "¿En qué oración se usa el falso amigo **actualmente** con su significado correcto en español?",
         options: [
-          "No es un mito: actualmente el algodón orgánico cuesta más de producir.",
+          "Muchos creían que la fábrica textil cerró en 1990, pero actualmente cerró en 1985.",
           "Pensé que era barato, pero actualmente tuve que pagar el doble.",
           "Actualmente, más del 80 % de la población latinoamericana vive en ciudades.",
-          "Te diré la verdad: actualmente prefiero comprar ropa de segunda mano.",
+          "Mi abuela no nació en Lima: actualmente nació en Cusco en 1940.",
         ],
         answerIndex: 2,
         explanation:

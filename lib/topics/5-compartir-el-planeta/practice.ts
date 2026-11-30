@@ -14,7 +14,7 @@ export const practice: TopicPractice = {
       guideRef: "medio-ambiente-sostenibilidad",
       question:
         "Conjugate **llover** in the blank (one word, lowercase):\n*Aunque ________ (llover) poco este invierno en Andalucía, ya existen planes de restricción hídrica.*",
-      answer: { type: "text", accept: ["llueva"], display: "llueva" },
+      answer: { type: "text", exact: true, accept: ["llueva"], display: "llueva" },
       traps: [
         {
           spec: { type: "text", accept: ["llueve"] },
@@ -43,7 +43,7 @@ export const practice: TopicPractice = {
       guideRef: "medio-ambiente-sostenibilidad",
       question:
         "Conjugate **existir** in the blank to express an established, known fact (one word, lowercase):\n*Aunque ya ________ (existir) leyes contra la tala ilegal en la Amazonia, su cumplimiento sigue siendo desigual.*",
-      answer: { type: "text", accept: ["existen"], display: "existen" },
+      answer: { type: "text", exact: true, accept: ["existen"], display: "existen" },
       traps: [
         {
           spec: { type: "text", accept: ["existan"] },
@@ -119,7 +119,7 @@ export const practice: TopicPractice = {
       guideRef: "derechos-humanos-igualdad-paz",
       question:
         "Conjugate **garantizar** (3rd-person singular present subjunctive; watch the spelling change!):\n*Reivindicamos que el Estado ________ (garantizar) el acceso a una justicia independiente.*",
-      answer: { type: "text", accept: ["garantice"], display: "garantice" },
+      answer: { type: "text", exact: true, accept: ["garantice"], display: "garantice" },
       traps: [
         {
           spec: { type: "text", accept: ["garantiza"] },
@@ -203,7 +203,7 @@ export const practice: TopicPractice = {
       guideRef: "argumentacion-etica-global-hl",
       question:
         "[HL] Conjugate **ser** after *de ahí que* (one word, lowercase):\n*El transporte aéreo genera enormes emisiones; de ahí que ________ (ser) esencial potenciar la red ferroviaria.*",
-      answer: { type: "text", accept: ["sea"], display: "sea" },
+      answer: { type: "text", exact: true, accept: ["sea"], display: "sea" },
       traps: [
         {
           spec: { type: "text", accept: ["es"] },
@@ -228,7 +228,7 @@ export const practice: TopicPractice = {
       guideRef: "argumentacion-etica-global-hl",
       question:
         "[HL] Conjugate **carecer** (3rd-person plural present subjunctive) inside this C1 rebuttal:\n*No es que las comunidades rurales ________ (carecer) de iniciativas, sino que faltan infraestructuras básicas.*",
-      answer: { type: "text", accept: ["carezcan"], display: "carezcan" },
+      answer: { type: "text", exact: true, accept: ["carezcan"], display: "carezcan" },
       traps: [
         {
           spec: { type: "text", accept: ["carecen"] },
@@ -267,7 +267,7 @@ export const practice: TopicPractice = {
           guideRef: "medio-ambiente-sostenibilidad",
           question:
             "Conjugate **aumentar** (3rd-person singular) in this factual statement:\n*Aunque la inversión en energía eólica ________ (aumentar) cada año en España, todavía dependemos en parte del gas natural.*",
-          answer: { type: "text", accept: ["aumenta"], display: "aumenta" },
+          answer: { type: "text", exact: true, accept: ["aumenta"], display: "aumenta" },
           traps: [
             {
               spec: { type: "text", accept: ["aumente"] },
@@ -292,7 +292,7 @@ export const practice: TopicPractice = {
           guideRef: "medio-ambiente-sostenibilidad",
           question:
             "Conjugate **reducir** (1st-person plural *nosotros*) in this hypothetical concession:\n*Aunque ________ (reducir) a la mitad el plástico este año, el deshielo continuará si no bajamos las emisiones industriales.*",
-          answer: { type: "text", accept: ["reduzcamos"], display: "reduzcamos" },
+          answer: { type: "text", exact: true, accept: ["reduzcamos"], display: "reduzcamos" },
           traps: [
             {
               spec: { type: "text", accept: ["reducimos"] },
@@ -335,7 +335,7 @@ export const practice: TopicPractice = {
           guideRef: "derechos-humanos-igualdad-paz",
           question:
             "Conjugate **proteger** (3rd-person plural *ellos*) in this advocacy demand:\n*Pedimos que los tribunales internacionales ________ (proteger) a los periodistas amenazados.*",
-          answer: { type: "text", accept: ["protejan"], display: "protejan" },
+          answer: { type: "text", exact: true, accept: ["protejan"], display: "protejan" },
           traps: [
             {
               spec: { type: "text", accept: ["protegen"] },
@@ -757,7 +757,7 @@ export const practice: TopicPractice = {
           guideRef: "argumentacion-etica-global-hl",
           question:
             "[HL] Conjugate **resultar** after *de ahí que* (one word, lowercase):\n*El calentamiento global intensifica las sequías en el Mediterráneo; de ahí que ________ (resultar) prioritario modernizar los sistemas de riego.*",
-          answer: { type: "text", accept: ["resulte"], display: "resulte" },
+          answer: { type: "text", exact: true, accept: ["resulte"], display: "resulte" },
           traps: [
             {
               spec: { type: "text", accept: ["resulta"] },
@@ -800,7 +800,7 @@ export const practice: TopicPractice = {
           guideRef: "argumentacion-etica-global-hl",
           question:
             "[HL] Complete with the **present perfect subjunctive** (two words, lowercase) of **exigir** after *de ahí que*:\n*La impunidad desalienta la denuncia ciudadana; de ahí que diversas ONG ________ ________ (exigir) reformas judiciales profundas.*",
-          answer: { type: "text", accept: ["hayan exigido"], display: "hayan exigido" },
+          answer: { type: "text", exact: true, accept: ["hayan exigido"], display: "hayan exigido" },
           traps: [
             {
               spec: { type: "text", accept: ["han exigido"] },
@@ -858,7 +858,7 @@ export const practice: TopicPractice = {
           guideRef: "argumentacion-etica-global-hl",
           question:
             "[HL] Conjugate **poner** in the blank after *por mucho que* (3rd-person plural present subjunctive, one word):\n*Por mucho que las multinacionales ________ (poner) etiquetas verdes en sus escaparates, los consumidores informados exigen datos verificables.*",
-          answer: { type: "text", accept: ["pongan"], display: "pongan" },
+          answer: { type: "text", exact: true, accept: ["pongan"], display: "pongan" },
           traps: [
             {
               spec: { type: "text", accept: ["ponen"] },
@@ -883,7 +883,7 @@ export const practice: TopicPractice = {
           guideRef: "argumentacion-etica-global-hl",
           question:
             "[HL] Conjugate **implicar** after *sin que* (3rd-person singular present subjunctive, watch *-car → -qu-*!):\n*Es posible revitalizar el campo sin que ello ________ (implicar) destruir su patrimonio natural.*",
-          answer: { type: "text", accept: ["implique"], display: "implique" },
+          answer: { type: "text", exact: true, accept: ["implique"], display: "implique" },
           traps: [
             {
               spec: { type: "text", accept: ["implica"] },
@@ -912,7 +912,7 @@ export const practice: TopicPractice = {
           guideRef: "argumentacion-etica-global-hl",
           question:
             "[HL] Fill in the blank with the correct **imperfect subjunctive** form of **tener** (3rd-person plural, *-ra* or *-se* form):\n*Aunque los municipios rurales ________ (tener) hoy trenes de alta velocidad, también necesitarían viviendas asequibles para retener a los jóvenes.*",
-          answer: { type: "text", accept: ["tuvieran", "tuviesen"], display: "tuvieran" },
+          answer: { type: "text", exact: true, accept: ["tuvieran", "tuviesen"], display: "tuvieran" },
           traps: [
             {
               spec: { type: "text", accept: ["tengan"] },
@@ -1301,7 +1301,7 @@ export const practice: TopicPractice = {
       guideRef: "argumentacion-etica-global-hl",
       question:
         "[HL] Conjugate **haber** + past participle of **aprobar** (present perfect subjunctive, two words, lowercase) after *de ahí que*:\n*La presión vecinal en Madrid y Barcelona contra la gentrificación ha sido histórica; de ahí que varios ayuntamientos ________ ________ (aprobar) topes a los pisos turísticos.*",
-      answer: { type: "text", accept: ["hayan aprobado"], display: "hayan aprobado" },
+      answer: { type: "text", exact: true, accept: ["hayan aprobado"], display: "hayan aprobado" },
       traps: [
         {
           spec: { type: "text", accept: ["han aprobado"] },
@@ -1326,7 +1326,7 @@ export const practice: TopicPractice = {
       guideRef: "medio-ambiente-sostenibilidad",
       question:
         "[HL] Complete this contrary-to-fact **past** concession with the **pluperfect subjunctive** of **invertir** (two words, lowercase, *-ra* or *-se* form):\n*Aunque el país ________ ________ (invertir) el doble hace veinte años, hoy todavía necesitaría adaptar sus cultivos al calentamiento global.*",
-      answer: { type: "text", accept: ["hubiera invertido", "hubiese invertido"], display: "hubiera invertido" },
+      answer: { type: "text", exact: true, accept: ["hubiera invertido", "hubiese invertido"], display: "hubiera invertido" },
       traps: [
         {
           spec: { type: "text", accept: ["había invertido"] },
@@ -1370,7 +1370,7 @@ export const practice: TopicPractice = {
       guideRef: "argumentacion-etica-global-hl",
       question:
         "[HL] Conjugate **ser** in the blank (one word, lowercase):\n*Defendemos la economía circular no porque ________ (ser) una moda pasajera, sino porque fomenta un empleo local duradero.*",
-      answer: { type: "text", accept: ["sea"], display: "sea" },
+      answer: { type: "text", exact: true, accept: ["sea"], display: "sea" },
       traps: [
         {
           spec: { type: "text", accept: ["es"] },

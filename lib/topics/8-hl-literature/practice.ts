@@ -137,7 +137,7 @@ export const practice: TopicPractice = {
       strategy: "Subjunctive after C1 bridge triggers",
       question:
         "Complete this Band 10–12 literary bridge sentence with the exact present-subjunctive form of *evidenciar*: *«De ahí que este diálogo breve _______ (evidenciar) la fractura entre ambas generaciones.»* (Write the single conjugated verb only.)",
-      answer: { type: "text", accept: ["evidencie"], display: "evidencie" },
+      answer: { type: "text", exact: true, accept: ["evidencie"], display: "evidencie" },
       traps: [
         {
           spec: { type: "text", accept: ["evidencia"] },
@@ -382,7 +382,7 @@ export const practice: TopicPractice = {
           strategy: "Subjunctive in literary interpretation",
           question:
             "Complete this Band 10–12 Spanish commentary sentence with the exact present-subjunctive form of *recurrir*: *«Es revelador que la autora _______ (recurrir) al silencio para sugerir la censura familiar.»* (Write the single conjugated verb only.)",
-          answer: { type: "text", accept: ["recurra"], display: "recurra" },
+          answer: { type: "text", exact: true, accept: ["recurra"], display: "recurra" },
           traps: [
             {
               spec: { type: "text", accept: ["recurre"] },
@@ -824,7 +824,7 @@ export const practice: TopicPractice = {
           strategy: "Subjunctive in C1 cultural bridge",
           question:
             "Complete this C1 bridge sentence with the exact present-subjunctive form of *invitar*: *«De ahí que el fragmento nos _______ (invitar) a replantear los límites entre tradición y autonomía.»* (Write the single conjugated verb only.)",
-          answer: { type: "text", accept: ["invite"], display: "invite" },
+          answer: { type: "text", exact: true, accept: ["invite"], display: "invite" },
           traps: [
             {
               spec: { type: "text", accept: ["invita"] },
@@ -849,7 +849,7 @@ export const practice: TopicPractice = {
           strategy: "Imperfect subjunctive in hypothetical Part 2 discussion",
           question:
             "In Part 2, the teacher asks what you would do in the protagonist's place. Complete this Type 2 *si*-clause with the exact imperfect-subjunctive form of *estar* (`-ra` or `-se` form accepted): *«Si yo _______ (estar) en su lugar, rompería el silencio mucho antes.»* (Write the single conjugated verb only.)",
-          answer: { type: "text", accept: ["estuviera", "estuviese"], display: "estuviera" },
+          answer: { type: "text", exact: true, accept: ["estuviera", "estuviese"], display: "estuviera" },
           traps: [
             {
               spec: { type: "text", accept: ["estaba"] },
@@ -1419,7 +1419,7 @@ export const practice: TopicPractice = {
       strategy: "Pluperfect subjunctive in Part 2 counterfactual analysis",
       question:
         "During Part 2, you speculate about an alternate ending to your literary work using a Type 3 *si*-clause: *«Si la madre _______ (escuchar) a su hija a tiempo, la tragedia final no habría estallado.»* Write the exact two-word **pluperfect subjunctive** (*pluscuamperfecto de subjuntivo*) verb form (`-ra` or `-se` auxiliary accepted).",
-      answer: { type: "text", accept: ["hubiera escuchado", "hubiese escuchado"], display: "hubiera escuchado" },
+      answer: { type: "text", exact: true, accept: ["hubiera escuchado", "hubiese escuchado"], display: "hubiera escuchado" },
       traps: [
         {
           spec: { type: "text", accept: ["había escuchado"] },

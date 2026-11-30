@@ -57,7 +57,7 @@ export const guide: TopicGuide = {
           yourTurn: {
             question:
               "Complete the evaluative subjunctive sentence for a *reseña* using the present subjunctive of **lograr**: *«Resulta admirable que la directora ________ (lograr) equilibrar el humor con la crítica social.»*",
-            answer: { type: "text", accept: ["logre"], display: "logre" },
+            answer: { type: "text", exact: true, accept: ["logre"], display: "logre" },
             solution:
               "*Resulta admirable que* is an impersonal emotional evaluation (WEIRDO), triggering the present subjunctive of *lograr* (3rd person singular) → **logre**.",
           },
@@ -224,7 +224,7 @@ export const guide: TopicGuide = {
           yourTurn: {
             question:
               "Rewrite in **pasiva refleja** (present tense, omitting the agent): *«Los hospitales utilizan algoritmos para detectar tumores.»* Start with *«Se...»* (just give the first two words: `Se` + conjugated verb).",
-            answer: { type: "text", accept: ["Se utilizan", "se utilizan"], display: "Se utilizan" },
+            answer: { type: "text", exact: true, accept: ["Se utilizan", "se utilizan"], display: "Se utilizan" },
             solution:
               "*Algoritmos* is inanimate and plural, so *pasiva refleja* uses 3rd person plural present: **Se utilizan** (*Se utilizan algoritmos para detectar tumores*).",
           },
@@ -311,7 +311,7 @@ export const guide: TopicGuide = {
           yourTurn: {
             question:
               "Complete this HL C1 consequence clause using the present subjunctive of **ser**: *«Los algoritmos opacos reproducen prejuicios históricos; de ahí que ________ (ser) imprescindible auditar sus datos.»*",
-            answer: { type: "text", accept: ["sea"], display: "sea" },
+            answer: { type: "text", exact: true, accept: ["sea"], display: "sea" },
             solution:
               "**De ahí que** ALWAYS triggers the subjunctive! Present subjunctive of *ser* (3rd person singular) → **sea**.",
           },

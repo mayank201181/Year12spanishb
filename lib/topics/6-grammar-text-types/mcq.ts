@@ -154,7 +154,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "subjuntivo-completo",
         question:
           "Choose the verb that correctly expresses emotion NOW about a recently completed action: *Me alegra muchísimo que tu hermana ______ (conseguir) la beca esta semana.*",
-        options: ["consiga", "consiguió", "consiguiera", "haya conseguido"],
+        options: ["consiga", "consiguió", "conseguiría", "haya conseguido"],
         answerIndex: 3,
         hints: [
           "Check the tense of the main verb (*me alegra* = Present Zone) and the timing of the subordinate action (*esta semana* = recently completed).",
@@ -896,18 +896,18 @@ export const mcqPapers: Paper[] = [
         question:
           "[HL] Which concessive structure takes the **indicative** to concede a known reality before pivoting to a counter-argument?",
         options: [
-          "Por más que ______ (insistir) las empresas, la ley entrará en vigor.",
+          "Aun a riesgo de que ______ (protestar) las empresas, la ley entrará en vigor.",
           "Si bien es cierto que el teletrabajo ______ (reducir) los desplazamientos, también aísla al empleado.",
-          "Por mucho que ______ (ahorrar) agua en casa, la agricultura consume la mayoría.",
+          "Así ______ (ahorrar, nosotros) toda el agua de casa, la agricultura seguirá consumiendo la mayoría.",
           "A menos que ______ (cambiar) el modelo energético, las emisiones seguirán subiendo.",
         ],
         answerIndex: 1,
         hints: [
-          "Check each connector: *por más que*, *por mucho que*, and *a menos que* all push toward the subjunctive.",
+          "Check each connector: *aun a riesgo de que*, concessive *así*, and *a menos que* all require the subjunctive.",
           "Which classic HL counter-argument opener concedes an established fact in the indicative?",
         ],
         explanation:
-          "**Si bien (es cierto que)** concedes a real, acknowledged fact and ALWAYS takes the **indicative** (*reduce*). By contrast, *por más que*, *por mucho que*, and *a menos que* (ESCAPA) require the subjunctive.",
+          "**Si bien (es cierto que)** concedes a real, acknowledged fact and ALWAYS takes the **indicative** (*reduce*). By contrast, *aun a riesgo de que*, concessive *así* (“even if”), and *a menos que* (ESCAPA) require the subjunctive.",
       },
       {
         id: "6-grammar-text-types-m3-q12",

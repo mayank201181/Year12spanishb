@@ -28,7 +28,7 @@ export const practice: TopicPractice = {
       guideRef: "tecnologia-innovacion-cientifica",
       question:
         "Completa la **pasiva refleja** en presente (escribe solo `se` + el verbo conjugado): *«En Madrid ________ (desarrollar) nuevos sensores médicos cada año.»*",
-      answer: { type: "text", accept: ["se desarrollan", "Se desarrollan"], display: "se desarrollan" },
+      answer: { type: "text", exact: true, accept: ["se desarrollan", "Se desarrollan"], display: "se desarrollan" },
       traps: [
         {
           spec: { type: "text", accept: ["se desarrolla", "Se desarrolla"] },
@@ -52,7 +52,7 @@ export const practice: TopicPractice = {
       guideRef: "tecnologia-innovacion-cientifica",
       question:
         "Completa el **se impersonal** en pretérito indefinido (escribe solo `se` + el verbo conjugado): *«Ayer ________ (entrevistar) a cuatro científicas latinoamericanas.»*",
-      answer: { type: "text", accept: ["se entrevistó", "Se entrevistó"], display: "se entrevistó" },
+      answer: { type: "text", exact: true, accept: ["se entrevistó", "Se entrevistó"], display: "se entrevistó" },
       traps: [
         {
           spec: { type: "text", accept: ["se entrevistaron", "Se entrevistaron"] },
@@ -77,7 +77,7 @@ export const practice: TopicPractice = {
       guideRef: "tecnologia-innovacion-cientifica",
       question:
         "Completa la **pasiva perifrástica** en pretérito (verbo *ser* + participio + preposición del agente, 3 palabras): *«La vacuna ________ (crear) ________ investigadoras españolas.»*",
-      answer: { type: "text", accept: ["fue creada por"], display: "fue creada por" },
+      answer: { type: "text", exact: true, accept: ["fue creada por"], display: "fue creada por" },
       traps: [
         {
           spec: { type: "text", accept: ["fue creado por"] },
@@ -130,7 +130,7 @@ export const practice: TopicPractice = {
       guideRef: "entretenimiento-expresiones-artisticas",
       question:
         "Escribe el tipo de texto del BI (una sola palabra con `ñ`) adecuado para evaluar críticamente una película de Pedro Almodóvar sin destripar el final.",
-      answer: { type: "text", accept: ["reseña", "la reseña", "una reseña"], display: "reseña" },
+      answer: { type: "text", exact: true, accept: ["reseña", "la reseña", "una reseña"], display: "reseña" },
       solution: [
         "La crítica estructurada de una película, exposición o libro se denomina **reseña**.",
       ],
@@ -148,7 +148,7 @@ export const practice: TopicPractice = {
       guideRef: "entretenimiento-expresiones-artisticas",
       question:
         "Conjuga en **presente de subjuntivo** para completar esta crítica de una *reseña*: *«Sorprende que el director ________ (lograr) tanta tensión sin efectos digitales.»*",
-      answer: { type: "text", accept: ["logre"], display: "logre" },
+      answer: { type: "text", exact: true, accept: ["logre"], display: "logre" },
       traps: [
         {
           spec: { type: "text", accept: ["logra"] },
@@ -191,7 +191,7 @@ export const practice: TopicPractice = {
       guideRef: "etica-ia-creatividad-hl",
       question:
         "[HL] Completa con la forma verbal obligatoria tras **de ahí que**: *«El algoritmo reproduce estereotipos; de ahí que ________ (ser) urgente auditarlo.»*",
-      answer: { type: "text", accept: ["sea"], display: "sea" },
+      answer: { type: "text", exact: true, accept: ["sea"], display: "sea" },
       traps: [
         {
           spec: { type: "text", accept: ["es"] },
@@ -258,7 +258,7 @@ export const practice: TopicPractice = {
           guideRef: "entretenimiento-expresiones-artisticas",
           question:
             "Completa el participio irregular concordado en esta *reseña* de *Roma*: *«La fotografía en blanco y negro está ________ (hacer) con una sensibilidad extraordinaria.»*",
-          answer: { type: "text", accept: ["hecha"], display: "hecha" },
+          answer: { type: "text", exact: true, accept: ["hecha"], display: "hecha" },
           traps: [
             {
               spec: { type: "text", accept: ["hecho"] },
@@ -462,7 +462,7 @@ export const practice: TopicPractice = {
           guideRef: "entretenimiento-expresiones-artisticas",
           question:
             "Completa esta valoración con subjuntivo para una *reseña* musical de Rosalía: *«Merece la pena que el público internacional ________ (conocer) las raíces del flamenco tradicional.»*",
-          answer: { type: "text", accept: ["conozca"], display: "conozca" },
+          answer: { type: "text", exact: true, accept: ["conozca"], display: "conozca" },
           traps: [
             {
               spec: { type: "text", accept: ["conoce"] },
@@ -710,7 +710,7 @@ export const practice: TopicPractice = {
           guideRef: "tecnologia-innovacion-cientifica",
           question:
             "Transforma a **pasiva refleja** en presente (escribe solo `se` + verbo conjugado): *«En Costa Rica la gente produce casi toda la electricidad con fuentes renovables.»*",
-          answer: { type: "text", accept: ["se produce", "Se produce"], display: "se produce" },
+          answer: { type: "text", exact: true, accept: ["se produce", "Se produce"], display: "se produce" },
           traps: [
             {
               spec: { type: "text", accept: ["se producen", "Se producen"] },
@@ -733,7 +733,7 @@ export const practice: TopicPractice = {
           guideRef: "tecnologia-innovacion-cientifica",
           question:
             "Completa la **pasiva perifrástica** en pretérito (solo las dos palabras `ser` + participio): *«Los telescopios de Atacama ________ (construir) por un consorcio internacional.»*",
-          answer: { type: "text", accept: ["fueron construidos"], display: "fueron construidos" },
+          answer: { type: "text", exact: true, accept: ["fueron construidos"], display: "fueron construidos" },
           traps: [
             {
               spec: { type: "text", accept: ["fueron construido", "fue construido"] },
@@ -761,7 +761,7 @@ export const practice: TopicPractice = {
           guideRef: "tecnologia-innovacion-cientifica",
           question:
             "Corrige el error de concordancia escribiendo las dos palabras correctas (`se` + verbo): *«En la cumbre de Valencia **se premiaron** a diez ingenieras solares.»*",
-          answer: { type: "text", accept: ["se premió", "Se premió"], display: "se premió" },
+          answer: { type: "text", exact: true, accept: ["se premió", "Se premió"], display: "se premió" },
           traps: [
             {
               spec: { type: "text", accept: ["se premiaron", "Se premiaron"] },
@@ -785,7 +785,7 @@ export const practice: TopicPractice = {
           guideRef: "tecnologia-innovacion-cientifica",
           question:
             "Elige `ser` o `estar` (presente, 3.ª persona plural) para expresar el **estado resultante**: *«Todos los servidores del hospital ________ protegidos mediante doble cifrado.»*",
-          answer: { type: "text", accept: ["están"], display: "están" },
+          answer: { type: "text", exact: true, accept: ["están"], display: "están" },
           traps: [
             {
               spec: { type: "text", accept: ["son"] },
@@ -809,7 +809,7 @@ export const practice: TopicPractice = {
           guideRef: "tecnologia-innovacion-cientifica",
           question:
             "Completa el participio irregular concordado en esta pasiva perifrástica: *«Las muestras de ADN fueron ________ (descubrir) por el equipo de Margarita Salas.»*",
-          answer: { type: "text", accept: ["descubiertas"], display: "descubiertas" },
+          answer: { type: "text", exact: true, accept: ["descubiertas"], display: "descubiertas" },
           traps: [
             {
               spec: { type: "text", accept: ["descubierta", "descubierto"] },
@@ -866,7 +866,7 @@ export const practice: TopicPractice = {
           guideRef: "etica-ia-creatividad-hl",
           question:
             "[HL] Completa la cláusula de consecuencia C1 en presente de subjuntivo: *«Ningún artista autorizó el uso de sus cuadros; de ahí que el sindicato ________ (exigir) una indemnización.»*",
-          answer: { type: "text", accept: ["exija"], display: "exija" },
+          answer: { type: "text", exact: true, accept: ["exija"], display: "exija" },
           traps: [
             {
               spec: { type: "text", accept: ["exige"] },
@@ -1001,7 +1001,7 @@ export const practice: TopicPractice = {
           guideRef: "etica-ia-creatividad-hl",
           question:
             "[HL] Escribe la forma verbal gramaticalmente adecuada de **(resolver)** en esta refutación C1: *«Lejos de ________ la brecha educativa, los programas mal diseñados pueden agravarla.»*",
-          answer: { type: "text", accept: ["resolver"], display: "resolver" },
+          answer: { type: "text", exact: true, accept: ["resolver"], display: "resolver" },
           traps: [
             {
               spec: { type: "text", accept: ["resuelva", "resuelve", "resolviendo"] },
@@ -1025,7 +1025,7 @@ export const practice: TopicPractice = {
           guideRef: "tecnologia-innovacion-cientifica",
           question:
             "Reescribe en una sola palabra (participio irregular masculino plural) para completar: *«Los conflictos éticos sobre privacidad todavía no han sido ________ (resolver) por la ley.»*",
-          answer: { type: "text", accept: ["resueltos"], display: "resueltos" },
+          answer: { type: "text", exact: true, accept: ["resueltos"], display: "resueltos" },
           traps: [
             {
               spec: { type: "text", accept: ["resolvidos"] },
@@ -1239,7 +1239,7 @@ export const practice: TopicPractice = {
       guideRef: "tecnologia-innovacion-cientifica",
       question:
         "Transforma esta oración activa a **pasiva refleja** en futuro simple (escribe solo las dos palabras `se` + verbo): *«El próximo año las universidades españolas publicarán tres informes abiertos sobre IA.»*",
-      answer: { type: "text", accept: ["se publicarán", "Se publicarán"], display: "se publicarán" },
+      answer: { type: "text", exact: true, accept: ["se publicarán", "Se publicarán"], display: "se publicarán" },
       traps: [
         {
           spec: { type: "text", accept: ["se publicará", "Se publicará"] },
@@ -1263,7 +1263,7 @@ export const practice: TopicPractice = {
       guideRef: "etica-ia-creatividad-hl",
       question:
         "[HL] Completa esta cláusula concesiva hipotética tras **aun cuando** (presente de subjuntivo, 3.ª pl. pasiva refleja — 2 palabras): *«Aun cuando ________ (aprobar) leyes estrictas en Europa, las plataformas globales seguirán operando desde otros continentes.»*",
-      answer: { type: "text", accept: ["se aprueben"], display: "se aprueben" },
+      answer: { type: "text", exact: true, accept: ["se aprueben"], display: "se aprueben" },
       traps: [
         {
           spec: { type: "text", accept: ["se aprobaron", "se aprobarán"] },
@@ -1291,7 +1291,7 @@ export const practice: TopicPractice = {
       guideRef: "etica-ia-creatividad-hl",
       question:
         "[HL] Completa esta oración condicional de tipo 3 (pretérito pluscuamperfecto de subjuntivo, 3.ª persona plural, forma `-ra`): *«Si los medios ________ (contrastar) la filtración antes de publicarla, no se habría desatado el pánico bursátil.»*",
-      answer: { type: "text", accept: ["hubieran contrastado", "hubiesen contrastado"], display: "hubieran contrastado" },
+      answer: { type: "text", exact: true, accept: ["hubieran contrastado", "hubiesen contrastado"], display: "hubieran contrastado" },
       traps: [
         {
           spec: { type: "text", accept: ["habrían contrastado"] },
@@ -1319,7 +1319,7 @@ export const practice: TopicPractice = {
       guideRef: "tecnologia-innovacion-cientifica",
       question:
         "Transforma esta oración activa a **pasiva perifrástica** manteniendo el agente (escribe únicamente las 3 palabras centrales `ser + participio + por`): *«La cineasta española escribió el guion original.»* → *«El guion original ________ (escribir, pretérito) ________ la cineasta española.»*",
-      answer: { type: "text", accept: ["fue escrito por"], display: "fue escrito por" },
+      answer: { type: "text", exact: true, accept: ["fue escrito por"], display: "fue escrito por" },
       traps: [
         {
           spec: { type: "text", accept: ["fue escribido por"] },

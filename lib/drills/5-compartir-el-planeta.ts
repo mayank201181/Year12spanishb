@@ -332,7 +332,7 @@ const aunqueMoodDrill: Drill = {
       });
       return {
         prompt,
-        answer: { type: "text", accept: [c.impSub, c.impSubAlt], display: c.impSub },
+        answer: { type: "text", exact: true, accept: [c.impSub, c.impSubAlt], display: c.impSub },
         solution: [
           `The conditional main clause signals a hypothetical contrary-to-present concession after *aunque*.`,
           c.note,
@@ -357,7 +357,7 @@ const aunqueMoodDrill: Drill = {
       });
       return {
         prompt,
-        answer: { type: "text", accept: [c.ind], display: c.ind },
+        answer: { type: "text", exact: true, accept: [c.ind], display: c.ind },
         solution: [
           `Because the speaker treats “${c.factCue}” as an established reality, *${connector.toLowerCase()}* takes the **present indicative**.`,
           `${c.note} Correct answer: **${c.ind}**.`,
@@ -374,7 +374,7 @@ const aunqueMoodDrill: Drill = {
       });
       return {
         prompt,
-        answer: { type: "text", accept: [c.sub], display: c.sub },
+        answer: { type: "text", exact: true, accept: [c.sub], display: c.sub },
         solution: [
           `Because “${c.hypCue}” is hypothetical/future (“even if”), *${connector.toLowerCase()}* takes the **present subjunctive**.`,
           `${c.note} Correct answer: **${c.sub}**.`,
@@ -894,7 +894,7 @@ const rightsGlobalDrill: Drill = {
       });
       return {
         prompt,
-        answer: { type: "text", accept: [c.ans], display: c.ans },
+        answer: { type: "text", exact: true, accept: [c.ans], display: c.ans },
         solution: [
           `Identify the subjunctive trigger (*${c.trigger}*).`,
           c.note,
@@ -1416,7 +1416,7 @@ const hlRebuttalDrill: Drill = {
       });
       return {
         prompt,
-        answer: { type: "text", accept: [c.ans], display: c.ans },
+        answer: { type: "text", exact: true, accept: [c.ans], display: c.ans },
         solution: [
           `Combine present subjunctive of *haber* (*haya / hayan*) with the past participle of *${c.inf}*.`,
           c.note,
@@ -1435,7 +1435,7 @@ const hlRebuttalDrill: Drill = {
       spec: { type: "text", accept: [c.indTrap] },
       feedback: `After **${c.connector}**, standard academic Spanish requires the **present subjunctive** (**${c.ans}**), not indicative *${c.indTrap}*.`,
     });
-    const ansSpec: AnswerSpec = { type: "text", accept: [c.ans], display: c.ans };
+    const ansSpec: AnswerSpec = { type: "text", exact: true, accept: [c.ans], display: c.ans };
     return {
       prompt,
       answer: ansSpec,
