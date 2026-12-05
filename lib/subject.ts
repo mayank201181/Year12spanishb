@@ -78,8 +78,8 @@ Safety and scope:
   iaTitle: "IB Spanish B Individual Oral (SL Visual Stimulus & HL Literary Extract)",
   cramBanner: "FA2029 Exam Savers: Match Paper 1 text-type conventions to Audience + Register (tú vs usted) for Criterion C (6/6); hit SL 250–400w / HL 450–600w; on Paper 2 copy ONLY the exact justification phrase (zero extra words!); and weave subjunctive + Hispanic cultural links into every oral!",
   searchPlaceholder: "Search, e.g. “subjuntivo”, “por vs para”, “carta formal”, “Identidades”, “Lorca” or “IO”",
-  sitcomSeriesName: "IB Spanish B Studio (Phase C)",
-  sitcomBlurb: "Narrated IB Spanish B episodes and vertical Immersion Shorts will arrive in Phase C once the Year 9 video batch finishes rendering.",
+  sitcomSeriesName: "IB Spanish B Studio",
+  sitcomBlurb: "Video coming soon — narrated IB Spanish B episodes and vertical Immersion Shorts are planned next.",
 } as const;
 
 export const EXAM_PAPERS_META: readonly ExamPaperMeta[] = [
