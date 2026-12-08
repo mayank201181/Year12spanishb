@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Viaje sin Tilde",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 74.575,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 13.144,
+     "cap": "IB Spanish Seminar S1, Singapore. Episode 2 tackles **Theme 2: Experiencias** — leisure, travel, traditions, rites of passage, and migration (SL & HL).",
+     "who": "narr"
+    },
+    {
+     "id": "sofia1",
+     "start": 13.424,
+     "end": 27.035,
+     "cap": "**Sofía:** Mark my Paper 1 **artículo**, Profe Gil! **«Fui a Barcelona y comí paella. Vivía cinco años allí, había ya vuelto, y el Día de los Muertos es el Halloween mexicano.»** Band 12?",
+     "who": "sofia"
+    },
+    {
+     "id": "gil1",
+     "start": 27.315,
+     "end": 33.779,
+     "cap": "**Profe Gil:** Four IB Diploma traps in one WhatsApp message, Sofía — straight out of IGCSE holiday mode.",
+     "who": "profe_gil"
+    },
+    {
+     "id": "reg1",
+     "start": 34.059,
+     "end": 44.171,
+     "cap": "**Registro:** Paper 1 asked for a formal **artículo** on **turismo sostenible**, not a tourist chat! Register and text-type conventions carry huge marks!",
+     "who": "registro"
+    },
+    {
+     "id": "modo1",
+     "start": 44.451,
+     "end": 54.029,
+     "cap": "**Modo:** A bounded five-year stay takes **indefinido** (**vivió**), NEVER **imperfecto**! And NEVER split **había** from the participle — write **ya había vuelto**!",
+     "who": "modo"
+    },
+    {
+     "id": "cult1",
+     "start": 54.309,
+     "end": 63.568,
+     "cap": "**Cultura:** And NEVER call **Día de los Muertos** Mexican Halloween! Theme 2 spans **ocio**, **viajes**, **historias de vida**, **ritos de paso**, **costumbres**, and **migración**!",
+     "who": "cultura"
+    },
+    {
+     "id": "sofia2",
+     "start": 63.848,
+     "end": 69.203,
+     "cap": "**Sofía:** Put down the red pen! Can I fix my tenses and register before my Individual Oral?",
+     "who": "sofia"
+    },
+    {
+     "id": "title",
+     "start": 69.483,
+     "end": 72.875,
+     "cap": "**¡EN REGISTRO!** — Episode 2: Viaje sin Tilde.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "turismo",
+   "title": "2.1 Ocio, viajes y turismo sostenible",
+   "short": "2.1 Turismo",
+   "card": true,
+   "start": 74.575,
+   "end": 174.421,
+   "lines": [
+    {
+     "id": "models",
+     "start": 76.375,
+     "end": 85.825,
+     "cap": "**Profe Gil:** At IB level (B1 to B2/C1), **ocio y viajes** debates three models: **turismo de masas**, **ecoturismo**, and **viaje lento** (slow cultural exchange).",
+     "who": "profe_gil"
+    },
+    {
+     "id": "mass",
+     "start": 86.105,
+     "end": 103.364,
+     "cap": "**Cultura:** **Turismo de masas** brings **masificación turística** (overtourism), **gentrificación**, and **pisos turísticos** (short-term rentals). **Barcelona** raised its **tasa turística**, curbed cruises, and plans to phase out **10,000+** rental licences by **2028**, while **Mallorca** and **Canarias** fight **encarecimiento del alquiler**.",
+     "who": "cultura"
+    },
+    {
+     "id": "eco",
+     "start": 103.644,
+     "end": 123.185,
+     "cap": "**Profe Gil:** **Turismo sostenible** respects **capacidad de carga** (maximum sustainable visitor limit) and cuts **huella ecológica**. **Galápagos** enforces quotas and biosecurity; **Machu Picchu** runs timed circuits; **Costa Rica** certifies sustainability — using **desestacionalización** (off-peak travel), though higher fees risk **turismo elitista**.",
+     "who": "profe_gil"
+    },
+    {
+     "id": "slow",
+     "start": 123.465,
+     "end": 135.753,
+     "cap": "**Cultura:** **Viaje lento** — the **Camino de Santiago**, **Oaxaca** artisan co-ops, and **Patagonia** trails — deepens **inmersión lingüística** and **empatía intercultural**, avoiding **folclorización** (treating local culture as mere scenery).",
+     "who": "cultura"
+    },
+    {
+     "id": "bias",
+     "start": 136.033,
+     "end": 146.849,
+     "cap": "**Registro:** Spot Paper 2 lexical bias! Choosing **visitante** vs **turista**, or **turismofobia** vs **defensa del derecho a la vivienda**, immediately reveals the writer's editorial stance.",
+     "who": "registro"
+    },
+    {
+     "id": "upgrade",
+     "start": 147.129,
+     "end": 162.127,
+     "cap": "**Registro:** Upgrade IGCSE tourism lines to Band 10–12: **«Si bien es cierto que el sector turístico constituye un motor económico vital para ciudades como Barcelona, la masificación descontrolada ha provocado un grave encarecimiento de la vivienda y el desplazamiento del vecindario local.»**",
+     "who": "registro"
+    },
+    {
+     "id": "register",
+     "start": 162.407,
+     "end": 173.521,
+     "cap": "**Sofía:** Right! Personal exchange reflections for peers need a warm **blog** or **diario**; weighing economic **divisas** against **capacidad de carga** for the public needs a balanced **artículo** or **informe**!",
+     "who": "sofia"
+    }
+   ]
+  },
+  {
+   "id": "pasados",
+   "title": "2.2 Imperfecto vs Indefinido en narración",
+   "short": "2.2 Past Tenses",
+   "card": true,
+   "start": 174.421,
+   "end": 275.591,
+   "lines": [
+    {
+     "id": "stage",
+     "start": 176.221,
+     "end": 192.349,
+     "cap": "**Modo:** Picture a Spanish story as a theatre stage! **El imperfecto** paints the ongoing backdrop: **«Mientras caminábamos por las Ramblas, miles de turistas sacaban fotos y el calor era sofocante.»** Then **el pretérito indefinido** snaps a completed interruption: **«De repente, vimos una manifestación…»**",
+     "who": "modo"
+    },
+    {
+     "id": "bawh",
+     "start": 192.629,
+     "end": 205.003,
+     "cap": "**Profe Gil:** Apply the Camera Test with **B-A-W-H vs C-I-S**: **Imperfecto** = **B**ackdrop, **A**ge/time, **W**eather/mood, **H**abits. **Indefinido** = **C**ompleted bounds, **I**nterruptions, **S**equenced plot (**primero…, luego…, finalmente…**).",
+     "who": "profe_gil"
+    },
+    {
+     "id": "bounded",
+     "start": 205.283,
+     "end": 217.443,
+     "cap": "**Modo:** Two deadly traps! Bounded time — even five years — takes **indefinido**: **«Vivió cinco años en Perú»**, NEVER **«Vivía cinco años»**! And keep preterite tildes (**llegué, viajó, nació, vivió**) — without one, **habló** (he spoke) turns into **hablo** (I speak)!",
+     "who": "modo"
+    },
+    {
+     "id": "shifts1",
+     "start": 217.723,
+     "end": 233.296,
+     "cap": "**Profe Gil:** Five state verbs shift meaning in the preterite! **Saber**: **sabía** (knew) vs **supo** (found out). **Conocer**: **conocía** (knew) vs **conoció** (met for the first time) — **«Cuando viví en Mallorca, supe… y aquel verano conocí a tres familias.»**",
+     "who": "profe_gil"
+    },
+    {
+     "id": "shifts2",
+     "start": 233.576,
+     "end": 249.896,
+     "cap": "**Modo:** Three more shifts! **Poder**: **podía** (was able) vs **pudo** (managed) / **no pudo** (failed). **Querer**: **quería** (wanted) vs **quiso** (tried) / **no quiso** (refused). **Tener**: **tenía** (had) vs **tuvo** (experienced, e.g. **tuvo un percance**).",
+     "who": "modo"
+    },
+    {
+     "id": "worked",
+     "start": 250.176,
+     "end": 265.685,
+     "cap": "**Sofía:** Mallorca blog check! **«Cuando llegamos al pueblo costero, las calles estaban repletas de maletas y el hotel no quiso reducir el uso de plástico.»** **Llegamos** = entry; **estaban** = scene; **no quiso** = active refusal! And **«la alcaldesa supo»** = she found out!",
+     "who": "sofia"
+    },
+    {
+     "id": "why",
+     "start": 265.965,
+     "end": 274.691,
+     "cap": "**Profe Gil:** Past tenses encode **aspect** — whether you view an event as an open ongoing interior (**imperfecto**) or a closed completed whole (**indefinido**).",
+     "who": "profe_gil"
+    }
+   ]
+  },
+  {
+   "id": "cultura",
+   "title": "2.3 Costumbres, tradiciones y ritos",
+   "short": "2.3 Tradiciones",
+   "card": true,
+   "start": 275.591,
+   "end": 391.117,
+   "lines": [
+    {
+     "id": "myth",
+     "start": 277.391,
+     "end": 289.039,
+     "cap": "**Cultura:** Never flatten Hispanic customs into stereotypes! Calling **Día de los Muertos** **«el Halloween mexicano»** or **la sobremesa** just talking after lunch erases their deep **valores culturales**.",
+     "who": "cultura"
+    },
+    {
+     "id": "triangle",
+     "start": 289.319,
+     "end": 301.436,
+     "cap": "**Profe Gil:** Use the **R-V-T** triangle in every IO and essay: **20% Ritual** (visible practice), **40% Valor** (community value), and **40% Tensión** (preservation vs **mercantilización cultural**, turning living heritage into a commercial product)!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "muertos",
+     "start": 301.716,
+     "end": 323.348,
+     "cap": "**Cultura:** **Día de los Muertos** (1–2 Nov, **México**, UNESCO **2008**) unites Mesoamerican and Catholic heritage — **ofrendas, cempasúchil, pan de muerto, calaveras literarias** — celebrating **memoria colectiva**, though films like Coco pressure intimate **veladas**. **La quinceañera** (**misa, vals, cambio de zapatillas, padrinos**) marks young adulthood yet debates gender norms and **endeudamiento**.",
+     "who": "cultura"
+    },
+    {
+     "id": "fallas",
+     "start": 323.628,
+     "end": 344.919,
+     "cap": "**Cultura:** **Las Fallas** (15–19 Mar, **Valencia**, UNESCO **2016**) burn satirical **ninots** in **la Cremà** with **mascletà** fireworks — **sátira cívica** and **comisiones falleras** vs smoke and noise debates. **Semana Santa** (**Andalucía, Castilla, Antigua Guatemala**) pairs **cofradías, pasos, saetas**, and **alfombras de aserrín** — devotion vs tourism saturation.",
+     "who": "cultura"
+    },
+    {
+     "id": "sobremesa",
+     "start": 345.199,
+     "end": 357.913,
+     "cap": "**Sofía:** And **la sobremesa** across Spain and Latin America — unhurried post-meal talk over **café** or **mate** — expresses **tiempo relacional** (human bonds over clock speed) and **cohesión familiar**, now threatened by smartphones (**pantallas**).",
+     "who": "sofia"
+    },
+    {
+     "id": "grammar",
+     "start": 358.193,
+     "end": 375.601,
+     "cap": "**Modo:** Two custom rules! Defective **soler** (used to) ONLY takes present **suelo** or imperfect **solía**, NEVER **solieron** and never **usar**! And **pasiva refleja** agrees with its noun: plural **se queman los ninots** and **se celebran las quinceañeras**, vs singular **se prepara el pan**!",
+     "who": "modo"
+    },
+    {
+     "id": "ioframe",
+     "start": 375.881,
+     "end": 390.217,
+     "cap": "**Registro:** For the IO, use **«Mientras que…; no obstante, ambas comparten…»**: contrast festive **Día de los Muertos** with East Asia's solemn **Qingming** tomb-sweeping — both honour **memoria intergeneracional** amid rapid urban life!",
+     "who": "registro"
+    }
+   ]
+  },
+  {
+   "id": "migracion",
+   "title": "2.4 Historias de vida y migración",
+   "short": "2.4 Migración",
+   "card": true,
+   "start": 391.117,
+   "end": 512.34,
+   "lines": [
+    {
+     "id": "terms",
+     "start": 392.917,
+     "end": 403.008,
+     "cap": "**Profe Gil:** Exact terms first! **Emigración** = leaving a homeland; **inmigración** = entering a host country; **migración** = the whole movement, alongside internal **éxodo rural**.",
+     "who": "profe_gil"
+    },
+    {
+     "id": "pushpull",
+     "start": 403.288,
+     "end": 423.256,
+     "cap": "**Cultura:** Contrast **factores de expulsión** (push: **precariedad laboral**, crisis, **fuga de cerebros** — post-2008 Spain, Venezuela, Central America) with **factores de atracción** (pull: **estabilidad laboral**, **reagrupación familiar**, **afinidad lingüística** in Madrid, Barcelona, Miami, Buenos Aires). Notice **fuga de cerebros** centres the origin country, while **circulación de talento** implies shared gain!",
+     "who": "cultura"
+    },
+    {
+     "id": "impact",
+     "start": 423.536,
+     "end": 444.059,
+     "cap": "**Cultura:** **Las remesas** (money sent home) exceed **60 billion USD** a year to **México** and over **20%** of GDP in **El Salvador** and **Honduras**. Skilled migrants navigate **homologación de títulos** (degree recognition), **arraigo** (rootedness) vs **desarraigo**, and **morriña** (homesickness) — say **echar de menos** or **extrañar**, NEVER **perder**!",
+     "who": "cultura"
+    },
+    {
+     "id": "integ",
+     "start": 444.339,
+     "end": 455.901,
+     "cap": "**Registro:** Distinguish **asimilación** (one-way erasure of a migrant's language and roots) from **integración** (two-way mutual respect joining civic life while preserving cultural memory)!",
+     "who": "registro"
+    },
+    {
+     "id": "timeline",
+     "start": 456.181,
+     "end": 473.909,
+     "cap": "**Modo:** Three-layer flashback! **«Cuando Lucía llegó a Madrid en 2021, ya había estudiado ingeniería en Bogotá, pero al principio trabajaba en una cafetería…»** 1st: **había estudiado** (**pluscuamperfecto** — past before the past). 2nd: **llegó** (**indefinido**). 3rd: **trabajaba** (**imperfecto**). Never split **había** and the participle: write **ya había vuelto**, NEVER **había ya vuelto**!",
+     "who": "modo"
+    },
+    {
+     "id": "revv",
+     "start": 474.189,
+     "end": 496.035,
+     "cap": "**Sofía:** Memorise irregular participles with **REVV MAC PHDD**: **roto, escrito, visto, vuelto, muerto, abierto, cubierto, puesto, hecho, dicho, descubierto** (plus **resuelto**)! Nurse example: **ya había hecho los trámites, había vuelto a estudiar, nunca antes había visto…** Grandparents: **ya habían escrito**!",
+     "who": "sofia"
+    },
+    {
+     "id": "connectors",
+     "start": 496.315,
+     "end": 511.44,
+     "cap": "**Registro:** Weave transitions with **nada más + infinitivo**, **en cuanto + indefinido**, and **al cabo de tres años**. Match register: **diario personal** = first-person emotion (**sentía morriña**); **artículo / informe** = collective data (**las cifras de remesas evidencian…**).",
+     "who": "registro"
+    }
+   ]
+  },
+  {
+   "id": "hlsub",
+   "title": "2.5 [HL] Testimonio e imp. subjuntivo",
+   "short": "2.5 [HL] Subjuntivo",
+   "card": true,
+   "start": 512.34,
+   "end": 624.667,
+   "lines": [
+    {
+     "id": "hlscope",
+     "start": 514.14,
+     "end": 530.396,
+     "cap": "**Profe Gil:** **[HL] Higher Level spotlight!** In HL Paper 1 (**450–600 words**), Paper 2, and the HL IO, analyse how testimonies build memory and **la identidad híbrida** — moving from **«ni de aquí ni de allá»** to a rich bicultural third space.",
+     "who": "profe_gil"
+    },
+    {
+     "id": "testimony",
+     "start": 530.676,
+     "end": 543.54,
+     "cap": "**Cultura:** **[HL]** Analyse every interview or memoir on three axes: **tono y postura** (**nostálgico, irónico, reivindicativo, distanciado**), **sesgo y perspectiva** (whose voice is centred or omitted), and appeals (**testimonio personal** vs **cifras oficiales**).",
+     "who": "cultura"
+    },
+    {
+     "id": "framing",
+     "start": 543.82,
+     "end": 562.295,
+     "cap": "**Registro:** **[HL]** Contrast alarmist disaster metaphors — **«una oleada masiva que desborda los servicios locales»** (**avalancha, ilegal**) — with humanising lexis — **«familias desplazadas que buscan reconstruir su proyecto vital»** (**flujo migratorio, en situación irregular**). Word choice steers empathy!",
+     "who": "registro"
+    },
+    {
+     "id": "derive",
+     "start": 562.575,
+     "end": 580.921,
+     "cap": "**Modo:** **[HL]** Form **imperfecto de subjuntivo** with zero extra exceptions: **Ellos − ron + ra**! Take **ellos** preterite (**tuvieron, pudieron, hicieron, supieron, fueron, dijeron**), drop **-ron**, and add **-ra, -ras, -ra, -´ramos, -rais, -ran** (or **-se**). Keep the **nosotros** tilde: **habláramos, tuviéramos, pudiéramos, fuéramos**!",
+     "who": "modo"
+    },
+    {
+     "id": "triggers1",
+     "start": 581.201,
+     "end": 596.54,
+     "cap": "**Modo:** **[HL]** Trigger 1 — **concordancia temporal** (sequence of tenses)! Past emotion, evaluation, or doubt pulls the verb into **imperfecto de subjuntivo**: **«Me sorprendió que nunca se quejaran…»**, **«Era injusto que tuvieran…»**, **«Nadie creía que pudieran…»** — NEVER present subjunctive!",
+     "who": "modo"
+    },
+    {
+     "id": "triggers2",
+     "start": 596.82,
+     "end": 610.815,
+     "cap": "**Profe Gil:** **[HL]** Three irreality triggers! **Como si** ALWAYS takes imperfect or pluperfect subjunctive — **«como si viviéramos en dos mundos»**, **«como si nunca se hubiera marchado»** — NEVER indicative! Plus **Ojalá** (**hubieran reconocido**) and hypothetical **aunque** (**resultara**).",
+     "who": "profe_gil"
+    },
+    {
+     "id": "hlwork",
+     "start": 611.095,
+     "end": 623.767,
+     "cap": "**Sofía:** **[HL]** Galician memoir check! **«A mis abuelos les dolió mucho que nosotros no pudiéramos volver, aunque hablaban de su aldea como si todavía vivieran allí.»** Past emotion → **pudiéramos** (tilde!); **como si** → **vivieran**! And **«Era sorprendente que tuvieran tanta resiliencia»**!",
+     "who": "sofia"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 624.667,
+   "end": 712.569,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 626.467,
+     "end": 630.883,
+     "cap": "**Profe Gil:** Four Theme 2 memory hooks and six IB examiner traps — lock these in.",
+     "who": "profe_gil"
+    },
+    {
+     "id": "hooks",
+     "start": 631.163,
+     "end": 650.171,
+     "cap": "**Sofía:** **B-A-W-H vs C-I-S** for past tenses! **R-V-T** (Ritual → Valor → Tensión) for traditions! **REVV MAC PHDD** for irregular participles! And **[HL] Ellos − ron + ra** (tilde on **nosotros**)!",
+     "who": "sofia"
+    },
+    {
+     "id": "t1",
+     "start": 650.451,
+     "end": 662.291,
+     "cap": "**Registro:** Trap 1: writing an IGCSE holiday recount or the wrong text type — e.g. a formal **informe** instead of a peer **blog / diario**! Upgrade **la gente** to **el vecindario local**!",
+     "who": "registro"
+    },
+    {
+     "id": "t2",
+     "start": 662.571,
+     "end": 671.872,
+     "cap": "**Modo:** Trap 2: using **imperfecto** for a bounded duration (**Vivía cinco años** ✗ → **Vivió cinco años** ✓) or dropping preterite tildes (**hablo** vs **habló**)!",
+     "who": "modo"
+    },
+    {
+     "id": "t3",
+     "start": 672.152,
+     "end": 682.051,
+     "cap": "**Cultura:** Trap 3: calling **Día de los Muertos** Mexican Halloween or giving a surface-only IO photo summary — always deliver **Ritual → Valor → Tensión**!",
+     "who": "cultura"
+    },
+    {
+     "id": "t4",
+     "start": 682.331,
+     "end": 692.229,
+     "cap": "**Modo:** Trap 4: putting defective **soler** in the preterite (**solieron** ✗ → **solían** ✓), using **usar** for past habits, or missing plural **pasiva refleja** (**se queman los ninots**)!",
+     "who": "modo"
+    },
+    {
+     "id": "t5",
+     "start": 692.509,
+     "end": 699.891,
+     "cap": "**Profe Gil:** Trap 5: splitting **había** and the participle (**había ya vuelto** ✗ → **ya había vuelto** ✓), mixing **emigrar** / **inmigrar**, or using **perder** instead of **echar de menos**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "t6",
+     "start": 700.171,
+     "end": 711.669,
+     "cap": "**Sofía:** Trap 6 **[HL]**: leaving present subjunctive after past triggers (**Me sorprendió que puedan** ✗ → **pudieran** ✓), indicative after **como si**, or missing the **nosotros** tilde!",
+     "who": "sofia"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 712.569,
+   "end": 850.313,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 714.369,
+     "end": 719.255,
+     "cap": "**Sofía:** Five rapid Theme 2 questions! Call out each answer before the timer closes.",
+     "who": "sofia"
+    },
+    {
+     "id": "q1",
+     "start": 719.535,
+     "end": 728.708,
+     "cap": "**Modo:** Q1 — Past forms: **«Cuando (llegar) _____ al pueblo costero, las calles (estar) _____ repletas… y el hotel no (querer) _____ reducir el uso de plástico.»**",
+     "who": "modo"
+    },
+    {
+     "id": "a1",
+     "start": 732.988,
+     "end": 739.559,
+     "cap": "**Modo:** **Llegamos** (bounded entry), **estaban** (ongoing scene), and **no quiso** (preterite meaning shift = refused)!",
+     "who": "modo"
+    },
+    {
+     "id": "q2",
+     "start": 739.839,
+     "end": 749.161,
+     "cap": "**Cultura:** Question 2: Name the Spanish term for a fragile site's maximum visitor limit (**Galápagos, Machu Picchu**) AND spreading visits beyond peak season!",
+     "who": "cultura"
+    },
+    {
+     "id": "a2",
+     "start": 753.441,
+     "end": 759.82,
+     "cap": "**Cultura:** **La capacidad de carga** (carrying capacity) and **la desestacionalización** (off-peak tourism)!",
+     "who": "cultura"
+    },
+    {
+     "id": "q3",
+     "start": 760.1,
+     "end": 769.337,
+     "cap": "**Profe Gil:** Question 3: Fix BOTH errors: **«Antiguamente los artesanos solieron construir figuras, y cada marzo se quema cientos de ninots.»**",
+     "who": "profe_gil"
+    },
+    {
+     "id": "a3",
+     "start": 773.617,
+     "end": 780.295,
+     "cap": "**Sofía:** **Solían** (**soler** never takes preterite!) and **se queman** (plural **pasiva refleja** matching **cientos de ninots**)!",
+     "who": "sofia"
+    },
+    {
+     "id": "q4",
+     "start": 780.575,
+     "end": 789.705,
+     "cap": "**Registro:** Q4 — **Pluscuamperfecto** (**escribir**): **«Antes de emigrar, mis abuelos ya _____ cartas.»** Contrast **integración** vs **asimilación**!",
+     "who": "registro"
+    },
+    {
+     "id": "a4",
+     "start": 793.985,
+     "end": 804.097,
+     "cap": "**Registro:** **Habían escrito** (**ya** before **habían**)! **Integración** = two-way mutual respect; **asimilación** = one-way erasure!",
+     "who": "registro"
+    },
+    {
+     "id": "q5",
+     "start": 804.377,
+     "end": 812.996,
+     "cap": "**Modo:** Question 5 **[HL]**: Complete with **imperfecto de subjuntivo**: **«Les dolió que no (nosotros, poder) _____ volver, y hablaban como si todavía (vivir) _____ allí.»**",
+     "who": "modo"
+    },
+    {
+     "id": "a5",
+     "start": 817.276,
+     "end": 823.74,
+     "cap": "**Modo:** **Pudiéramos** (or **pudiésemos** — keep the **é** tilde!) after past emotion, and **vivieran** (or **viviesen**) after **como si**!",
+     "who": "modo"
+    },
+    {
+     "id": "outro",
+     "start": 824.02,
+     "end": 830.697,
+     "cap": "**Profe Gil:** ¡En registro! Open **Practise** for drills, flashcards, and AI-marked IB Paper 1 and Paper 2 questions!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "sting1",
+     "start": 830.977,
+     "end": 840.492,
+     "cap": "**Registro:** Five out of five, Sofía! Balanced **artículo**, zero split **pluscuamperfectos**, **R-V-T** depth, and every **nosotros** tilde intact!",
+     "who": "registro"
+    },
+    {
+     "id": "sting2",
+     "start": 840.772,
+     "end": 849.113,
+     "cap": "**Sofía:** Wait — I just texted my mum **«como si viviera en Barcelona»** during our **sobremesa**! Phone away — see you in Theme 3!",
+     "who": "sofia"
+    }
+   ]
+  }
+ ],
+ "total": 850.313
+}

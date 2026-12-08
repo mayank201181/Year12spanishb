@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Grammar & Text Types: ¡En Registro!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 75.103,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.307,
+     "cap": "IB Spanish Seminar S1, Singapore. Episode 6 unlocks **IB Grammar Mastery and Text-Type Conventions** (SL & HL).",
+     "who": "narr"
+    },
+    {
+     "id": "sofia1",
+     "start": 10.567,
+     "end": 22.94,
+     "cap": "**Sofía:** Mark my Paper 1 proposal to the mayor! «Hola alcalde, si tendría dinero compraría libros para 30 euros; la reunión está en el centro, de ahí que es guay. ¡Un abrazo!» Band 12?",
+     "who": "sofia"
+    },
+    {
+     "id": "gil1",
+     "start": 23.2,
+     "end": 31.755,
+     "cap": "**Profe Gil:** Five alarms in one line, Sofía! Paper 1 is **30 marks**: **Criterion A Language (12)**, **B Message (12)**, and **C Conceptual Understanding (6)**.",
+     "who": "profe_gil"
+    },
+    {
+     "id": "registro1",
+     "start": 32.015,
+     "end": 40.207,
+     "cap": "**Registro:** You wrote an informal **tú** WhatsApp with an English comma! Flip «Hola alcalde,» to formal **usted**: **«Estimado Sr. Alcalde:»** with a Spanish **colon**!",
+     "who": "registro"
+    },
+    {
+     "id": "modo1",
+     "start": 40.467,
+     "end": 50.963,
+     "cap": "**Modo:** Never put conditional after **si** — **«si tendría»** kills marks! Use imperfect subjunctive **«si tuviera»**, and **de ahí que** ALWAYS demands subjunctive **«sea»**!",
+     "who": "modo"
+    },
+    {
+     "id": "cultura1",
+     "start": 51.223,
+     "end": 59.991,
+     "cap": "**Cultura:** Real Hispanic civic proposals in Madrid and Bogotá, plus **El País** and **La Nación** editorials, keep strict register from headline to sign-off!",
+     "who": "cultura"
+    },
+    {
+     "id": "sofia2",
+     "start": 60.251,
+     "end": 67.205,
+     "cap": "**Sofía:** Hold my mock paper — rebuild my subjunctives, **si**-clauses, contrasts, and text types right now!",
+     "who": "sofia"
+    },
+    {
+     "id": "title",
+     "start": 67.465,
+     "end": 73.503,
+     "cap": "**¡EN REGISTRO!** — Episode 6: IB Grammar Mastery & Text-Type Conventions",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "subjuntivo",
+   "title": "Present Subjunctive: WEIRDO & ESCAPA",
+   "short": "6.1 Present Subj.",
+   "card": true,
+   "start": 75.103,
+   "end": 179.011,
+   "lines": [
+    {
+     "id": "mood",
+     "start": 76.903,
+     "end": 89.745,
+     "cap": "**Modo:** The **subjunctive** is a **mood**, not a tense: indicative states facts; subjunctive signals wishes, doubt, or uncertainty. One subject → infinitive (**Espero terminar**); subject change + **que** → **Espero que termines**!",
+     "who": "modo"
+    },
+    {
+     "id": "form",
+     "start": 90.005,
+     "end": 106.795,
+     "cap": "**Modo:** Build **present subjunctive** from **yo** minus **-o** + opposite endings (**-ar → -e**, **-er/-ir → -a**). Keep **tenga/conozca**, **busque/llegue/empiece**, **-ir nosotros** (**durmamos**), and **DISHES**: **dé, vaya, sea, haya, esté, sepa**!",
+     "who": "modo"
+    },
+    {
+     "id": "weirdo",
+     "start": 107.055,
+     "end": 121.711,
+     "cap": "**Profe Gil:** Channel 1: **WEIRDO** (Wishes, Emotions, Impersonal, Recs, Doubt, Ojalá) + subject change + **que**. Certainty (**es evidente que** or **no dudo que tienes razón**) keeps **indicative**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "escapa",
+     "start": 121.971,
+     "end": 134.323,
+     "cap": "**Modo:** Channel 2: the six **ESCAPA** adverbials ALWAYS take subjunctive with **que**: **En caso de que, Sin que, Con tal de que, Antes de que, Para que,** and **A menos que**. No subject change? Drop **que** + infinitive!",
+     "who": "modo"
+    },
+    {
+     "id": "tiempo",
+     "start": 134.583,
+     "end": 149.793,
+     "cap": "**Registro:** Channel 3: **Time & Aunque**! After **cuando/hasta que**, future actions take **present subjunctive** (**Cuando llegues**, NEVER future!); past facts keep indicative. **Aunque llueve** = fact; **llueva** = 'even if'!",
+     "who": "registro"
+    },
+    {
+     "id": "adj",
+     "start": 150.053,
+     "end": 164.283,
+     "cap": "**Cultura:** Channel 4: **Unknown Antecedents**! **Busco un piso que tenga balcón** and **un voluntario que hable quechua** take subjunctive — unlike specific **una voluntaria que habla quechua**!",
+     "who": "cultura"
+    },
+    {
+     "id": "worked",
+     "start": 164.543,
+     "end": 178.111,
+     "cap": "**Sofía:** Worked check! **(a) No creo que resuelva** (doubt), **(b) Cuando terminemos, viajaremos a Oaxaca** (future time), **(c) Es evidente que usan las redes** (certainty = indicative), plus **recomienda que durmamos**!",
+     "who": "sofia"
+    }
+   ]
+  },
+  {
+   "id": "tiempos",
+   "title": "Past Subjunctive & Si-Clause Machine",
+   "short": "6.2 Past Subj & Si",
+   "card": true,
+   "start": 179.011,
+   "end": 277.543,
+   "lines": [
+    {
+     "id": "impform",
+     "start": 180.811,
+     "end": 195.595,
+     "cap": "**Modo:** Build ANY **imperfect subjunctive**! Take **ellos** preterite minus **-ron**, add **-ra / -se** endings. Always accent **nosotros**: **habláramos, tuviéramos, redujera, durmieran**!",
+     "who": "modo"
+    },
+    {
+     "id": "compound",
+     "start": 195.855,
+     "end": 209.145,
+     "cap": "**Profe Gil:** Compound subjunctives! **Present perfect** (**haya + participio**) follows a present verb (**Me alegra que hayas aprobado**); **pluperfect** (**hubiera + participio**) marks past regrets (**Ojalá hubiéramos reciclado**)!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "sequence",
+     "start": 209.405,
+     "end": 223.016,
+     "cap": "**Modo:** **Sequence of Tenses**! Present/future triggers → **present/perfect subj.** (**pide que respetemos**). Past/conditional triggers → **imperfect/pluperfect subj.** (**pidió / pediría que respetáramos**)!",
+     "who": "modo"
+    },
+    {
+     "id": "si12",
+     "start": 223.276,
+     "end": 239.98,
+     "cap": "**Registro:** **3-Tier Si-Clause Machine**! **Type 1:** **Si + pres. indic. → futuro** (**Si reducimos, ahorraremos**). **Type 2:** **Si + imperf. subj. → condicional** (**Si tuviera…, crearía**)! NEVER **si tendría**!",
+     "who": "registro"
+    },
+    {
+     "id": "si3",
+     "start": 240.24,
+     "end": 250.245,
+     "cap": "**Modo:** Pull **Type 3** for **past regrets**: **Si + pluscuamperfecto de subjuntivo → condicional compuesto**: **«Si hubiéramos protegido el humedal, no se habría perdido la biodiversidad.»**",
+     "who": "modo"
+    },
+    {
+     "id": "comosi",
+     "start": 250.505,
+     "end": 262.623,
+     "cap": "**Profe Gil:** Bonus trap: **como si** ('as if') ALWAYS takes **imperfect** or **pluperfect subjunctive**, even after a present verb! Write **«Actúan como si no existiera la crisis climática»**, never indicative!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "check",
+     "start": 262.883,
+     "end": 276.643,
+     "cap": "**Sofía:** Rapid check! **«El comité recomendó que redujera el plástico»**, **«Ojalá hubiéramos reducido más»**, **«Sería ideal que cada barrio tuviera un centro»**, and **«Si pudieran votar, participaría más gente joven»**!",
+     "who": "sofia"
+    }
+   ]
+  },
+  {
+   "id": "contrastes",
+   "title": "Por/Para, Ser/Estar, Past & Perífrasis",
+   "short": "6.3 Key Contrasts",
+   "card": true,
+   "start": 277.543,
+   "end": 380.853,
+   "lines": [
+    {
+     "id": "porpara",
+     "start": 279.343,
+     "end": 294.404,
+     "cap": "**Profe Gil:** **POR** looks back/through: cause, price (**por 20 €**), duration, through, means/agent (**por Lorca**). **PARA** aims forward: purpose (+ inf.), recipient, deadline (**para el viernes**), destination, opinion!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "poridioms",
+     "start": 294.664,
+     "end": 310.621,
+     "cap": "**Sofía:** **Por** vs **para mi hermana** (behalf vs gift)! Fixed: **«La conferencia ES en el auditorio; entregar PARA el lunes POR el bien del medio ambiente»** — plus **por lo tanto** and **para colmo**!",
+     "who": "sofia"
+    },
+    {
+     "id": "serestar",
+     "start": 310.881,
+     "end": 326.988,
+     "cap": "**Registro:** **Ser** vs **estar** shifters! **Listo** (clever/ready), **aburrido** (boring/bored), **rico** (wealthy/delicious), **seguro** (safe/certain), **verde** (green/unripe), **malo/bueno**, **orgulloso** (arrogant/proud)!",
+     "who": "registro"
+    },
+    {
+     "id": "events",
+     "start": 327.248,
+     "end": 339.429,
+     "cap": "**Profe Gil:** Buildings take **estar** (**El Prado está en Madrid**), but **events** ALWAYS take **ser** (**La ceremonia es en el salón**)! Contrast **fue aprobada por** (action) vs **ya está aprobada** (state)!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "past",
+     "start": 339.689,
+     "end": 353.257,
+     "cap": "**Modo:** **Indefinido** drives plot; **imperfecto** sets background (**Mientras caminábamos…**); **pluscuamperfecto** marks earlier past (**había salido**). Shifts: **supe** (found out), **conocí** (met), **no pude**, **no quise**!",
+     "who": "modo"
+    },
+    {
+     "id": "perifrasis",
+     "start": 353.517,
+     "end": 366.915,
+     "cap": "**Registro:** Ditch calques for **perífrasis verbales**: **Llevamos cuatro años organizando** (have been doing), **acabar de + inf.** (just did), **volver a + inf.** (do again), **dejar de + inf.** (stop)!",
+     "who": "registro"
+    },
+    {
+     "id": "seconst",
+     "start": 367.175,
+     "end": 379.953,
+     "cap": "**Modo:** **Pasiva refleja** agrees with plural nouns (**Se venden productos; Se necesitan voluntarios**); **se impersonal** stays singular (**Se vive bien; Se prohíbe fumar; Se respeta a los mayores**)!",
+     "who": "modo"
+    }
+   ]
+  },
+  {
+   "id": "textos",
+   "title": "IB Text Types & Register Conventions",
+   "short": "6.4 Text Types",
+   "card": true,
+   "start": 380.853,
+   "end": 494.852,
+   "lines": [
+    {
+     "id": "critc",
+     "start": 382.653,
+     "end": 401.043,
+     "cap": "**Registro:** Criterion C (6 marks) tests **A-C-P-M-V**: **Audience, Context, Purpose, Meaning,** and **Variation**! Of **3 choices**, one is optimal, one semi-acceptable, and one fails — aim for **250–400 words (SL)** or **450–600 (HL)**.",
+     "who": "registro"
+    },
+    {
+     "id": "grid",
+     "start": 401.303,
+     "end": 416.343,
+     "cap": "**Profe Gil:** **3 IB categories**! **Personal** (**tú**): diario, carta informal, correo, blog. **Professional** (**usted**): carta formal, informe, propuesta. **Mass Media**: folleto, artículo, editorial, entrevista, discurso, reseña!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "prof",
+     "start": 416.603,
+     "end": 432.411,
+     "cap": "**Registro:** Mayor closing your library? Pick **Propuesta** (formal **usted**, objectives, numbered plan) — NOT **Diario** (1–2/6)! Unlike persuasive **propuesta**, an **informe** objectively reports data and findings!",
+     "who": "registro"
+    },
+    {
+     "id": "media1",
+     "start": 432.671,
+     "end": 446.623,
+     "cap": "**Cultura:** Separate three press genres! **Editorial** (**El País, La Nación**): institutional **nosotros**, NO byline; **artículo**: byline (**Por…**) + subheadings; **blog**: reader comments & hashtags!",
+     "who": "cultura"
+    },
+    {
+     "id": "media2",
+     "start": 446.883,
+     "end": 464.205,
+     "cap": "**Sofía:** Worked picks! Film critique → **Reseña** (fact-box, spoiler-free synopsis, verdict); assembly talk → **Discurso** (vocative, tricolon, **Muchas gracias por su atención**); plus **folleto** & **entrevista**!",
+     "who": "sofia"
+    },
+    {
+     "id": "transform",
+     "start": 464.465,
+     "end": 479.164,
+     "cap": "**Registro:** Live **Register Transformer**! Trash «Hola alcalde… ¡Un abrazo!» → **«Madrid, 12 de noviembre de 2026 · Estimado Sr. Alcalde: · Me dirijo a usted… · Atentamente, [Nombre]»**!",
+     "who": "registro"
+    },
+    {
+     "id": "colon",
+     "start": 479.424,
+     "end": 493.952,
+     "cap": "**Cultura:** EVERY Spanish greeting (**Estimado Sr. Director:** or **Querida Ana:**) ends in a **colon (:)**, NEVER a comma! Respect **Variation** (**vosotros**, **ustedes**, **vos**) with zero **tú/usted** drift!",
+     "who": "cultura"
+    }
+   ]
+  },
+  {
+   "id": "estilohl",
+   "title": "[HL] C1 Relatives, Connectors & Style",
+   "short": "6.5 HL C1 Style",
+   "card": true,
+   "start": 494.852,
+   "end": 585.295,
+   "lines": [
+    {
+     "id": "upgrade",
+     "start": 496.652,
+     "end": 508.535,
+     "cap": "**Profe Gil:** **[HL]** Hit **Band 10–12** (450–600w & 15-min IO) with four C1 gears: **Si bien…**, **cuya magnitud**, **lo cual evidencia**, and **de ahí que sea imprescindible legislar**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "cuyo",
+     "start": 508.795,
+     "end": 523.365,
+     "cap": "**Modo:** **[HL]** **Cuyo/a/os/as** ('whose') agrees ONLY with the **possessed noun AFTER it** — NEVER the owner, NEVER add **el/la**! **Una cineasta cuyo estilo**, **novela cuyos personajes**, **proyecto cuyas iniciativas**!",
+     "who": "modo"
+    },
+    {
+     "id": "relatives",
+     "start": 523.625,
+     "end": 537.108,
+     "cap": "**Registro:** **[HL]** Swap «Esto demuestra que» for **lo cual** (clause link: **…lo cual expulsa vecinos**) or **lo que**. Use **el/la cual** after compound prepositions (**mediante la cual**) and **quienes** for people!",
+     "who": "registro"
+    },
+    {
+     "id": "connectors",
+     "start": 537.368,
+     "end": 553.923,
+     "cap": "**Modo:** **[HL]** **Si bien** + **indic.**; **Por más que** + **subj.**; **de ahí que** ALWAYS + **subj.** (**restrinja**, **g → j**, or **sea**)! **Cabe destacar / No cabe duda** = **indic.**; evaluative **El hecho de que** = **subj.**!",
+     "who": "modo"
+    },
+    {
+     "id": "nominal",
+     "start": 554.183,
+     "end": 569.372,
+     "cap": "**Profe Gil:** **[HL]** Use **nominalisation** (**el auge, el envejecimiento, la prohibición**) + **Si bien…, no obstante…**: **«Si bien el teletrabajo ahorra tiempo, no obstante fomenta el aislamiento laboral»**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "modismos",
+     "start": 569.632,
+     "end": 584.395,
+     "cap": "**Cultura:** **[HL]** Run the **El País Check**! Formal idioms: **arma de doble filo, brillar por su ausencia, marcar un antes y un después, hacer oídos sordos**. Keep **tomar el pelo / ponerse las pilas** informal!",
+     "who": "cultura"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 585.295,
+   "end": 671.628,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 587.095,
+     "end": 592.364,
+     "cap": "**Profe Gil:** Four Episode 6 memory hooks and six high-yield Paper 1 examiner traps — lock these in.",
+     "who": "profe_gil"
+    },
+    {
+     "id": "hooks",
+     "start": 592.624,
+     "end": 607.195,
+     "cap": "**Sofía:** **WEIRDO** (+ subject change + **que**)! **ESCAPA** (6 always-subjunctive adverbials)! **DISHES** (**dé, vaya, sea, haya, esté, sepa**)! And **A-C-P-M-V** (**Audience, Context, Purpose, Meaning, Variation**)!",
+     "who": "sofia"
+    },
+    {
+     "id": "t1",
+     "start": 607.455,
+     "end": 617.588,
+     "cap": "**Modo:** Trap 1: **«Si tendría»** or **«como si sabe»**! NEVER put conditional after **si** — use imperfect subjunctive (**Si tuviera…, haría**; **como si supiera**)!",
+     "who": "modo"
+    },
+    {
+     "id": "t2",
+     "start": 617.848,
+     "end": 629.539,
+     "cap": "**Modo:** Trap 2: **«Cuando llegaré»** or **«Es obvio que sea»**! Future actions after **cuando** take **present subjunctive** (**Cuando llegue**); certainty (**es obvio que**) keeps **indicative** (**es**)!",
+     "who": "modo"
+    },
+    {
+     "id": "t3",
+     "start": 629.799,
+     "end": 637.052,
+     "cap": "**Profe Gil:** Trap 3: **«El concierto está en el teatro»** or **«entradas para 30 euros»**! Events ALWAYS take **ser** (**es**), and prices, durations, and causes take **por**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "t4",
+     "start": 637.312,
+     "end": 648.917,
+     "cap": "**Registro:** Trap 4: picking a **diario/blog** for an official recipient, writing a wall of text, OR putting a comma after **Estimado Director**! Match the text type and use a Spanish **colon (:)**!",
+     "who": "registro"
+    },
+    {
+     "id": "t5",
+     "start": 649.177,
+     "end": 660.164,
+     "cap": "**Registro:** Trap 5: mixing **tú** and **usted** mid-text, OR dropping **nosotros** accents (**habláramos, tuviéramos, pudiéramos**) and **-ir** shifts (**durmamos**)!",
+     "who": "registro"
+    },
+    {
+     "id": "t6",
+     "start": 660.424,
+     "end": 670.728,
+     "cap": "**Cultura:** Trap 6 **[HL]**: **«una escritora cuya libro»**, **«de ahí que abandonan»**, or slang in an **informe**! Match **cuyo** to the **following noun** (**cuyo libro**), ALWAYS subjunctive after **de ahí que** (**abandonen**)!",
+     "who": "cultura"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 671.628,
+   "end": 824.984,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 673.428,
+     "end": 680.639,
+     "cap": "**Sofía:** Five rapid IB Grammar and Text-Type questions! Say each answer out loud before the timer closes.",
+     "who": "sofia"
+    },
+    {
+     "id": "q1",
+     "start": 680.899,
+     "end": 693.08,
+     "cap": "**Modo:** Question 1: Conjugate both subjunctives! (1) **El médico recomienda que _____ (dormir, nosotros) ocho horas.** (2) **El comité recomendó que el colegio _____ (reducir) el plástico.**",
+     "who": "modo"
+    },
+    {
+     "id": "a1",
+     "start": 697.34,
+     "end": 705.319,
+     "cap": "**Modo:** (1) **durmamos** (**-ir** stem shift **o → u** in **nosotros**); (2) **redujera** (or **redujese**, from **ellos** preterite **redujeron**)!",
+     "who": "modo"
+    },
+    {
+     "id": "q2",
+     "start": 705.579,
+     "end": 716.907,
+     "cap": "**Modo:** Question 2: Complete BOTH clauses! (1) **Si los ciudadanos _____ (poder) votar a los 16, participaría más gente joven.** (2) **Actúan como si no _____ (existir) la crisis.**",
+     "who": "modo"
+    },
+    {
+     "id": "a2",
+     "start": 721.167,
+     "end": 729.401,
+     "cap": "**Sofía:** (1) **pudieran** (Type 2 **si**-clause, NEVER **podrían**!); (2) **existiera** (**como si** ALWAYS takes past subjunctive)!",
+     "who": "sofia"
+    },
+    {
+     "id": "q3",
+     "start": 729.661,
+     "end": 739.624,
+     "cap": "**Profe Gil:** Question 3: Fill **ser/estar** and **por/para**! **«La conferencia _____ en el auditorio; entregar la propuesta _____ el viernes y pagar 20 € _____ la entrada.»**",
+     "who": "profe_gil"
+    },
+    {
+     "id": "a3",
+     "start": 743.884,
+     "end": 747.617,
+     "cap": "**Profe Gil:** **es** (event = **ser**!), **para** (deadline!), and **por** (price/exchange)!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "q4",
+     "start": 747.877,
+     "end": 757.029,
+     "cap": "**Registro:** Question 4: Which Paper 1 text type pitches a funded library plan to **el alcalde** — and which punctuation mark MUST follow **«Estimado Sr. Alcalde»**?",
+     "who": "registro"
+    },
+    {
+     "id": "a4",
+     "start": 761.289,
+     "end": 768.009,
+     "cap": "**Registro:** **Una propuesta** (formal **usted** + numbered action plan), and a Spanish **colon (:)** — NEVER an English comma!",
+     "who": "registro"
+    },
+    {
+     "id": "q5",
+     "start": 768.269,
+     "end": 780.472,
+     "cap": "**Cultura:** Question 5 **[HL]**: (1) **Es un proyecto comunitario _____ iniciativas benefician a tres barrios.** (2) **Las lluvias escasean; de ahí que el gobierno _____ (restringir) el riego.**",
+     "who": "cultura"
+    },
+    {
+     "id": "a5",
+     "start": 784.732,
+     "end": 792.753,
+     "cap": "**Cultura:** (1) **cuyas** (agrees with following **iniciativas**, fem. pl.!); (2) **restrinja** (**de ahí que** ALWAYS demands subjunctive, **g → j**)!",
+     "who": "cultura"
+    },
+    {
+     "id": "outro",
+     "start": 793.013,
+     "end": 802.272,
+     "cap": "**Profe Gil:** Band 12 grammar and register! Open **Practise** for drills, flashcards, and AI-marked IB Spanish B Paper 1, Paper 2, and Individual Oral practice!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "sting1",
+     "start": 802.532,
+     "end": 813.369,
+     "cap": "**Registro:** Five out of five, Sofía! Zero **si tendría**, flawless **Propuesta**, C1 connectors sharp — **Band 12 Paper 1** certified across all six episodes!",
+     "who": "registro"
+    },
+    {
+     "id": "sting2",
+     "start": 813.629,
+     "end": 823.784,
+     "cap": "**Sofía:** Wait — I almost typed «¡Un abrazo, Alcalde!» with an English comma! Swapping fast to **«Estimado Sr. Alcalde:»** and **«Atentamente,»** — ¡en registro, Season 1 complete!",
+     "who": "sofia"
+    }
+   ]
+  }
+ ],
+ "total": 824.984
+}

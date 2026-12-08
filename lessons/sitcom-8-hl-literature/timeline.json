@@ -1,0 +1,528 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "HL Literature & Extract Analysis",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 76.02,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.709,
+     "cap": "IB Spanish Seminar S1, Singapore. Episode 8 is **100% HL Only**: **HL Literature and Literary Extract Analysis**.",
+     "who": "narr"
+    },
+    {
+     "id": "sofia1",
+     "start": 9.969,
+     "end": 23.495,
+     "cap": "**Sofía:** Ready for my HL Oral! I brought a 250-word script on our IB set novel, 15 minutes prep, full plot summary: «Hay una metáfora, es muy interesante, de ahí que refleja el tema.» Band 7?",
+     "who": "sofia"
+    },
+    {
+     "id": "gil1",
+     "start": 23.755,
+     "end": 30.731,
+     "cap": "**Profe Gil:** Four HL alarms before the timer even starts, Sofía — that script breaks IB rules and caps your **30-mark** oral!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "registro1",
+     "start": 30.991,
+     "end": 41.828,
+     "cap": "**Registro:** Zero pre-written notes and zero dictionaries! HL gives **20 minutes** with two ~300-word extracts and at most **10 brief bullet cues** — never full sentences!",
+     "who": "registro"
+    },
+    {
+     "id": "modo1",
+     "start": 42.088,
+     "end": 51.005,
+     "cap": "**Modo:** Ban «es muy interesante» and fix your mood! **De ahí que** ALWAYS triggers **subjunctive**: **de ahí que refleje**, never indicative **refleja**!",
+     "who": "modo"
+    },
+    {
+     "id": "cultura1",
+     "start": 51.265,
+     "end": 61.164,
+     "cap": "**Cultura:** And Spanish B HL has **ZERO prescribed set texts**! You study **2 Spanish works** and bridge each extract to whole work, Hispanic culture, and IB themes!",
+     "who": "cultura"
+    },
+    {
+     "id": "sofia2",
+     "start": 61.424,
+     "end": 67.461,
+     "cap": "**Sofía:** Bin the script? Quick — teach me the whole HL Oral system before my 20-minute prep clock starts!",
+     "who": "sofia"
+    },
+    {
+     "id": "title",
+     "start": 67.721,
+     "end": 74.42,
+     "cap": "**¡EN REGISTRO!** — Episode 8: HL Literature & Extract Analysis (HL Only)",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "prep",
+   "title": "[HL] 20-Min Prep & 4-Layer Read",
+   "short": "8.1 20-Min Prep",
+   "card": true,
+   "start": 76.02,
+   "end": 170.669,
+   "lines": [
+    {
+     "id": "rules",
+     "start": 77.82,
+     "end": 91.26,
+     "cap": "**Profe Gil:** **[HL Only]** Teachers freely choose **2 works originally written in Spanish** — **no IB set-text list**. In **20-minute prep** (5 minutes longer than SL's 15), you get **two ~300-word extracts** and pick one!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "timeline",
+     "start": 91.52,
+     "end": 107.797,
+     "cap": "**Registro:** Run the **5-phase protocol**: **0–2 min** pick the richest extract; **2–7** colour-code 4 layers; **7–13** circle 3–4 short quotes; **13–18** draft ≤10 micro-bullets; **18–20** silently rehearse your opening!",
+     "who": "registro"
+    },
+    {
+     "id": "vecp",
+     "start": 108.057,
+     "end": 118.212,
+     "cap": "**Profe Gil:** Annotate across **4 layers** — hook **V–E–C–P**: **Voz narrativa** (perspective), **Espacio/tiempo/tensión** (setting & shift), **Campos semánticos y recursos** (imagery & tone), and **Puente** (whole work & theme)!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "extract",
+     "start": 118.472,
+     "end": 132.531,
+     "cap": "**Cultura:** Test **V–E–C–P** on our **San Lorenzo** extract: a **narrador equisciente** (limited 3rd person through Elena) links **«el sobre azul… intacto»**, **«silla vacía»**, **«puerta tapiada»**, and a **símil** (**«igual que el agua al hundirse por un sumidero»**) to **la España vaciada**!",
+     "who": "cultura"
+    },
+    {
+     "id": "cue",
+     "start": 132.791,
+     "end": 146.593,
+     "cap": "**Registro:** Student A writes a 250-word script and reads robotically — hurting **Criterion A** intonation! Student B writes **8–10 cues** of **4–8 words**: **«Sobre azul intacto → símbolo futuro vs deber familiar»**!",
+     "who": "registro"
+    },
+    {
+     "id": "quotes",
+     "start": 146.853,
+     "end": 157.691,
+     "cap": "**Sofía:** Use **Quote-Microscopy**! Never read a 25-word sentence — embed **3–4 fragments** of **2–6 words** like **«rasgar el papel»**, **«promesa muda»**, or **«callaba por costumbre»**, and star the **punto de inflexión** (turning point)!",
+     "who": "sofia"
+    },
+    {
+     "id": "drama",
+     "start": 157.951,
+     "end": 169.769,
+     "cap": "**Profe Gil:** Extract from a **play** — like Lorca's **La casa de Bernarda Alba** **[Example work — not a set text]**? Replace **voz narrativa** with **las acotaciones** (stage directions), **turnos de palabra**, **silencios**, and **puesta en escena**!",
+     "who": "profe_gil"
+    }
+   ]
+  },
+  {
+   "id": "voces",
+   "title": "[HL] Voice, Time & Hispanic Craft",
+   "short": "8.2 Voice & Craft",
+   "card": true,
+   "start": 170.669,
+   "end": 251.085,
+   "lines": [
+    {
+     "id": "voices",
+     "start": 172.469,
+     "end": 184.501,
+     "cap": "**Profe Gil:** **[HL Only]** Name voice precisely: **narrador omnisciente** (all-knowing 3rd), **equisciente** (limited 3rd), **protagonista** (1st-person actor — never confuse an unreliable voice with the author!), **testigo** (observer), and **monólogo interior**.",
+     "who": "profe_gil"
+    },
+    {
+     "id": "eil",
+     "start": 184.761,
+     "end": 197.049,
+     "cap": "**Modo:** Spot **el estilo indirecto libre** (free indirect discourse)! Third-person prose slips into inner thoughts without quotes or **pensó que** — **«¿Y si jamás regresaba? Nadie en la plaza la perdonaría.»** — deepening psychological empathy!",
+     "who": "modo"
+    },
+    {
+     "id": "time",
+     "start": 197.309,
+     "end": 208.979,
+     "cap": "**Registro:** Track time and structure cleanly: **la analepsis** is a flashback to past trauma; **la prolepsis** is a flash-forward; **el presagio** is foreshadowing hinting at **el desenlace** (the ending or resolution)!",
+     "who": "registro"
+    },
+    {
+     "id": "irony",
+     "start": 209.239,
+     "end": 220.503,
+     "cap": "**Profe Gil:** Separate **ironía verbal** (saying the opposite of what is meant) from **ironía dramática** (the audience knows a truth hidden from the character), plus deadpan satirical irony indicting social complicity!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "works",
+     "start": 220.763,
+     "end": 237.445,
+     "cap": "**Cultura:** Know **el realismo mágico** — extraordinary events narrated calmly as everyday life! **[Example works — not set texts]**: Esquivel's **Como agua para chocolate**, García Márquez's **Crónica de una muerte anunciada**, Allende's **La casa de los espíritus**, Rulfo's **Pedro Páramo**, Lorca's **Bernarda Alba**, and Matute's **Primera memoria**.",
+     "who": "cultura"
+    },
+    {
+     "id": "calques",
+     "start": 237.705,
+     "end": 250.185,
+     "cap": "**Sofía:** Kill English calques fast! Character is **el personaje** (NEVER **el carácter**); plot is **la trama** or **el argumento** (NEVER **la parcela**); foreshadowing is **el presagio** (NEVER «foreshadowamiento»)!",
+     "who": "sofia"
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "title": "[HL] T–E–M Analysis & C1 Verbs",
+   "short": "8.3 T–E–M & Verbs",
+   "card": true,
+   "start": 251.085,
+   "end": 350.172,
+   "lines": [
+    {
+     "id": "trap",
+     "start": 252.885,
+     "end": 269.227,
+     "cap": "**Registro:** **[HL Only]** Bare feature-spotting caps you at Band 5–6! On **«El reloj de la plaza masticaba las horas con dientes herrumbrosos»**, Candidate 1 says «hay una personificación… es muy interesante». Candidate 2 shows how «masticaba» turns time into a devouring force oppressing the town — Band 10–12!",
+     "who": "registro"
+    },
+    {
+     "id": "triangle",
+     "start": 269.487,
+     "end": 280.9,
+     "cap": "**Profe Gil:** Every device MUST fire the **T–E–M triangle**: **Técnica + cita breve** (technique plus short quote) → **Efecto / Tono** → **Mensaje / Tema**. Deeply analysing **2–3 interwoven devices** beats listing nine!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "imagery",
+     "start": 281.16,
+     "end": 297.245,
+     "cap": "**Modo:** Know your figurative toolkit: **símil** uses explicit **como / igual que**, **metáfora** asserts direct equivalence; **simbolismo** and **leitmotiv** carry recurring meaning; **personificación** humanises; **hipérbole** exaggerates; **sinestesia** blends two senses like **«silencio amargo»**!",
+     "who": "modo"
+    },
+    {
+     "id": "semantic",
+     "start": 297.505,
+     "end": 309.644,
+     "cap": "**Cultura:** Can't spot a metaphor fast? Underline 4–5 mood words — **polvo, vacía, silencio, tapiada, hundirse** — and name **el campo semántico** (semantic field) shaping **el tono** (**opresivo, melancólico,** or **mordaz**)!",
+     "who": "cultura"
+    },
+    {
+     "id": "worked",
+     "start": 309.904,
+     "end": 323.92,
+     "cap": "**Sofía:** Worked **T–E–M** upgrade on **«Bajo el sol implacable de agosto, los muros blancos de la aldea guardaban secretos más fríos que el mármol de una tumba»**: **personificación** + thermal **antítesis** + funereal **símil** denounce collective hypocrisy beneath purity!",
+     "who": "sofia"
+    },
+    {
+     "id": "verbs",
+     "start": 324.18,
+     "end": 334.569,
+     "cap": "**Registro:** Retire flat verbs (**muestra, dice, es interesante**)! Rotate B2–C1 verbs: **evidencia, desvela, encarna, cristaliza** (reveal); **acentúa, agudiza** (intensify); **contrapone, subvierte, denuncia** (criticise); **evoca, prefigura** (suggest)!",
+     "who": "registro"
+    },
+    {
+     "id": "subj",
+     "start": 334.829,
+     "end": 349.272,
+     "cap": "**Modo:** Weave Band 10–12 **subjunctive** into analysis: **«Es revelador que el autor opte por…»**, **«No parece casual que la escena transcurra…»**, and **«De ahí que este motivo cobre…»** — lifting Criterion A and B1 together!",
+     "who": "modo"
+    }
+   ]
+  },
+  {
+   "id": "puente",
+   "title": "[HL] The 4-Block Presentation Bridge",
+   "short": "8.4 Micro → Macro",
+   "card": true,
+   "start": 350.172,
+   "end": 448.811,
+   "lines": [
+    {
+     "id": "plans",
+     "start": 351.972,
+     "end": 365.007,
+     "cap": "**Profe Gil:** **[HL Only]** Plan X spends 2 minutes 30 summarising the whole plot and gives the extract 45 seconds — crippling **Criterion B1**! Plan Y anchors your **3–4 minute** speech in close extract analysis first.",
+     "who": "profe_gil"
+    },
+    {
+     "id": "rings",
+     "start": 365.267,
+     "end": 375.741,
+     "cap": "**Cultura:** Expand across **four concentric rings**: **Extract (Micro)** → **Whole Literary Work (Meso)** → **Hispanic Cultural Context (Macro)** → **IB Prescribed Theme** (**Identidades, Experiencias, Ingenio humano, Organización social,** or **Compartir el planeta**).",
+     "who": "cultura"
+    },
+    {
+     "id": "blocks",
+     "start": 376.001,
+     "end": 394.775,
+     "cap": "**Registro:** Follow the **4-Block Blueprint** targeting **3:30–3:50** (hard cutoff at **4:00**): **Block 1** Contexto y tesis (**0:00–0:40 · 18%**); **Block 2** Análisis cercano (**0:40–2:10 · 40% CORE**); **Block 3** Obra y cultura (**2:10–3:10 · 27%**); **Block 4** Tema y reflexión (**3:10–3:45 · 15%**).",
+     "who": "registro"
+    },
+    {
+     "id": "backfwd",
+     "start": 395.035,
+     "end": 408.069,
+     "cap": "**Sofía:** Prove whole-work mastery without plot-dumping via the **Backward-Forward Pair** in Block 3: cite **ONE cause before** the extract and **ONE evolution after** toward **el desenlace** — 35 seconds flat!",
+     "who": "sofia"
+    },
+    {
+     "id": "culture",
+     "start": 408.329,
+     "end": 422.004,
+     "cap": "**Cultura:** Ditch stereotypes like «en España la familia siempre es muy importante»! Anchor Block 3 in specific realities: **la España vaciada**, postwar silence, patriarchal honour codes, Mexican revolutionary memory, or indigenous heritage.",
+     "who": "cultura"
+    },
+    {
+     "id": "bridge",
+     "start": 422.264,
+     "end": 436.515,
+     "cap": "**Modo:** Glide with C1 **conectores puente**: **«Este instante no es un episodio aislado…»**, **«Más allá del plano individual, refleja la España vaciada…»**, and **«De ahí que el simbolismo de la casa refleje las tensiones de clase»** — **de ahí que** ALWAYS demands **subjunctive** (**refleje**)!",
+     "who": "modo"
+    },
+    {
+     "id": "seeds",
+     "start": 436.775,
+     "end": 447.911,
+     "cap": "**Profe Gil:** End Block 4 with personal reflection and plant **2 Conversation Seeds** — **«queda abierta la pregunta de si…»** — naming one primary theme while keeping a second ready for Part 2!",
+     "who": "profe_gil"
+    }
+   ]
+  },
+  {
+   "id": "discusion",
+   "title": "[HL] 30-Mark Rubric & P–E–E–C",
+   "short": "8.5 Criteria & PEEC",
+   "card": true,
+   "start": 448.811,
+   "end": 549.557,
+   "lines": [
+    {
+     "id": "rubric",
+     "start": 450.611,
+     "end": 471.859,
+     "cap": "**Profe Gil:** **[HL Only]** The **12–15 minute** HL Oral totals **30 marks (25% of HL)**: **Part 1** (3–4m) tests **B1 Extract (6)**; **Part 2** (4–5m) + **Part 3** (5–6m) test **B2 Conversation (6)**; **Criterion A Language (12 — 40% of IO!)** and **C Interactive Skills (6)** span ALL 3 parts (provisional FA2029 brief)!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "cands",
+     "start": 472.119,
+     "end": 488.716,
+     "cap": "**Registro:** Over two-thirds of the recording is spontaneous! Under **FA2029 refined top bands** for **B2 and C**, Candidate A's passive 11-second yes/no stalls, while Candidate B weighs nuance, cites evidence, and invites the teacher back in!",
+     "who": "registro"
+    },
+    {
+     "id": "peec",
+     "start": 488.976,
+     "end": 502.608,
+     "cap": "**Modo:** Power every 25–40 second turn with **P–E–E–C**: **P**araphrase to buy time (**«Es una pregunta muy sugerente…»**); **E**valuate with concession (**«Si bien es cierto que…, no obstante…»**); **E**vidence; **C**onnect back (**«¿No le parece…?»**)!",
+     "who": "modo"
+    },
+    {
+     "id": "abuela",
+     "start": 502.868,
+     "end": 518.271,
+     "cap": "**Sofía:** When Profe defends Elena's grandmother in Part 2, **P–E–E–C** shines: acknowledge warmly, concede both sides, quote **«apretando la tela contra el regazo»** and **«remendar los años perdidos»** — or contrast briefly with my **2nd studied work**!",
+     "who": "sofia"
+    },
+    {
+     "id": "part3",
+     "start": 518.531,
+     "end": 535.555,
+     "cap": "**Cultura:** In **Part 3 (5–6 min)**, pivot away from the book to **at least one different Prescribed Theme**! Keep 2–3 Hispanophone anchors ready — **España vaciada**, **Catalonia/Paraguay** bilingualism, **Galápagos/Barcelona** tourism — and compare thoughtfully with **Singapore**!",
+     "who": "cultura"
+    },
+    {
+     "id": "shield",
+     "start": 535.815,
+     "end": 548.657,
+     "cap": "**Profe Gil:** Misheard a question? Ask politely — **«Disculpe, ¿se refiere usted al aspecto simbólico o al contexto histórico?»** — that BOOSTS **Criterion C**! Slip on a subjunctive? Self-repair calmly (**«es decir, que tenga…»**) while keeping consistent register!",
+     "who": "profe_gil"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 549.557,
+   "end": 639.133,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 551.357,
+     "end": 556.968,
+     "cap": "**Profe Gil:** Four HL Literature memory hooks and six Individual Oral examiner traps — lock these in.",
+     "who": "profe_gil"
+    },
+    {
+     "id": "hooks",
+     "start": 557.228,
+     "end": 572.076,
+     "cap": "**Sofía:** **V–E–C–P** for 4-layer close reading! **T–E–M** (Técnica + cita → Efecto → Mensaje)! **P–E–E–C** for Parts 2 and 3! And **20 prep · 3–4 / 4–5 / 5–6 · 12–6–6–6** = **30 marks**!",
+     "who": "sofia"
+    },
+    {
+     "id": "t1",
+     "start": 572.336,
+     "end": 582.341,
+     "cap": "**Cultura:** Trap 1: thinking HL has a **prescribed set-text list**, OR thinking prep is 15 minutes! Zero set texts (2 teacher-chosen Spanish works), and HL prep is **20 minutes**!",
+     "who": "cultura"
+    },
+    {
+     "id": "t2",
+     "start": 582.601,
+     "end": 593.737,
+     "cap": "**Registro:** Trap 2: full prose sentences on your cue card (or pre-written notes), OR passing **4:00** in Part 1! Keep **≤10 cues** of 4–8 words and finish around **3:45**!",
+     "who": "registro"
+    },
+    {
+     "id": "t3",
+     "start": 593.997,
+     "end": 604.131,
+     "cap": "**Profe Gil:** Trap 3: bare feature-spotting («es muy interesante») OR plot-summary hijack! Give **~40%** to **2–3 T–E–M devices** and use the **Backward-Forward Pair** for the whole work!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "t4",
+     "start": 604.391,
+     "end": 616.252,
+     "cap": "**Modo:** Trap 4: English calques (**el carácter, la parcela**) OR indicative after **de ahí que**! Say **el personaje**, **la trama**, **el presagio**, and ALWAYS fire **subjunctive** (**refleje**)!",
+     "who": "modo"
+    },
+    {
+     "id": "t5",
+     "start": 616.512,
+     "end": 625.92,
+     "cap": "**Registro:** Trap 5: ignoring **las acotaciones** (stage directions) in plays, OR mistaking an unreliable 1st-person **narrador protagonista** for the author!",
+     "who": "registro"
+    },
+    {
+     "id": "t6",
+     "start": 626.18,
+     "end": 638.233,
+     "cap": "**Sofía:** Trap 6: staying on the book in **Part 3**, giving 5-second yes/no replies, or fearing clarification! Pivot to a **new Prescribed Theme**, run **P–E–E–C**, and ask politely if unsure!",
+     "who": "sofia"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 639.133,
+   "end": 780.649,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 640.933,
+     "end": 647.056,
+     "cap": "**Sofía:** Five rapid **HL Literature** Oral questions! Call out each answer before the timer closes.",
+     "who": "sofia"
+    },
+    {
+     "id": "q1",
+     "start": 647.316,
+     "end": 654.996,
+     "cap": "**Profe Gil:** Question 1: State the exact HL IO **prep time**, max **cue bullets**, and **30-mark breakdown** across A, B1, B2, and C!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "a1",
+     "start": 659.256,
+     "end": 667.448,
+     "cap": "**Profe Gil:** **20 minutes** prep, at most **10 brief bullets**, and **A (12) + B1 (6) + B2 (6) + C (6) = 30 marks (25% of HL)**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "q2",
+     "start": 667.708,
+     "end": 677.82,
+     "cap": "**Modo:** Question 2: Name the device signalled by **igual que** in «giraba en círculos estrechos, igual que el agua al hundirse por un sumidero», AND the 3-word term for unquoted 3rd-person inner thoughts!",
+     "who": "modo"
+    },
+    {
+     "id": "a2",
+     "start": 682.08,
+     "end": 687.925,
+     "cap": "**Modo:** **El símil** (or **comparación**), and **el estilo indirecto libre** (free indirect discourse)!",
+     "who": "modo"
+    },
+    {
+     "id": "q3",
+     "start": 688.185,
+     "end": 699.151,
+     "cap": "**Registro:** Question 3: Complete with present subjunctive of **reflejar**: **«De ahí que el simbolismo de la casa _____ las tensiones de clase»** — plus the exact Spanish word for character!",
+     "who": "registro"
+    },
+    {
+     "id": "a3",
+     "start": 703.411,
+     "end": 709.704,
+     "cap": "**Sofía:** **refleje** (**de ahí que** ALWAYS takes subjunctive!), and **el personaje** (NEVER **el carácter**)!",
+     "who": "sofia"
+    },
+    {
+     "id": "q4",
+     "start": 709.964,
+     "end": 717.836,
+     "cap": "**Profe Gil:** Question 4: Roughly what **percentage** of Part 1 goes to close extract analysis, and what replaces **voz narrativa** in a **play**?",
+     "who": "profe_gil"
+    },
+    {
+     "id": "a4",
+     "start": 722.096,
+     "end": 730.181,
+     "cap": "**Profe Gil:** Roughly **40% (~90 seconds)**! In plays, analyse **las acotaciones** (stage directions), **turnos de palabra**, **silencios**, and **puesta en escena**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "q5",
+     "start": 730.441,
+     "end": 736.415,
+     "cap": "**Cultura:** Question 5: What MUST shift from **Part 2** to **Part 3**, and what do the four letters of **P–E–E–C** stand for?",
+     "who": "cultura"
+    },
+    {
+     "id": "a5",
+     "start": 740.675,
+     "end": 750.957,
+     "cap": "**Cultura:** Part 3 pivots to **at least one additional Prescribed Theme** across Hispanophone cultures! **P–E–E–C**: **Paraphrase → Evaluate → Evidence → Connect back**!",
+     "who": "cultura"
+    },
+    {
+     "id": "outro",
+     "start": 751.217,
+     "end": 758.535,
+     "cap": "**Profe Gil:** Band 7 command. Open **Practise** for drills, flashcards, and AI-marked IB Spanish B HL Literature practice!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "sting1",
+     "start": 758.795,
+     "end": 768.331,
+     "cap": "**Registro:** Five out of five, Sofía! Ten micro-bullets, zero script, **T–E–M** sharp, **P–E–E–C** flowing — **Band 7 HL Oral** certified!",
+     "who": "registro"
+    },
+    {
+     "id": "sting2",
+     "start": 768.591,
+     "end": 779.449,
+     "cap": "**Sofía:** Phew — I nearly called Elena «un carácter muy interesante»! Swapping to **un personaje complejo que evidencia…** — **¡En registro, Band 7 listo!**",
+     "who": "sofia"
+    }
+   ]
+  }
+ ],
+ "total": 780.649
+}

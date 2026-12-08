@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Aunque Llueva: Planeta en Juego",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 74.432,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.627,
+     "cap": "IB Spanish Seminar S1, Singapore. Episode 5 unlocks **Theme 5: Compartir el planeta** (SL & HL).",
+     "who": "narr"
+    },
+    {
+     "id": "sofia1",
+     "start": 10.907,
+     "end": 23.131,
+     "cap": "**Sofía:** Rate my summit speech! **«¡Hola chicos! Hay que apagar las luces, usar más preservativos para la naturaleza, y pese a tenemos sequía, no es que faltan leyes, pero de ahí que es urgente.»** Band 12?",
+     "who": "sofia"
+    },
+    {
+     "id": "gil1",
+     "start": 23.411,
+     "end": 32.221,
+     "cap": "**Profe Gil:** Four alarms in one breath! **Preservativos** means condoms — you meant **conservación** — and light-bulb lists cap you at IGCSE!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "reg1",
+     "start": 32.501,
+     "end": 41.312,
+     "cap": "**Registro:** You opened a formal youth summit **discurso** with **«¡Hola chicos!»**! Use **«Estimados delegados, autoridades y jóvenes…»**, **ustedes**, and inclusive **nosotros**!",
+     "who": "registro"
+    },
+    {
+     "id": "modo1",
+     "start": 41.592,
+     "end": 52.941,
+     "cap": "**Modo:** Three mood blasts! Bare **pese a** takes a **noun** (**pese a la sequía**), **no es que** needs **subjunctive** plus **sino que**, and **[HL] de ahí que** ALWAYS demands **sea**!",
+     "who": "modo"
+    },
+    {
+     "id": "cult1",
+     "start": 53.221,
+     "end": 62.501,
+     "cap": "**Cultura:** Drop slogans! Cite real Hispanophone cases: **Amazonia, Doñana, Costa Rica, Atacama, la España vaciada, Medellín,** and Colombia's **Acuerdo de Paz**!",
+     "who": "cultura"
+    },
+    {
+     "id": "sofia2",
+     "start": 62.781,
+     "end": 68.307,
+     "cap": "**Sofía:** Pause the mic! Give me twelve minutes to rebuild this before my Paper 1 and Individual Oral!",
+     "who": "sofia"
+    },
+    {
+     "id": "title",
+     "start": 68.587,
+     "end": 72.832,
+     "cap": "**¡EN REGISTRO!** — Episode 5: Aunque Llueva: Planeta en Juego",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "planeta",
+   "title": "5.1 Medio ambiente y crisis climática",
+   "short": "5.1 Medio Ambiente",
+   "card": true,
+   "start": 74.432,
+   "end": 164.444,
+   "lines": [
+    {
+     "id": "wheel",
+     "start": 76.232,
+     "end": 86.579,
+     "cap": "**Profe Gil:** Theme 5 **Compartir el planeta** spans four pillars: **environment**, **human rights and peace**, **ethical globalisation**, and **urban–rural balance** — plus **HL counter-argumentation**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "amazonia",
+     "start": 86.859,
+     "end": 99.104,
+     "cap": "**Cultura:** **La Amazonia** (Peru, Colombia, Ecuador, Bolivia, Brazil) is a vital **sumidero de carbono**. **La tala ilegal**, **ganadería extensiva**, **minería informal**, and **incendios provocados** threaten **la biodiversidad** and risk an irreversible **punto de no retorno**!",
+     "who": "cultura"
+    },
+    {
+     "id": "donana",
+     "start": 99.384,
+     "end": 113.699,
+     "cap": "**Cultura:** Roughly **three-quarters** of mainland Spain faces **desertificación**! **Murcia, Almería, Andalucía**, and northern Mexico battle **sequía** and **estrés hídrico** — at **Doñana**, **sobreexplotación de acuíferos** for strawberry farms clashes with wetland survival.",
+     "who": "cultura"
+    },
+    {
+     "id": "circular",
+     "start": 113.979,
+     "end": 126.224,
+     "cap": "**Registro:** Reject linear **usar y tirar** fuelled by **la obsolescencia programada** (goods built to fail early)! Champion **la economía circular** and **las 4R**: **reducir, reparar, reutilizar y reciclar**!",
+     "who": "registro"
+    },
+    {
+     "id": "costarica",
+     "start": 126.504,
+     "end": 138.771,
+     "cap": "**Cultura:** **Costa Rica**'s 1996 **Pago por Servicios Ambientales** law grew forest cover from **a quarter** in the 1980s to **over half** today, generating **over 98%** of electricity from **fuentes renovables** (hydro, geothermal, wind, solar)!",
+     "who": "cultura"
+    },
+    {
+     "id": "spain",
+     "start": 139.051,
+     "end": 148.523,
+     "cap": "**Sofía:** **Spain** leads Europe in **energía eólica y solar fotovoltaica** — though for top-band nuance, rural communities debate giant solar plants on farmland!",
+     "who": "sofia"
+    },
+    {
+     "id": "lexico",
+     "start": 148.803,
+     "end": 163.544,
+     "cap": "**Registro:** Upgrade **basura** to **residuos**, **huella de carbono**, and **huella ecológica**! Dodge false friends: **preservativos** = condoms (use **conservación**, or **conservantes** for food), and **actualmente** = currently (use **en realidad** or **de hecho**)!",
+     "who": "registro"
+    }
+   ]
+  },
+  {
+   "id": "concesivas",
+   "title": "5.1 Aunque, a pesar de y pese a",
+   "short": "5.1 Concesivas",
+   "card": true,
+   "start": 164.444,
+   "end": 256.376,
+   "lines": [
+    {
+     "id": "andalucia",
+     "start": 166.244,
+     "end": 177.871,
+     "cap": "**Profe Gil:** Compare! One: **«Aunque llueve menos cada año en el sur de España, todavía se despilfarra agua…»** Two: **«Aunque llueva este invierno, los acuíferos de Doñana tardarán años en recuperarse.»** Why **llueve** then **llueva**?",
+     "who": "profe_gil"
+    },
+    {
+     "id": "tree",
+     "start": 178.151,
+     "end": 191.719,
+     "cap": "**Modo:** Hook: **FACT = INDICATIVE · IF = SUBJUNCTIVE (F-I / I-S)**! Known fact ('even though') → **indicative** (**Aunque existe una ley…** / **Aunque la Amazonia absorbe CO₂…**). Future or uncertain ('even if') → **subjunctive** (**Aunque aprobemos leyes…** / **Aunque reduzcamos el plástico…**)!",
+     "who": "modo"
+    },
+    {
+     "id": "worked1",
+     "start": 191.999,
+     "end": 207.06,
+     "cap": "**Sofía:** Worked check! **«Aunque el precio de los paneles solares aumente el próximo año, la inversión seguirá siendo rentable.»** Future **el próximo año** + **seguirá** → subjunctive **aumente**! Same for **«Aunque la transición ecológica sea costosa en el futuro…»**!",
+     "who": "sofia"
+    },
+    {
+     "id": "pesea",
+     "start": 207.34,
+     "end": 218.753,
+     "cap": "**Modo:** Rule two: **Sin QUE → Nombre o Infinitivo · Con QUE → Verbo Conjugado**! Bare **pese a / a pesar de** takes a **noun or infinitive** (**pese a la escasez**, **a pesar de reciclar**); add **que** before a verb (**a pesar de que aumenta**) — NEVER **«pese a tenemos»**!",
+     "who": "modo"
+    },
+    {
+     "id": "worked2",
+     "start": 219.033,
+     "end": 234.5,
+     "cap": "**Registro:** Nominalisation upgrade! Turn **«Hay mucha sequía en Murcia…»** into Band 11: **«Pese a la grave sequía en Murcia, el sector agrícola mantiene sus exportaciones.»** And before a noun: **«Pese a las advertencias científicas, la deforestación prosigue.»**",
+     "who": "registro"
+    },
+    {
+     "id": "pormucho",
+     "start": 234.78,
+     "end": 245.34,
+     "cap": "**Modo:** For emphatic 'no matter how much', fire **por mucho que / por más que + subjuntivo**: **«Por mucho que reciclemos, las multinacionales deben reducir emisiones.»**",
+     "who": "modo"
+    },
+    {
+     "id": "dismissal",
+     "start": 245.62,
+     "end": 255.476,
+     "cap": "**Profe Gil:** C1 masterstroke! **Aunque + subjuntivo** can also **downplay** a known fact as irrelevant: **«Aunque cueste más ahora, debemos invertir en renovables.»** Rhetorical dismissal shines in HL essays!",
+     "who": "profe_gil"
+    }
+   ]
+  },
+  {
+   "id": "derechos",
+   "title": "5.2 Derechos humanos, igualdad y paz",
+   "short": "5.2 Derechos & Paz",
+   "card": true,
+   "start": 256.376,
+   "end": 368.063,
+   "lines": [
+    {
+     "id": "manifiesto",
+     "start": 258.176,
+     "end": 275.989,
+     "cap": "**Profe Gil:** Colombian youth manifesto: **«Exigimos que las autoridades garanticen la consulta previa a los pueblos originarios y que nadie sufra represalias…»** Advocacy verbs trigger **WEIRDO subjunctive**, and **consulta previa** (**ILO Convention 169**) signals legal depth!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "indigenas",
+     "start": 276.269,
+     "end": 292.333,
+     "cap": "**Cultura:** Pillar 1 — **Pueblos originarios** (Peru, Ecuador, Bolivia, Colombia, Guatemala, Mexico) guard intact forests: satellite studies confirm far lower deforestation on titled lands. Yet Latin America is the deadliest region for **defensores ambientales** amid extractivism and **impunidad**.",
+     "who": "cultura"
+    },
+    {
+     "id": "genero",
+     "start": 292.613,
+     "end": 307.611,
+     "cap": "**Cultura:** Pillar 2 — **Igualdad de género** targets **la brecha salarial**, **el techo de cristal**, and **la violencia de género**, pairing Spain's **2004 Ley Integral** and **Ni Una Menos** with **coeducación**. Distinguish **igualdad** (identical treatment) from **equidad** (fair adjusted support)!",
+     "who": "cultura"
+    },
+    {
+     "id": "prensa",
+     "start": 307.891,
+     "end": 322.504,
+     "cap": "**Cultura:** Pillars 3 & 4 — **Libertad de prensa** fights **autocensura** for **transparencia** and **rendición de cuentas**. For peace, cite Colombia's **2016 Acuerdo de Paz** (**justicia restaurativa**), Spain's **Ley de Memoria Democrática** (**convivencia**), and Argentina's **Abuelas de Plaza de Mayo** (**Memoria, Verdad y Justicia**)!",
+     "who": "cultura"
+    },
+    {
+     "id": "advocacy",
+     "start": 322.784,
+     "end": 336.8,
+     "cap": "**Modo:** Four **advocacy subjunctive** frames! Demand (**exigir / instar a que**), moral judgement (**resulta inadmisible que**), negated antecedent (**no existe ningún tratado comercial que pueda…**), and purpose (**con el fin de que las víctimas sean escuchadas**). Write **vulnerar / conculcar derechos** — not **violar**!",
+     "who": "modo"
+    },
+    {
+     "id": "ortho",
+     "start": 337.08,
+     "end": 351.373,
+     "cap": "**Sofía:** Guard spelling-change subjunctives! **Proteger → proteja** (**g → j** in **Instamos al Estado a que proteja…**), **exigir → exija**, **garantizar → garantice** (**z → c**), **reducir → reduzca**, plus stem-changing **poder → pueda**!",
+     "who": "sofia"
+    },
+    {
+     "id": "discurso",
+     "start": 351.653,
+     "end": 367.163,
+     "cap": "**Registro:** For a summit **discurso**, open with **«Estimados delegados, autoridades y jóvenes comprometidos con la justicia social:»**, use **ustedes** plus **nosotros**, and calls to action. On **Paper 2 Reading**, split neutral **informa / señala** from **denuncia / condena**, and copy ONLY the **exact minimal phrase**!",
+     "who": "registro"
+    }
+   ]
+  },
+  {
+   "id": "globalizacion",
+   "title": "5.3 Globalización, ética y territorio",
+   "short": "5.3 Global & Urbano",
+   "card": true,
+   "start": 368.063,
+   "end": 471.515,
+   "lines": [
+    {
+     "id": "mirror",
+     "start": 369.863,
+     "end": 383.921,
+     "cap": "**Profe Gil:** Mirror headlines! In **Spain**, **70%** of people live in barely **15%** of the land as **Soria** and **Teruel** lose clinics and schools. In **Latin America**, **over 21 million** crowd the **Valle de México**. One force links both: **el éxodo rural**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "comercio",
+     "start": 384.201,
+     "end": 396.873,
+     "cap": "**Cultura:** Global **cadenas de suministro** squeeze smallholder growers of coffee, cocoa, and quinoa. **El comercio justo** across cooperatives in Colombia, Peru, Guatemala, and Bolivia ensures a **precio mínimo justo**, **condiciones laborales dignas**, and **trazabilidad**!",
+     "who": "cultura"
+    },
+    {
+     "id": "atacama",
+     "start": 397.153,
+     "end": 412.151,
+     "cap": "**Sofía:** **Moda rápida** dumps tens of thousands of tonnes of garments in Chile's **desierto de Atacama** via **Iquique**! Upgrade B1 to Band 11: **«Numerosas marcas recurren al ecoblanqueo para proyectar una imagen sostenible, al tiempo que fomentan el hiperconsumo de moda rápida.»**",
+     "who": "sofia"
+    },
+    {
+     "id": "vaciada",
+     "start": 412.431,
+     "end": 427.364,
+     "cap": "**Cultura:** **La España vaciada** (**Soria, Teruel, Cuenca, Zamora**) faces ageing, closed **consultorios**, and wildfires. **Teruel Existe** and **Soria ¡Ya!** demand **fibra óptica rural**, **teletrabajo**, **incentivos fiscales**, and **relevo generacional agrario** — though C1 essays weigh rural gentrification!",
+     "who": "cultura"
+    },
+    {
+     "id": "megaciudades",
+     "start": 427.644,
+     "end": 441.724,
+     "cap": "**Cultura:** Over **80%** of Latin America is urbanised (**CDMX, Buenos Aires, Bogotá, Lima**), facing **asentamientos informales**, **gentrificación**, and smog. Counter with **Medellín**'s **urbanismo social** (**Metrocable** and **parques biblioteca**) and **Bogotá**'s weekly **Ciclovía** and **TransMilenio**!",
+     "who": "cultura"
+    },
+    {
+     "id": "texttypes",
+     "start": 442.004,
+     "end": 459.348,
+     "cap": "**Registro:** Paper 1 **Criterion C** (6 marks) picks ONE ideal text type! Pitching a rural plan to **el alcalde**? Choose **una propuesta** (formal **usted**, title, **Dirigida a…**, **Objetivos / Medidas / Viabilidad**, closing) — never a **blog** or **entrevista**! Use **artículo de opinión**, **folleto informativo**, or **carta al director** to match audience!",
+     "who": "registro"
+    },
+    {
+     "id": "gente",
+     "start": 459.628,
+     "end": 470.615,
+     "cap": "**Profe Gil:** Final SL check! **La gente** is **singular** (**la gente consume**, **exige**); **las personas** is **plural** (**las personas exigen**). Pair personal **consumo responsable** with systemic **trazabilidad** and **impuestos ambientales**!",
+     "who": "profe_gil"
+    }
+   ]
+  },
+  {
+   "id": "argumentacionhl",
+   "title": "[HL] Contraargumentación C1",
+   "short": "5.4 HL C1 Debate",
+   "card": true,
+   "start": 471.515,
+   "end": 590.519,
+   "lines": [
+    {
+     "id": "drafts",
+     "start": 473.315,
+     "end": 493.539,
+     "cap": "**Registro:** **[HL]** Paper 1 leaps from **250–400 words** (SL) to **450–600 words** (HL)! Compare flat Draft A against Band 12 Draft B: **«Si bien es cierto que las tasas al carbono pueden encarecer el transporte… no obstante el coste de la inacción climática resultaría infinitamente superior; de ahí que sea imprescindible diseñar ayudas…»**",
+     "who": "registro"
+    },
+    {
+     "id": "cres",
+     "start": 493.819,
+     "end": 510.608,
+     "cap": "**Profe Gil:** **[HL]** Master **C-R-E-S**: **C**oncedo (**Si bien es cierto que + ind.**) → **R**efuto (**No obstante, conviene matizar que…**, **Ahora bien…**, **Lejos de + inf.**) → **E**videncio (Doñana, Atacama, Medellín) → **S**intetizo (**De ahí que + subj.**)! Never double **pero**; wrap **, no obstante,** in commas and write **sin embargo** and **por consiguiente** as two words!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "deahique",
+     "start": 510.888,
+     "end": 528.211,
+     "cap": "**Modo:** **[HL]** Inviolable rule: **de ahí que** ALWAYS takes **subjunctive**, even for a real fact! **«…de ahí que resulte imperativo legislar sobre la trazabilidad»**, **«…de ahí que las administraciones deban priorizar el riego eficiente»**, or past **hayan denunciado** / **se aprobara** — NEVER **«de ahí que es»**!",
+     "who": "modo"
+    },
+    {
+     "id": "noesque",
+     "start": 528.491,
+     "end": 545.045,
+     "cap": "**Modo:** **[HL]** Refute false causes with **no es que + SUBJUNTIVO, sino que + INDICATIVO**: **«No es que los jóvenes odien la vida rural, sino que faltan empleos cualificados y transporte público.»** Watch **carecer → carezcan** (**-cer → -zc-**), NEVER use **pero**, and mirror with **no porque + subj., sino porque + ind.**!",
+     "who": "modo"
+    },
+    {
+     "id": "nominal",
+     "start": 545.325,
+     "end": 562.797,
+     "cap": "**Registro:** **[HL]** Upgrade clauses via **nominalisation and hedging**! **«El éxodo juvenil conlleva el cierre progresivo del comercio local»**, **«Cabe matizar que… acentúa las asimetrías»**, and **«La falta de voluntad política perpetúa la inacción institucional»**!",
+     "who": "registro"
+    },
+    {
+     "id": "iopart3",
+     "start": 563.077,
+     "end": 578.416,
+     "cap": "**Sofía:** **[HL]** Dedicate one full **HL Paper 1** paragraph to a counter-argument and rebuttal. In **HL Individual Oral Part 3**, buy three natural seconds with: **«Es una cuestión compleja; si bien es cierto que…, conviene no olvidar que…»**!",
+     "who": "sofia"
+    },
+    {
+     "id": "tildes",
+     "start": 578.696,
+     "end": 589.619,
+     "cap": "**Profe Gil:** Final polish for SL and HL: guard every **tilde** on Theme 5 core words — **ecológico, hídrico, energía, deforestación, indígena, transición, mayoría, actuaría**!",
+     "who": "profe_gil"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 590.519,
+   "end": 683.989,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 592.319,
+     "end": 597.481,
+     "cap": "**Profe Gil:** Three Theme 5 memory hooks and six high-yield IB examiner traps — lock these in.",
+     "who": "profe_gil"
+    },
+    {
+     "id": "hooks",
+     "start": 597.761,
+     "end": 613.164,
+     "cap": "**Sofía:** One: **FACT = INDICATIVE · IF = SUBJUNCTIVE (F-I / I-S)**! Two: **Sin QUE → Nombre/Infinitivo · Con QUE → Verbo Conjugado**! Three **[HL]**: **C-R-E-S** — **Concedo → Refuto → Evidencio → Sintetizo**!",
+     "who": "sofia"
+    },
+    {
+     "id": "t1",
+     "start": 613.444,
+     "end": 625.604,
+     "cap": "**Modo:** Trap 1: assuming **aunque** ALWAYS takes subjunctive, OR writing **«pese a tenemos leyes»**! Facts take **indicative**, and bare **pese a / a pesar de** NEVER takes a conjugated verb!",
+     "who": "modo"
+    },
+    {
+     "id": "t2",
+     "start": 625.884,
+     "end": 633.863,
+     "cap": "**Modo:** Trap 2: spelling slips in advocacy subjunctives! Never write **«protega»**, **«garantize»**, or **«reducea»** — write **proteja**, **garantice**, **reduzca**, and **exija**!",
+     "who": "modo"
+    },
+    {
+     "id": "t3",
+     "start": 634.143,
+     "end": 646.089,
+     "cap": "**Registro:** Trap 3: false friends and **la gente**! **Preservativos** = condoms (**conservación**), **actualmente** = currently (**en realidad**), and **la gente** is **singular** while **las personas** is **plural**!",
+     "who": "registro"
+    },
+    {
+     "id": "t4",
+     "start": 646.369,
+     "end": 658.807,
+     "cap": "**Registro:** Trap 4: register drift and bloated Paper 2 quotes! Never use **tú** or emojis in a **propuesta** to **el alcalde** — and on Paper 2 True/False, copy ONLY the **exact minimal phrase**!",
+     "who": "registro"
+    },
+    {
+     "id": "t5",
+     "start": 659.087,
+     "end": 671.588,
+     "cap": "**Modo:** Trap 5 **[HL]**: writing **«de ahí que es»** OR swapping **sino que** for **pero**! **De ahí que** ALWAYS demands **subjunctive** (**sea / resulte**), and **no es que** pairs with **sino que + ind.**!",
+     "who": "modo"
+    },
+    {
+     "id": "t6",
+     "start": 671.868,
+     "end": 683.089,
+     "cap": "**Cultura:** Trap 6: generic IGCSE lists (**apagar las luces**) and missing **tildes**! Cite **Amazonia, Doñana, Costa Rica, Atacama, la España vaciada, Medellín,** and guard **ecológico, hídrico, indígena, mayoría, actuaría**!",
+     "who": "cultura"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 683.989,
+   "end": 834.64,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 685.789,
+     "end": 692.083,
+     "cap": "**Sofía:** Five rapid Theme 5 Compartir el planeta questions! Call out each answer before the timer closes.",
+     "who": "sofia"
+    },
+    {
+     "id": "q1",
+     "start": 692.363,
+     "end": 705.141,
+     "cap": "**Modo:** Question 1: Indicative or subjunctive? (1) **Aunque _____ (llover) menos cada año en el sur de España, se despilfarra agua.** (2) **Aunque el precio de los paneles solares _____ (aumentar) el próximo año, será rentable.**",
+     "who": "modo"
+    },
+    {
+     "id": "a1",
+     "start": 709.421,
+     "end": 717.272,
+     "cap": "**Modo:** (1) **llueve** (indicative — verified fact); (2) **aumente** (present subjunctive — hypothetical future)!",
+     "who": "modo"
+    },
+    {
+     "id": "q2",
+     "start": 717.552,
+     "end": 724.72,
+     "cap": "**Registro:** Question 2: Fix BOTH errors: **«Pese a tenemos sequía, debemos usar más preservativos para la naturaleza.»**",
+     "who": "registro"
+    },
+    {
+     "id": "a2",
+     "start": 729.0,
+     "end": 736.253,
+     "cap": "**Sofía:** **Pese a la sequía** (or **pese a que tenemos** — no verb after bare **pese a**) and **conservación** (NOT **preservativos**!)",
+     "who": "sofia"
+    },
+    {
+     "id": "q3",
+     "start": 736.533,
+     "end": 748.331,
+     "cap": "**Modo:** Question 3: Present subjunctive! (1) **Instamos al Estado a que _____ (proteger) a los defensores ambientales.** (2) **No existe ningún tratado comercial que _____ (poder) vulnerar derechos humanos.**",
+     "who": "modo"
+    },
+    {
+     "id": "a3",
+     "start": 752.611,
+     "end": 759.501,
+     "cap": "**Modo:** (1) **proteja** (**g → j** after advocacy verb); (2) **pueda** (subjunctive after negated antecedent)!",
+     "who": "modo"
+    },
+    {
+     "id": "q4",
+     "start": 759.781,
+     "end": 769.936,
+     "cap": "**Cultura:** Question 4: Which Chilean desert symbolises **moda rápida** waste, which Colombian city pioneered **urbanismo social**, and which Paper 1 text type pitches a plan to **el alcalde**?",
+     "who": "cultura"
+    },
+    {
+     "id": "a4",
+     "start": 774.216,
+     "end": 779.976,
+     "cap": "**Cultura:** **El desierto de Atacama**, **Medellín** (**Metrocable**), and **una propuesta** (formal **usted** with structured headings)!",
+     "who": "cultura"
+    },
+    {
+     "id": "q5",
+     "start": 780.256,
+     "end": 792.821,
+     "cap": "**Profe Gil:** Question 5 **[HL]**: Complete all three: **«No es que los consumidores _____ (carecer) de ética, sino que _____ (faltar) opciones asequibles; de ahí que _____ (resultar) imperativo legislar.»**",
+     "who": "profe_gil"
+    },
+    {
+     "id": "a5",
+     "start": 797.101,
+     "end": 805.549,
+     "cap": "**Profe Gil:** **carezcan** (subj. after **no es que**), **faltan** (ind. after **sino que**), and **resulte** (ALWAYS subj. after **de ahí que**)!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "outro",
+     "start": 805.829,
+     "end": 815.344,
+     "cap": "**Profe Gil:** Band 12 global citizenship! Open **Practise** for drills, flashcards, and AI-marked IB Spanish B Paper 1, Paper 2, and Individual Oral practice!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "sting1",
+     "start": 815.624,
+     "end": 826.056,
+     "cap": "**Registro:** Five out of five, Sofía! Formal **discurso** locked, **aunque** and **pese a** mastered, **C-R-E-S** counter-arguments sharp — **Band 12 Theme 5** certified!",
+     "who": "registro"
+    },
+    {
+     "id": "sting2",
+     "start": 826.336,
+     "end": 833.44,
+     "cap": "**Sofía:** Wait — I almost signed off **«¡Hasta luego, chicos — de ahí que es ecológico!»** Deleting fast — Theme 5 mastered!",
+     "who": "sofia"
+    }
+   ]
+  }
+ ],
+ "total": 834.64
+}

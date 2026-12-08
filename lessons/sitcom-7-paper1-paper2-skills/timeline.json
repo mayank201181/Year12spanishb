@@ -1,0 +1,514 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Paper 1 & Paper 2: Exam Craft!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 76.553,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 12.312,
+     "cap": "IB Spanish Seminar S1, Singapore. Episode 7 cracks **Paper 1 (Writing)** and **Paper 2 (Reading & Listening)** — **75%** of your IB Diploma Spanish B grade.",
+     "who": "narr"
+    },
+    {
+     "id": "sofia1",
+     "start": 12.572,
+     "end": 24.711,
+     "cap": "**Sofía:** Mock done, Profe Gil! I wrote **un diario personal** to persuade **la directora**, copied three lines on Reading to be safe, wrote **jueves dieciséis** on Listening, and skipped proofreading! Grade 7?",
+     "who": "sofia"
+    },
+    {
+     "id": "gil1",
+     "start": 24.971,
+     "end": 31.968,
+     "cap": "**Profe Gil:** Four classic exam-craft alarms, Sofía! Strong B2 Spanish learners drop a whole grade boundary on exam technique alone!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "registro1",
+     "start": 32.228,
+     "end": 43.172,
+     "cap": "**Registro:** A private **diario personal** cannot persuade a principal — capping **Criterion C** (Conceptual Understanding: audience, register, and text type) at **1–2 out of 6**! And over-long Reading lifts earn **0 marks**!",
+     "who": "registro"
+    },
+    {
+     "id": "modo1",
+     "start": 43.432,
+     "end": 54.099,
+     "cap": "**Modo:** On Listening, you stopped before **sin embargo** flipped Thursday to Friday! And your HL draft left **toman, seran,** and **muy grave** unedited!",
+     "who": "modo"
+    },
+    {
+     "id": "cultura1",
+     "start": 54.359,
+     "end": 64.556,
+     "cap": "**Cultura:** External assessment is **75%** of IB Spanish B: **Paper 1 (25%)**, **Paper 2 Reading (25%)**, and **Paper 2 Listening (25%)** — time to make exam craft automatic!",
+     "who": "cultura"
+    },
+    {
+     "id": "sofia2",
+     "start": 64.816,
+     "end": 69.573,
+     "cap": "**Sofía:** Keep the cameras rolling — rebuild my whole exam system before mock week starts!",
+     "who": "sofia"
+    },
+    {
+     "id": "title",
+     "start": 69.833,
+     "end": 74.953,
+     "cap": "**¡EN REGISTRO!** — Episode 7: Paper 1 & Paper 2: Exam Craft!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Paper 1: T-A-P-R & optimal text type",
+   "short": "7.1 Paper 1 T-A-P-R",
+   "card": true,
+   "start": 76.553,
+   "end": 188.056,
+   "lines": [
+    {
+     "id": "specs",
+     "start": 78.353,
+     "end": 97.66,
+     "cap": "**Profe Gil:** **Paper 1** is **25%** and **30 marks**: **Criterion A Language (12)**, **B Message (12)**, **C Conceptual Understanding (6)**. **SL:** **1h 15m**, **250–400w** (sweet spot **330–380**); **HL:** **1h 30m**, **450–600w** (sweet spot **510–570**).",
+     "who": "profe_gil"
+    },
+    {
+     "id": "tapr",
+     "start": 97.92,
+     "end": 109.781,
+     "cap": "**Registro:** Spend four minutes decoding **T-A-P-R**! **T**heme, **A**udience (informal **tú/vosotros** vs formal **usted**), **P**urpose (convencer, proponer, informar), and **R**egister — anchored to IB's five **A-C-P-M-V** pillars (Audience, Context, Purpose, Meaning, Variation)!",
+     "who": "registro"
+    },
+    {
+     "id": "traffic",
+     "start": 110.041,
+     "end": 127.705,
+     "cap": "**Registro:** Every prompt offers **3 text types**: 1 **Most Appropriate** (**5–6/6** on Criterion C), 1 **Acceptable** (**3–4/6**), 1 **Inappropriate** (**1–2/6**). Persuading **la directora** on cyberbullying? **Una propuesta formal** wins GREEN, **un artículo** is amber, **un diario personal** is RED!",
+     "who": "registro"
+    },
+    {
+     "id": "examples",
+     "start": 127.965,
+     "end": 142.365,
+     "cap": "**Sofía:** Let me test **T-A-P-R**! Sharing Costa Rica eco-volunteering tips online with young travellers? **Un blog** beats **un informe** and **una carta formal**! Protesting a library closure directly to **la alcaldesa**? **Una carta formal** in **usted**!",
+     "who": "sofia"
+    },
+    {
+     "id": "conventions",
+     "start": 142.625,
+     "end": 158.881,
+     "cap": "**Profe Gil:** Nail conventions! **Carta formal:** **Estimada Sra. Alcaldesa:** + **Atentamente,**. **Propuesta:** title, **Objetivo**, subheadings, **se recomienda que + subjuntivo**. **Artículo de opinión** has a signed byline, while **un editorial** uses institutional **nosotros** unsigned!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "budget",
+     "start": 159.141,
+     "end": 174.885,
+     "cap": "**Modo:** Budget blocks and time! **SL (75m, ~350w):** 7m plan, 60m draft across **4 blocks**, **8m proofread**. **HL (90m, ~540w):** 10m plan, 70m draft across **5 blocks** including a **counter-argument**, **10m proofread**!",
+     "who": "modo"
+    },
+    {
+     "id": "register",
+     "start": 175.145,
+     "end": 187.156,
+     "cap": "**Registro:** Never slip from **usted** into **tú** mid-letter — **«Estimado Sr. Director»** plus **«Espero tu respuesta»** wrecks Criterion C! And tick off EVERY prompt bullet so Criterion B stays uncapped.",
+     "who": "registro"
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Paper 2 Reading: M-I-N-I quotes & synonyms",
+   "short": "7.2 P2 Reading Quotes",
+   "card": true,
+   "start": 188.056,
+   "end": 277.005,
+   "lines": [
+    {
+     "id": "specs",
+     "start": 189.856,
+     "end": 203.339,
+     "cap": "**Profe Gil:** **Paper 2 Reading** lasts **1 hour**, carries **40 marks**, and is **25%** of your grade across **3 authentic Hispanic texts** from outlets like **El País, BBC Mundo, El Tiempo,** and **La Nación**. Pace **15m Text A, 20m Text B, 25m Text C**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "vfrule",
+     "start": 203.599,
+     "end": 220.516,
+     "cap": "**Registro:** Read **questions first** and scan chronologically — zero negative marking! On **Verdadero / Falso + Justificación**, earn **1 mark** ONLY when BOTH the box AND the **M-I-N-I** quote match: **M**inimal, **I**dentical verbatim Spanish, **N**o extra tail, **I**ntact proof!",
+     "who": "registro"
+    },
+    {
+     "id": "bikelane",
+     "start": 220.776,
+     "end": 238.227,
+     "cap": "**Sofía:** Bike-lanes check! Claim: residents distrust them for poor night lighting → **Verdadero**! Too short (sigue utilizando el coche) = **0m**; copying the whole 20 km sentence = **0m**! Exact quote: **«considera que las rutas carecen de iluminación nocturna y resultan peligrosas»** = **1 mark**!",
+     "who": "sofia"
+    },
+    {
+     "id": "teruel",
+     "start": 238.487,
+     "end": 253.889,
+     "cap": "**Cultura:** Check **La España vaciada** in Teruel and Soria! Claim: better rural clinics drew families → **Falso**! Drop sentence one on remote designers and lift ONLY: **«el cierre de consultorios médicos locales sigue frenando la llegada de familias con niños pequeños»**. Watch extreme words: **siempre, nunca, todos, únicamente**!",
+     "who": "cultura"
+    },
+    {
+     "id": "synonyms",
+     "start": 254.149,
+     "end": 267.291,
+     "cap": "**Modo:** On **synonym matching** (palabra equivalente), apply TWO locks! Lock 1: stay strictly inside the stated **line range**. Lock 2: **Part-of-Speech Lock** — infinitive **fomentar** matches infinitive **promover**; plural feminine **desigualdades** matches a plural noun!",
+     "who": "modo"
+    },
+    {
+     "id": "bogota",
+     "start": 267.551,
+     "end": 276.105,
+     "cap": "**Sofía:** In the Bogotá book-exchange passage, hunting an infinitive synonym for **«disminuir»** narrows the text straight to **reducir** or **replicar** — locking onto **reducir**!",
+     "who": "sofia"
+    }
+   ]
+  },
+  {
+   "id": "referents",
+   "title": "Paper 2 Reading: referents, cohesion & tone",
+   "short": "7.3 Referents & Tone",
+   "card": true,
+   "start": 277.005,
+   "end": 352.169,
+   "lines": [
+    {
+     "id": "radar",
+     "start": 278.805,
+     "end": 294.101,
+     "cap": "**Modo:** On **pronoun referents** (what pronouns like **lo, les, esta, cuyo, lo cual** point back to), NEVER blindly pick the nearest noun! Filter **Gender × Number × Clause Logic**: in **«La reforma educativa pretende reducir el abandono escolar, pero esta todavía genera debate»**, feminine **esta** skips masculine abandono and locks onto **la reforma educativa**!",
+     "who": "modo"
+    },
+    {
+     "id": "becas",
+     "start": 294.361,
+     "end": 310.489,
+     "cap": "**Sofía:** Same filter on **«Las becas de movilidad… un semestre en México, pero estas exigen un nivel intermedio»**! Feminine plural **estas** points straight back to **las becas de movilidad**! And neutral **lo, esto,** or **lo cual** summarises an **entire preceding clause**!",
+     "who": "sofia"
+    },
+    {
+     "id": "gapfill",
+     "start": 310.749,
+     "end": 322.76,
+     "cap": "**Registro:** On **gap-fill cohesion**, test three clues together: **meaning and logic** (contrast vs cause), **syntax and mood** (subjunctive trigger or noun phrase?), and **cohesive pointers** (**sin embargo, por consiguiente, dicho proyecto, ese cambio**)!",
+     "who": "registro"
+    },
+    {
+     "id": "tone",
+     "start": 323.02,
+     "end": 336.695,
+     "cap": "**Profe Gil:** On **Text C** and **HL inference**, separate **cited counter-arguments** (algunos afirman que…, aparentemente) from the **author's real stance** (no obstante…, resulta irónico que…). Spot **ironía**, **optimismo moderado**, and **escepticismo crítico**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "falsefriends",
+     "start": 336.955,
+     "end": 351.269,
+     "cap": "**Cultura:** Defuse five Paper 2 **false friends**! **Actualmente** = currently (NOT actually); **éxito** = success (NOT exit); **realizar** = carry out (NOT realise); **soportar** = endure (NOT support); **asistir a** = attend (NOT assist)!",
+     "who": "cultura"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "title": "Paper 2 Listening: pivots, traps & accents",
+   "short": "7.4 P2 Listening",
+   "card": true,
+   "start": 352.169,
+   "end": 469.795,
+   "lines": [
+    {
+     "id": "specs",
+     "start": 353.969,
+     "end": 374.087,
+     "cap": "**Profe Gil:** **Paper 2 Listening** carries **25 marks** (**25%** — Paper 2 = **65 marks / 50%** total), with **3 authentic tracks** played **twice**. Provisional FA2029 timing is **~45 min SL / ~45 min–1h HL** (confirmed Feb 2027), and minor spelling slips are tolerated if meaning is clear!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "twoplay",
+     "start": 374.347,
+     "end": 389.899,
+     "cap": "**Registro:** Master the **Two-Play Protocol**! Pre-read (**4 min** Track A, **2 min** Tracks B & C) to predict answer types and mark **antes / ahora** and speaker names. **Play 1:** listen full-turn with shadow-note arrows (**mar → mié**). **Play 2:** verify pivots and grammar-check gap-fills!",
+     "who": "registro"
+    },
+    {
+     "id": "waveform",
+     "start": 390.159,
+     "end": 405.22,
+     "cap": "**Modo:** Early facts are **BAIT** until the speaker passes a **self-correction pivot** (a phrase where they change their mind: **sin embargo, no obstante, en realidad, al final, más bien**)! Charity concert booked **jueves dieciséis** → **«sin embargo… en realidad, el viernes diecisiete»** → **viernes diecisiete**!",
+     "who": "modo"
+    },
+    {
+     "id": "numbers",
+     "start": 405.48,
+     "end": 421.928,
+     "cap": "**Sofía:** Shadow-notes crush multi-pivot numbers! Guadalajara urban garden: **40** forecast → **18** month one → **no obstante** → **35** today! Buenos Aires **fileteado porteño**: tourists think **2 hours / $20** → **en realidad**, free and **3 hours**!",
+     "who": "sofia"
+    },
+    {
+     "id": "mcqswap",
+     "start": 422.188,
+     "end": 436.78,
+     "cap": "**Profe Gil:** Watch **negated MCQs** (every choice may be spoken yet rejected: **«Muchos creen que el precio… pero me preocupa la calidad»**), **speaker swaps** (entrevistadora vs científico), and Track C **implied attitude**: **«sobre el papel suena estupendo, pero ya veremos…»** = **sceptical or ironic**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "accents",
+     "start": 437.04,
+     "end": 455.6,
+     "cap": "**Cultura:** Expect global voices! Spain uses **distinción** (th-sound on z, ce, ci) and **vosotros**; Latin America uses **seseo** (all /s/) and **ustedes**; Río de la Plata uses **sheísmo** (sh-sound on ll/y) and **voseo** (**vos sabés, vení**); Caribbean and coastal Chile soften final **-s**!",
+     "who": "cultura"
+    },
+    {
+     "id": "lexis",
+     "start": 455.86,
+     "end": 468.895,
+     "cap": "**Cultura:** Know regional pairs cold: Spain **ordenador, móvil, coche, zumo, piso, coger** ↔ LatAm **computadora, celular, carro / auto, jugo, departamento, tomar / agarrar**! Train weekly with **Radio Ambulante** and **RNE** at 1.0x speed!",
+     "who": "cultura"
+    }
+   ]
+  },
+  {
+   "id": "hlpolish",
+   "title": "[HL] Proofreading & Band 10–12 polish",
+   "short": "7.5 HL T-C-S-P-V",
+   "card": true,
+   "start": 469.795,
+   "end": 568.323,
+   "lines": [
+    {
+     "id": "hlzone",
+     "start": 471.595,
+     "end": 485.739,
+     "cap": "**Profe Gil:** **[HL]** On **HL Paper 1 (450–600 words, 1h 30m)**, 680 bloated words leaves zero editing time — crisp **510–570 words** wins! Look at Sofía's 45-word draft: **6 slips** hide inside (**toman → tomen**, **seran → serán**, **grave → graves**, **Ademas → Además**, **economia → economía**, **mas → más**)!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "tcspv",
+     "start": 485.999,
+     "end": 504.836,
+     "cap": "**Registro:** **[HL]** General re-reading auto-corrects slips! Run five 1-minute **T-C-S-P-V** scans: **T**ildes (será, habló, educación, más/mas, sí/si, aún/aun), **C**oncordancia (masculine Greek **-ma**: **el problema complejo, el sistema educativo**), **S**ubjuntivo (pen on every **que**!), **P**or/Para & Register, **V**ariedad C1!",
+     "who": "registro"
+    },
+    {
+     "id": "worked",
+     "start": 505.096,
+     "end": 519.965,
+     "cap": "**Modo:** **[HL]** Watch **T-C-S-P-V** fix four slips in one sentence: **«el sistema educativa»** → **educativo**; **«no creo que responde»** → **responda**; **«mas recursos»** → **más**; **«por formar»** → **para formar**! And **de ahí que** ALWAYS demands **subjunctive** (**de ahí que deban**, NEVER deben)!",
+     "who": "modo"
+    },
+    {
+     "id": "calques",
+     "start": 520.225,
+     "end": 534.86,
+     "cap": "**Sofía:** **[HL]** Minute 5 cuts B1 repetitions (**muy, bueno, malo, hacer, cosa**) and **calques** (word-for-word English translations)! Say **tomar una decisión** (not hacer), **prestar atención** (not pagar), **darse cuenta de** (not realizar), **apoyar** (not soportar), and **con el fin de** (not en orden de)!",
+     "who": "sofia"
+    },
+    {
+     "id": "bands",
+     "start": 535.12,
+     "end": 552.251,
+     "cap": "**Profe Gil:** **[HL]** **Band 7–9** stays clear yet one-sided. **Band 10–12** delivers **controlled sophistication**: 3–4 accurate C1 tools (**past subjunctive, cuyo/a, lo cual**, **nominalisation** — turning verbs into formal nouns — and **passive se**) plus a balanced **counter-argument**, beating 10 forced rare words!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "aiupgrade",
+     "start": 552.511,
+     "end": 567.423,
+     "cap": "**Cultura:** **[HL]** Upgrade Band 8 AI prose (tienen miedo… va a quitar trabajos, pero ayuda mucho en los hospitales) → **«Si bien es cierto que existe una inquietud creciente… para desplazar determinados empleos, no obstante… puede suponer un avance decisivo en el ámbito sanitario.»**",
+     "who": "cultura"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 568.323,
+   "end": 663.509,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 570.123,
+     "end": 576.117,
+     "cap": "**Profe Gil:** Four exam-craft memory hooks and six high-yield Paper 1 and Paper 2 examiner traps — lock these in.",
+     "who": "profe_gil"
+    },
+    {
+     "id": "hooks",
+     "start": 576.377,
+     "end": 591.929,
+     "cap": "**Sofía:** **T-A-P-R** decodes Paper 1! **A-C-P-M-V** drives Criterion C! **M-I-N-I** trims Reading quotes! And **[HL] T-C-S-P-V** sweeps **Tildes, Concordancia, Subjuntivo, Por/Para,** and **Variedad C1**!",
+     "who": "sofia"
+    },
+    {
+     "id": "t1",
+     "start": 592.189,
+     "end": 603.795,
+     "cap": "**Registro:** Trap 1: thinking any Paper 1 text type scores 6/6, or mixing **tú** and **usted**! Only the **Most Appropriate** option unlocks **5–6/6** — stay 100% register-locked!",
+     "who": "registro"
+    },
+    {
+     "id": "t2",
+     "start": 604.055,
+     "end": 613.484,
+     "cap": "**Profe Gil:** Trap 2: copying an entire Reading paragraph or paraphrasing on **Verdadero/Falso + Justificación**! Over-long lifts forfeit the mark — copy ONLY the **exact minimal verbatim Spanish clause**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "t3",
+     "start": 613.744,
+     "end": 624.304,
+     "cap": "**Modo:** Trap 3: grabbing the nearest noun for a referent, or the wrong part of speech for a synonym! Filter **Gender × Number × Clause Logic**, and lock **verb ↔ verb** inside the line range!",
+     "who": "modo"
+    },
+    {
+     "id": "t4",
+     "start": 624.564,
+     "end": 635.231,
+     "cap": "**Modo:** Trap 4: writing the first date or number on Listening and stopping early! Listen past **sin embargo, no obstante, en realidad,** and **al final**!",
+     "who": "modo"
+    },
+    {
+     "id": "t5",
+     "start": 635.491,
+     "end": 646.413,
+     "cap": "**Cultura:** Trap 5: Paper 2 false friends (**actualmente, éxito, realizar, soportar, asistir a**) and leaving boxes blank! There is **no negative marking** — answer every item!",
+     "who": "cultura"
+    },
+    {
+     "id": "t6",
+     "start": 646.673,
+     "end": 662.609,
+     "cap": "**Sofía:** Trap 6 **[HL]**: writing 680 words without **T-C-S-P-V**, using English calques (hacer una decisión), or pairing **de ahí que** with indicative! Hit **510–570 words** and put **subjunctive** after **de ahí que**!",
+     "who": "sofia"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 663.509,
+   "end": 826.977,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 665.309,
+     "end": 671.539,
+     "cap": "**Sofía:** Five rapid Paper 1 and Paper 2 questions! Say each answer out loud before the timer closes.",
+     "who": "sofia"
+    },
+    {
+     "id": "q1",
+     "start": 671.799,
+     "end": 686.22,
+     "cap": "**Registro:** Q1: Protesting a library closure to **la alcaldesa** (**folleto / carta formal / diario**): which is **Most Appropriate**, and what caps **Criterion C** for the **Inappropriate** pick?",
+     "who": "registro"
+    },
+    {
+     "id": "a1",
+     "start": 690.48,
+     "end": 698.096,
+     "cap": "**Registro:** **Una carta formal** (formal **usted**, **Estimada Sra. Alcaldesa:**); an **Inappropriate** pick caps **Criterion C at 1–2 / 6**!",
+     "who": "registro"
+    },
+    {
+     "id": "q2",
+     "start": 698.356,
+     "end": 709.577,
+     "cap": "**Profe Gil:** Q2: On Paper 2 **V/F + Justificación**, you tick the right box but copy an entire 3-line sentence with unrelated facts. How many marks — and what is **M-I-N-I**?",
+     "who": "profe_gil"
+    },
+    {
+     "id": "a2",
+     "start": 713.837,
+     "end": 723.992,
+     "cap": "**Sofía:** **0 marks!** **M-I-N-I**: **M**inimal, **I**dentical verbatim Spanish, **N**o extra tail, **I**ntact proving clause!",
+     "who": "sofia"
+    },
+    {
+     "id": "q3",
+     "start": 724.252,
+     "end": 735.153,
+     "cap": "**Modo:** Q3: In **«La reforma educativa pretende reducir el abandono escolar, pero esta genera debate»**, what is **esta** — and what does neutral **lo cual** refer to?",
+     "who": "modo"
+    },
+    {
+     "id": "a3",
+     "start": 739.413,
+     "end": 748.821,
+     "cap": "**Modo:** **La reforma educativa** (fem. sg. skips masculine abandono); neutral **lo / lo cual** = an **entire preceding clause**!",
+     "who": "modo"
+    },
+    {
+     "id": "q4",
+     "start": 749.081,
+     "end": 762.201,
+     "cap": "**Cultura:** Q4: Podcast forecast **40** volunteers, got **18** month one, **«no obstante, hoy colaboran 35»**. Today's answer — and Spain's words for **celular** & **computadora**?",
+     "who": "cultura"
+    },
+    {
+     "id": "a4",
+     "start": 766.461,
+     "end": 773.907,
+     "cap": "**Cultura:** **35** (after **no obstante**!); in Spain, **celular = el móvil** and **computadora = el ordenador**!",
+     "who": "cultura"
+    },
+    {
+     "id": "q5",
+     "start": 774.167,
+     "end": 783.191,
+     "cap": "**Profe Gil:** Q5 **[HL]**: Fix BOTH errors with **T-C-S-P-V**: **«El sistema educativa falla; de ahí que los colegios deben reformarlo.»**",
+     "who": "profe_gil"
+    },
+    {
+     "id": "a5",
+     "start": 787.451,
+     "end": 796.453,
+     "cap": "**Sofía:** **educativo** (**el sistema** is masculine Greek **-ma**!) and **deban** (**de ahí que** ALWAYS takes **subjunctive**!)!",
+     "who": "sofia"
+    },
+    {
+     "id": "outro",
+     "start": 796.713,
+     "end": 804.393,
+     "cap": "**Profe Gil:** Surgical exam craft! Open **Practise** for drills, flashcards, and AI-marked IB Spanish B Paper 1 and Paper 2 practice!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "sting1",
+     "start": 804.653,
+     "end": 816.493,
+     "cap": "**Registro:** Five out of five, Sofía! **Propuesta formal** chosen, **M-I-N-I** quotes trimmed, **sin embargo** caught, **T-C-S-P-V** clean — **75% External Exam Ready**!",
+     "who": "registro"
+    },
+    {
+     "id": "sting2",
+     "start": 816.753,
+     "end": 825.777,
+     "cap": "**Sofía:** Wait — I almost signed my **propuesta** «Querido diario» and copied four lines on Reading! Trimming fast — see you in Episode 8 for **[HL] Literature**!",
+     "who": "sofia"
+    }
+   ]
+  }
+ ],
+ "total": 826.977
+}

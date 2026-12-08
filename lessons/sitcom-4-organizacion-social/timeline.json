@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "¡De Usted, Señor Alcalde!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 76.004,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 11.352,
+     "cap": "IB Spanish Seminar S1, Singapore. Episode 4 unlocks **Theme 4: Organización social** — community, work, justice, and HL proposals.",
+     "who": "narr"
+    },
+    {
+     "id": "sofia1",
+     "start": 11.632,
+     "end": 22.853,
+     "cap": "**Sofía:** Mark my formal letter, Profe Gil! **«Hola alcalde, te escribo para aplicar para dinero. Si tendría presupuesto, construiría un centro, ¡y de ahí que es urgente!»** Band 12?",
+     "who": "sofia"
+    },
+    {
+     "id": "gil1",
+     "start": 23.133,
+     "end": 31.859,
+     "cap": "**Profe Gil:** Four Theme 4 alarms in ten seconds — broken **usted** register, an Anglicism, a forbidden **si**-clause, and indicative after **de ahí que**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "reg1",
+     "start": 32.139,
+     "end": 43.701,
+     "cap": "**Registro:** Never use **tú** or a comma with a Mayor! Flip ALL five layers to **usted**: **«Estimado Sr. Alcalde:»**, **le escribo**, **su apoyo**, **venga**, **«Atentamente,»**!",
+     "who": "registro"
+    },
+    {
+     "id": "modo1",
+     "start": 43.981,
+     "end": 55.395,
+     "cap": "**Modo:** NEVER put conditional (**tendría**) or present subjunctive (**tenga**) after **si**! Write **«Si tuviera presupuesto, construiría…»** — and **[HL]** **de ahí que** demands **sea**!",
+     "who": "modo"
+    },
+    {
+     "id": "cult1",
+     "start": 55.675,
+     "end": 64.293,
+     "cap": "**Cultura:** Drop **aplicar para** — use **solicitar**! Theme 4 builds real debates on **TECHO**, **FP Dual**, **Plan Ceibal**, and **Medellín's urbanismo social**!",
+     "who": "cultura"
+    },
+    {
+     "id": "sofia2",
+     "start": 64.573,
+     "end": 69.672,
+     "cap": "**Sofía:** Hold the red stamp! Give me ten minutes to rebuild this before the Mayor opens his inbox!",
+     "who": "sofia"
+    },
+    {
+     "id": "title",
+     "start": 69.952,
+     "end": 74.304,
+     "cap": "**¡EN REGISTRO!** — Episode 4: ¡De Usted, Señor Alcalde!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "comunidad",
+   "title": "4.1 Comunidad, voluntariado y usted",
+   "short": "4.1 Comunidad",
+   "card": true,
+   "start": 76.004,
+   "end": 193.451,
+   "lines": [
+    {
+     "id": "scope",
+     "start": 77.804,
+     "end": 89.153,
+     "cap": "**Profe Gil:** Theme 4 **Organización social** moves past school uniforms into six real arenas: **relaciones sociales**, **comunidad**, **compromiso social**, **educación**, **el mundo laboral**, and **ley y orden**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "ong",
+     "start": 89.433,
+     "end": 107.204,
+     "cap": "**Cultura:** Cohesion rests on **el tejido asociativo**, **centros cívicos**, and **ONG** like **Cruz Roja**, **Cáritas**, and **TECHO** (Chile **1997** → **18** countries). Tackle **la soledad no deseada** via **convivencia intergeneracional**, and contrast **solidaridad** against top-down **asistencialismo**!",
+     "who": "cultura"
+    },
+    {
+     "id": "cascade",
+     "start": 107.484,
+     "end": 124.401,
+     "cap": "**Registro:** Switching **tú → usted** is systemic! Audit five layers with **S-P-V-I-C**: **S**aludo with colon (**Estimado Sr. Alcalde:**), **P**ronombres (**le/se/su**), **V**erbos (3rd sing.), **I**mperativos (**apoye**), **C**ierre (**Atentamente,**)! One slip costs **Criterion C**!",
+     "who": "registro"
+    },
+    {
+     "id": "imp",
+     "start": 124.681,
+     "end": 143.113,
+     "cap": "**Modo:** Formal **usted** imperatives ALWAYS take **present subjunctive 3rd sing.**, flipping endings (**-ar → -e**, **-er/-ir → -a**): **apoye, lea, escriba, ponga, venga, sea**! Pronouns attach to affirmatives (**díganos**) and precede negatives (**no dude**); guard **busque, entregue, organice**!",
+     "who": "modo"
+    },
+    {
+     "id": "gomez",
+     "start": 143.393,
+     "end": 160.417,
+     "cap": "**Sofía:** Worked outreach to NGO **Directora Gómez**! **«Te escribo para pedirte tu colaboración. Ven… y comparte…»** flips to **«Le escribo para pedirle su colaboración. Venga… y comparta su experiencia»** — and **no dudes** becomes **no dude**!",
+     "who": "sofia"
+    },
+    {
+     "id": "region",
+     "start": 160.697,
+     "end": 176.313,
+     "cap": "**Cultura:** Know regional norms! In **Spain**, informal plural is **vosotros** and formal plural is **ustedes**; in **Latin America**, **ustedes** serves BOTH. In **Colombia** and **Costa Rica**, **ustedeo de confianza** even uses **usted** warmly — sustain ONE norm!",
+     "who": "cultura"
+    },
+    {
+     "id": "folleto",
+     "start": 176.593,
+     "end": 192.551,
+     "cap": "**Registro:** Paper 1 check! Mobilizing all-age residents for a weekend food and recycling drive: cut private **diario personal** and analytical **informe** → choose **folleto** with practical details and inclusive **«¡Construyamos juntos un barrio más solidario!»**",
+     "who": "registro"
+    }
+   ]
+  },
+  {
+   "id": "trabajo",
+   "title": "4.2 Educación y el mundo laboral",
+   "short": "4.2 Mundo laboral",
+   "card": true,
+   "start": 193.451,
+   "end": 307.505,
+   "lines": [
+    {
+     "id": "friends",
+     "start": 195.251,
+     "end": 212.744,
+     "cap": "**Sofía:** Fix **4 false friends**: **el colegio** = school (finish **bachillerato** or **FP**); **aplicar para** → **solicitar** (**postularse**); **realizarse** → **darse cuenta de que**; use **el paro juvenil** / **desempleo juvenil** — and **carrera** = degree (NOT **trayectoria profesional**)!",
+     "who": "sofia"
+    },
+    {
+     "id": "pathways",
+     "start": 213.024,
+     "end": 233.867,
+     "cap": "**Cultura:** After **ESO / Secundaria**, two routes open! **Bachillerato** leads via **PAU / EBAU**, **PAES**, or **Saber 11** to **universidad** (tuition-free **UNAM**, **UBA**, plus **becas**). **FP Dual** — expanded by Spain's **2022 Law** past **1 million** students — blends classes with paid **prácticas remuneradas**!",
+     "who": "cultura"
+    },
+    {
+     "id": "mercado",
+     "start": 234.147,
+     "end": 245.645,
+     "cap": "**Profe Gil:** Master four B2–C1 labour challenges: **tasas de paro juvenil** (youth unemployment), **la sobrecualificación** (overqualification), **la precariedad laboral** (**contratos temporales**), and **la fuga de cerebros** (brain drain)!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "tele",
+     "start": 245.925,
+     "end": 261.072,
+     "cap": "**Cultura:** Weigh work evenly! **El teletrabajo** supports **conciliación laboral y familiar** and rural **España vaciada**, yet raises **derecho a la desconexión digital** and isolation — alongside **brecha salarial**, **techo de cristal**, **jornada de cuatro días**, and **automatización**!",
+     "who": "cultura"
+    },
+    {
+     "id": "informe",
+     "start": 261.352,
+     "end": 276.669,
+     "cap": "**Registro:** Text Type 1: an **informe** uses objective impersonal Spanish (**se constata que, cabe señalar que, se recomienda**) and numbered sections — ZERO **creo que**! Upgrade IGCSE prose to **«Según los datos analizados, se constata… Por consiguiente, se recomienda impulsar la FP Dual.»**",
+     "who": "registro"
+    },
+    {
+     "id": "carta",
+     "start": 276.949,
+     "end": 292.651,
+     "cap": "**Sofía:** Text Type 2: **Carta de presentación** for sustainable architecture **prácticas** in **Barcelona**! Open with **«Estimada Sra. Directora de Recursos Humanos: Me dirijo a usted con el propósito de solicitar…»**, link IB **competencias**, and close requesting an **entrevista**!",
+     "who": "sofia"
+    },
+    {
+     "id": "prep",
+     "start": 292.931,
+     "end": 306.605,
+     "cap": "**Profe Gil:** Guard noun genders and prepositions! **El currículo, la beca, la huelga, la brecha salarial, el sueldo** — plus **solicitar** (NO **para**!), **darse cuenta DE que**, **acceder A**, and **conciliar la vida laboral CON la familiar**!",
+     "who": "profe_gil"
+    }
+   ]
+  },
+  {
+   "id": "leyorden",
+   "title": "4.3 Ley, orden y ciudadanía",
+   "short": "4.3 Ley y Orden",
+   "card": true,
+   "start": 307.505,
+   "end": 390.965,
+   "lines": [
+    {
+     "id": "justice",
+     "start": 309.305,
+     "end": 322.532,
+     "cap": "**Profe Gil:** Democracies balance **el estado de derecho** (rule of law), **la seguridad ciudadana**, and active citizenship — debating **el castigo punitivo** versus **la justicia restaurativa y la reinserción social** (**trabajos en beneficio de la comunidad**) to cut **la reincidencia**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "civic",
+     "start": 322.812,
+     "end": 338.023,
+     "cap": "**Cultura:** Youth participation goes beyond 18! **Argentina** and **Ecuador** grant optional **voto joven** at **16**! **Presupuestos participativos** (**Decide Madrid**, Peru, Chile), **consejos de la juventud**, and **manifestaciones pacíficas** balance **libertad de expresión** against **discursos de odio**!",
+     "who": "cultura"
+    },
+    {
+     "id": "lexis",
+     "start": 338.303,
+     "end": 349.46,
+     "cap": "**Registro:** Separate three legal cousins! **La ley** = a specific statute; **el derecho** = a legal right or field of law; **la justicia** = the justice system or fairness!",
+     "who": "registro"
+    },
+    {
+     "id": "reading",
+     "start": 349.74,
+     "end": 366.871,
+     "cap": "**Profe Gil:** **Paper 2 Reading** minimal quote! Criminologists stress that prison vocational education cuts **la reincidencia** by **40%**. Claim: Criminologists back harsher prison sentences. Verdict: **False** — copy ONLY that exact minimal Spanish clause!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "concess",
+     "start": 367.151,
+     "end": 380.975,
+     "cap": "**Modo:** Watch **concessive traps** (**aunque, si bien, a pesar de que**)! **Aunque + indicativo** (**«Aunque muchos ciudadanos reclaman…»**) states a **known fact** (even though they DO), while **aunque + subjuntivo** signals a **hypothetical** even if!",
+     "who": "modo"
+    },
+    {
+     "id": "bridge",
+     "start": 381.255,
+     "end": 390.065,
+     "cap": "**Sofía:** Every civic reform asks what happens if we act, what would happen if we reformed, and what would have happened earlier — hit Modo's **si-clause engine**!",
+     "who": "sofia"
+    }
+   ]
+  },
+  {
+   "id": "siclause",
+   "title": "4.3 Oraciones condicionales con «si»",
+   "short": "4.3 Si-Clauses",
+   "card": true,
+   "start": 390.965,
+   "end": 496.508,
+   "lines": [
+    {
+     "id": "engine",
+     "start": 392.765,
+     "end": 410.728,
+     "cap": "**Modo:** Master all **3 si-clause types**! **Tipo 1** (likely): **Si + presente ind. → futuro / presente / imperativo**. **Tipo 2** (hypothetical): **Si + imperfecto subj. (-ra/-se) → condicional (-ía)**. **Tipo 3 [HL]** (past): **Si + pluscuamperfecto subj. → condicional compuesto**!",
+     "who": "modo"
+    },
+    {
+     "id": "forbid",
+     "start": 411.008,
+     "end": 424.107,
+     "cap": "**Modo:** GOLDEN PROHIBITION! NEVER place **present subjunctive** (✗ **si tenga**, ✗ **si apruebe**) or **conditional** (✗ **si tendría**, ✗ **si habrían**) directly after **si**! Lock in **SI-RA → Í-A**!",
+     "who": "modo"
+    },
+    {
+     "id": "forms",
+     "start": 424.387,
+     "end": 441.24,
+     "cap": "**Profe Gil:** Build **imperfecto de subjuntivo** from **ellos preterite** (**tuvieron → tuvieran, hicieron → hiciera, invirtieron → invirtiera**): drop **-ron**, add **-ra/-se** and accent **nosotros** (**tuviéramos**)! **Condicional** adds accented **-ía** to infinitive or irregular stem (**tendr-, podr-, har-, habr-**)!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "transform",
+     "start": 441.52,
+     "end": 456.603,
+     "cap": "**Sofía:** One reform across 3 types! **Tipo 1:** **«Si el gobierno invierte…, bajará la reincidencia.»** **Tipo 2:** **«Si invirtiera…, bajaría…»** **Tipo 3:** **«Si hubiera invertido…, habría bajado…»** Zero **invierta** or **invertiría** after **si**!",
+     "who": "sofia"
+    },
+    {
+     "id": "yourturn",
+     "start": 456.883,
+     "end": 470.685,
+     "cap": "**Sofía:** Quick check: **«Si los municipios tuvieran / tuviesen más presupuestos participativos, los jóvenes confiarían más…»** Plus **Oración Mixta**: **«Si hubieran aprobado la ley, hoy tendríamos menos desigualdad.»**",
+     "who": "sofia"
+    },
+    {
+     "id": "flair",
+     "start": 470.965,
+     "end": 483.808,
+     "cap": "**Modo:** Clause order is flexible — **«Bajaría la reincidencia si se invirtiera más»** keeps the exact same rules! Add C1 flair with **como si + imperfecto subj.**: **«Actúan como si el problema no existiera.»**",
+     "who": "modo"
+    },
+    {
+     "id": "io",
+     "start": 484.088,
+     "end": 495.608,
+     "cap": "**Profe Gil:** IO superpower! Hear **«¿Qué harías tú si fueras ministro/a de Educación?»** → mirror Type 2 instantly: **«Si yo fuera…, promovería…»** — and plant Type 2 + Type 3 **si**-clauses in every persuasive Paper 1!",
+     "who": "profe_gil"
+    }
+   ]
+  },
+  {
+   "id": "propuestahl",
+   "title": "4.4 [HL] Desigualdad y propuesta formal",
+   "short": "4.4 [HL] Propuesta",
+   "card": true,
+   "start": 496.508,
+   "end": 618.989,
+   "lines": [
+    {
+     "id": "lexhl",
+     "start": 498.308,
+     "end": 515.78,
+     "cap": "**Profe Gil:** **[HL] (450–600w)!** Analyse mobility with C1 lexicon: **el ascensor social**, **la desigualdad estructural**, **el capital cultural**, **la meritocracia**, **la emancipación juvenil tardía** (past **30** in Spain amid **alquileres desorbitados**), and **la economía sumergida** (**40–50%** in parts of Latin America)!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "models",
+     "start": 516.06,
+     "end": 533.105,
+     "cap": "**Cultura:** **[HL]** Cite two real models! **Uruguay's Plan Ceibal (2007)** gave every public primary and secondary student a free laptop or tablet and internet, narrowing the **brecha digital**. **Medellín's «urbanismo social»** linked hillside **comunas** via **Metrocable** and **Parques Biblioteca**!",
+     "who": "cultura"
+    },
+    {
+     "id": "edmvc",
+     "start": 533.385,
+     "end": 554.868,
+     "cap": "**Registro:** **[HL]** Build every 450–600w **propuesta** with **E-D-M-V-C**! **E**ncabezado (~40w), **D**iagnóstico (~110w), **M**edidas numeradas (~220w, **condicional de cortesía**), **V**iabilidad y contraargumento (~110w), **C**ierre (~50w). Pace 90m: **10m** plan → **65m** draft → **15m** sweep + nominalisation!",
+     "who": "registro"
+    },
+    {
+     "id": "dehaber",
+     "start": 555.148,
+     "end": 570.892,
+     "cap": "**Modo:** **[HL]** Condense Type 3 critiques with **De haber(se) + participio → condicional compuesto**! **«De haber regulado los alquileres…, habrían podido permanecer…»** Guard irregular participles: **abierto, cubierto, dicho, escrito, hecho, muerto, puesto, resuelto, roto, vuelto** (**habría resuelto**)!",
+     "who": "modo"
+    },
+    {
+     "id": "upgrade",
+     "start": 571.172,
+     "end": 585.807,
+     "cap": "**Sofía:** **[HL]** Worked rural-equity upgrade! **«De haberse proporcionado equipos informáticos subvencionados a las zonas rurales desfavorecidas en 2018, se habría frenado el abandono escolar temprano. De ahí que resulte imprescindible aprobar un plan de equidad digital.»**",
+     "who": "sofia"
+    },
+    {
+     "id": "counter",
+     "start": 586.087,
+     "end": 603.644,
+     "cap": "**Registro:** **[HL]** Never rant one-sidedly! On subsidized youth transport: (1) Concede (**Si bien es cierto que supondría un desembolso inicial…**), (2) Pivot (**no obstante, estimularía el acceso a la formación…**), (3) Urge (**instamos al consistorio a que valore un programa piloto**).",
+     "who": "registro"
+    },
+    {
+     "id": "deahi",
+     "start": 603.924,
+     "end": 618.089,
+     "cap": "**Modo:** **[HL]** **De ahí que** ALWAYS demands **subjunctive** (**sea / resulte / convenga**), NEVER indicative (✗ **de ahí que es**)! Upgrade Band 7 to Band 11–12: **«Habida cuenta de que el ascensor social se ha ralentizado…, instamos al Ministerio a que refuerce las becas salario.»**",
+     "who": "modo"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 618.989,
+   "end": 701.879,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 620.789,
+     "end": 625.931,
+     "cap": "**Profe Gil:** Three Theme 4 memory hooks and six high-yield IB examiner traps — lock these in.",
+     "who": "profe_gil"
+    },
+    {
+     "id": "hooks",
+     "start": 626.211,
+     "end": 638.051,
+     "cap": "**Sofía:** **S-P-V-I-C** for the 60-second **usted** sweep! **SI-RA → Í-A** for Type 2 **si**-clauses! And **[HL] E-D-M-V-C** for every 450–600w **propuesta**!",
+     "who": "sofia"
+    },
+    {
+     "id": "t1",
+     "start": 638.331,
+     "end": 647.461,
+     "cap": "**Registro:** Trap 1: slipping from **usted** into **tú** by paragraph 3 (**«Estimado Sr. Director: Te escribo…»** ✗ → **«Le escribo… su ayuda»** ✓) OR using a comma instead of a **colon (:)**!",
+     "who": "registro"
+    },
+    {
+     "id": "t2",
+     "start": 647.741,
+     "end": 658.067,
+     "cap": "**Modo:** Trap 2: putting **conditional** (✗ **si tendría**, ✗ **si habrían**) or **present subjunctive** (✗ **si apruebe**) after **si** — match Type 1 indicative, Type 2 **-ra/-se**, Type 3 **hubiera**!",
+     "who": "modo"
+    },
+    {
+     "id": "t3",
+     "start": 658.347,
+     "end": 669.056,
+     "cap": "**Profe Gil:** Trap 3: Anglicisms and legal mix-ups — **solicitar** (not **aplicar para**), **darse cuenta de** (not **realizarse**), **trayectoria profesional** (not **carrera**), and separate **ley**, **derecho**, **justicia**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "t4",
+     "start": 669.336,
+     "end": 682.157,
+     "cap": "**Registro:** Trap 4: choosing an analytical **informe** to persuade citizens publicly (pick **folleto**, **artículo**, or **discurso**!), OR dropping accents on **tuviéramos** and **mejoraría**!",
+     "who": "registro"
+    },
+    {
+     "id": "t5",
+     "start": 682.437,
+     "end": 691.376,
+     "cap": "**Cultura:** Trap 5: bloated 3-line Paper 2 Reading quotes — copy ONLY the minimal exact Spanish proof, and watch concessive traps (**aunque, si bien, a pesar de que**)!",
+     "who": "cultura"
+    },
+    {
+     "id": "t6",
+     "start": 691.656,
+     "end": 700.979,
+     "cap": "**Sofía:** Trap 6 **[HL]**: one-sided rants with zero counter-argument (**Si bien es cierto que…, no obstante…**), OR indicative **«de ahí que es»** instead of subjunctive **«de ahí que sea»**!",
+     "who": "sofia"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 701.879,
+   "end": 842.46,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 703.679,
+     "end": 709.012,
+     "cap": "**Sofía:** Five rapid Theme 4 questions! Say each answer out loud before the timer closes.",
+     "who": "sofia"
+    },
+    {
+     "id": "q1",
+     "start": 709.292,
+     "end": 719.788,
+     "cap": "**Registro:** Q1: Fix ALL THREE **usted** errors: **«Estimado Sr. Alcalde, te escribo hoy. No dudes en venir.»**",
+     "who": "registro"
+    },
+    {
+     "id": "a1",
+     "start": 724.068,
+     "end": 729.167,
+     "cap": "**Sofía:** Colon **:** (**Estimado Sr. Alcalde:**), **le escribo**, and formal negative imperative **no dude**!",
+     "who": "sofia"
+    },
+    {
+     "id": "q2",
+     "start": 729.447,
+     "end": 736.679,
+     "cap": "**Profe Gil:** Q2: Replace **aplicar para**, **me realicé**, and **el desempleo de jóvenes** with authentic IB Spanish!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "a2",
+     "start": 740.959,
+     "end": 746.143,
+     "cap": "**Profe Gil:** **Solicitar** (or **postularse**), **me di cuenta de que**, and **el paro juvenil** / **el desempleo juvenil**!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "q3",
+     "start": 746.423,
+     "end": 757.175,
+     "cap": "**Modo:** Q3: Complete with **tener**: **«Si los municipios _____ más presupuestos participativos, los jóvenes confiarían más.»** Plus TWO forbidden tenses after **si**!",
+     "who": "modo"
+    },
+    {
+     "id": "a3",
+     "start": 761.455,
+     "end": 767.449,
+     "cap": "**Modo:** **Tuvieran** (or **tuviesen**), and NEVER **present subjunctive** or **conditional** after **si**!",
+     "who": "modo"
+    },
+    {
+     "id": "q4",
+     "start": 767.729,
+     "end": 778.012,
+     "cap": "**Cultura:** Q4: Name the youth NGO building housing across **18** Latin American countries, AND Uruguay's **2007** programme closing the **brecha digital**!",
+     "who": "cultura"
+    },
+    {
+     "id": "a4",
+     "start": 782.292,
+     "end": 786.815,
+     "cap": "**Cultura:** **TECHO** (founded 1997 as **Un Techo para Chile**) and **Plan Ceibal**!",
+     "who": "cultura"
+    },
+    {
+     "id": "q5",
+     "start": 787.095,
+     "end": 797.207,
+     "cap": "**Modo:** Q5 **[HL]**: Complete BOTH: (1) **«De haber dialogado…, el ministerio _____ (resolver) el conflicto.»** (2) **«…de ahí que _____ (resultar) imprescindible.»**",
+     "who": "modo"
+    },
+    {
+     "id": "a5",
+     "start": 801.487,
+     "end": 810.063,
+     "cap": "**Profe Gil:** (1) **Habría resuelto** (**condicional compuesto** + irregular participle); (2) **resulte** (**de ahí que** ALWAYS takes subjunctive)!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "outro",
+     "start": 810.343,
+     "end": 818.343,
+     "cap": "**Profe Gil:** ¡En registro! Open **Practise** for drills, flashcards, and AI-marked IB Paper 1, Paper 2, and Individual Oral practice!",
+     "who": "profe_gil"
+    },
+    {
+     "id": "sting1",
+     "start": 818.623,
+     "end": 831.572,
+     "cap": "**Registro:** Five out of five, Sofía! Colon salutation, pure **usted** via **S-P-V-I-C**, **SI-RA → Í-A**, and **[HL] E-D-M-V-C** spotless — **Band 12 Theme 4** certified!",
+     "who": "registro"
+    },
+    {
+     "id": "sting2",
+     "start": 831.852,
+     "end": 841.26,
+     "cap": "**Sofía:** Just sent my formal **propuesta** to the Mayor — signed **«Atentamente, Sofía Tan»**, zero **tú** slip-ups! Next stop, Theme 5: **Cómo compartimos el planeta**!",
+     "who": "sofia"
+    }
+   ]
+  }
+ ],
+ "total": 842.46
+}
