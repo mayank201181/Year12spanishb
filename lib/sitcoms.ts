@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Identidades: Tú or Usted?",
     "dek": "Sofía submits an informal WhatsApp draft full of IGCSE clichés for a Paper 1 editorial on identity, so Profe Gil, Registro, Modo and Cultura rebuild lifestyles and subjunctive advice, beliefs and syncretism, Hispanophone linguistic diversity, and HL Band 10–12 register precision — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "S0trHfpjKpk"
   },
   "2-experiencias": {
     "href": "/lessons/sitcom-2-experiencias.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Viaje sin Tilde",
     "dek": "Sofía submits an IGCSE holiday WhatsApp for IB Paper 1, so Profe Gil, Registro, Modo and Cultura rebuild sustainable tourism, imperfecto vs indefinido, Hispanic traditions, migration pluscuamperfecto and HL imperfect subjunctive — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "r_dNObIR8tk"
   },
   "3-ingenio-humano": {
     "href": "/lessons/sitcom-3-ingenio-humano.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Ingenio sin Bulos",
     "dek": "Sofía submits a spoiler-filled chat full of broken passives for a Paper 1 editorial on art and tech, so Profe Gil, Registro, Modo and Cultura rebuild Hispanic cinema and the reseña, media text types and fact-checking, scientific innovation and P-A-S-E passives, and HL AI ethics and irony — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "-DWkGOYLQ1Y"
   },
   "4-organizacion-social": {
     "href": "/lessons/sitcom-4-organizacion-social.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "¡De Usted, Señor Alcalde!",
     "dek": "Sofía sends a casual tú-filled letter packed with Anglicisms and forbidden si-clauses to the Mayor, so Profe Gil, Registro, Modo and Cultura rebuild community volunteering and S-P-V-I-C usted mastery, Hispanic education and work pathways, justice and civic debate, three-type si-clauses, and HL E-D-M-V-C proposals — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "CDSO2IQSbwU"
   },
   "5-compartir-el-planeta": {
     "href": "/lessons/sitcom-5-compartir-el-planeta.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Aunque Llueva: Planeta en Juego",
     "dek": "Sofía opens a formal climate summit speech with casual slang, a mortifying false friend, and broken concessives, so Profe Gil, Registro, Modo and Cultura rebuild Hispanophone sustainability, aunque and pese a mastery, human rights and advocacy subjunctives, ethical globalisation and urban–rural balance, and HL C1 counter-argumentation — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "zl4kgKpRd_M"
   },
   "6-grammar-text-types": {
     "href": "/lessons/sitcom-6-grammar-text-types.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "IB Grammar & Text Types",
     "dek": "Sofía submits a Paper 1 municipal proposal to the mayor written like a casual WhatsApp packed with si-clause and register blunders, so Profe Gil, Registro, Modo and Cultura unlock all four subjunctive tenses, si-clauses, por/para and ser/estar contrasts, all 13 IB text types, and HL C1 cohesion — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "H2ahsSjLX-s"
   },
   "7-paper1-paper2-skills": {
     "href": "/lessons/sitcom-7-paper1-paper2-skills.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Paper 1 & Paper 2 Skills",
     "dek": "Sofía hands in an IB Spanish B mock full of wrong text types, over-long reading quotes, missed listening pivots, and unedited HL slips, so Profe Gil, Registro, Modo and Cultura turn Paper 1 prompt decoding, Paper 2 Reading precision, Paper 2 Listening distractor radar, and HL Band 10–12 proofreading into an automatic exam system — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "e9YCEpESqTQ"
   },
   "8-hl-literature": {
     "href": "/lessons/sitcom-8-hl-literature.html",
@@ -73,6 +81,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "HL Literature & Extract Analysis",
     "dek": "Sofía walks into her HL Individual Oral waving a pre-written 250-word script and a plot-summary monologue, so Profe Gil, Registro, Modo and Cultura unlock the 20-minute 4-layer close read, Spanish literary metalanguage and T–E–M analysis, the Micro-to-Macro presentation bridge, and P–E–E–C spontaneous discussion across all 30 marks — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "m8f5WBZbuKE"
   }
 };
